@@ -1,0 +1,5 @@
+extends: b0.yaml
+augmentation: true
+cross_conditions: true
+output: ../outputs/b3
+

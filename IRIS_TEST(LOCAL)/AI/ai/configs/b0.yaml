@@ -1,0 +1,32 @@
+# Paths are relative to this configuration file, not the working directory.
+seed: 42
+data:
+  root: ../../IRIS_archive
+  manifest: ../manifests/manifest.csv
+model:
+  input_size: 160
+  embedding_dim: 128
+  pretrained: false
+  l2_eps: 1.0e-12
+augmentation: false
+cross_conditions: false
+train:
+  epochs: 100
+  eyes_per_batch: 16
+  images_per_eye: 4
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  margin: 0.2
+  max_steps: 0
+  log_every: 20
+runtime:
+  device: auto
+  amp: true
+  num_workers: 0
+  threads: 4
+evaluation:
+  batch_size: 64
+  max_subjects: 0
+  target_fars: [0.01, 0.001]
+output: ../outputs/b0
+
