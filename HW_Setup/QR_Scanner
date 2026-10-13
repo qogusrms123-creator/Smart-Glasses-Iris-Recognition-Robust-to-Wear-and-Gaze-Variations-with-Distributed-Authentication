@@ -1,8 +1,8 @@
-
 import cv2
 import pyzbar.pyzbar as pyzbar
 
 # ESP32-CAM 실시간 스트림 주소
+# 카메라 live stream IP 주소를 아래에 입력
 url = "http://172.20.10.3:81/stream"
 
 # 스트림 연결
