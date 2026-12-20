@@ -1,0 +1,29 @@
+# Source and documents only. Not committed on purpose: device keys and certificates, lab
+# secrets, Wi-Fi passwords, board flash backups, iris photos and embeddings (biometric data),
+# training data, model export intermediates and build output.
+.DS_Store
+__pycache__/
+*.pyc
+*.bin
+*.elf
+*.map
+*.onnx
+*.jpg
+*.jpeg
+*.png
+*.a
+# Prebuilt Espressif libraries the firmware links against (ESP32-S3 only)
+!/glasses_s3/b4_a_esp32s3_firmware/firmware_live/components_v10cam/esp-dl/fbs_loader/lib/esp32s3/*.a
+!/glasses_s3/b4_a_esp32s3_firmware/firmware_live/managed_components/esp_new_jpeg/lib/esp32s3/*.a
+# Local-only folders the tools create next to the sources
+/glasses_s3/.build-*/
+/glasses_s3/.board_backup/
+/glasses_s3/.efuse/
+/glasses_s3/.full_lab_secrets/
+/glasses_s3/.provision/
+/glasses_s3/.secure_boot_test/
+/glasses_s3/.v10_device_bundle/
+/glasses_s3/b4_a_esp32s3_firmware/reports/
+# Prebuilt images of the 2026-12-20 boards (no keys: those live in the device kit)
+!/glasses_s3/prebuilt/*/*.bin
+!/cam_esp32/prebuilt/*.bin

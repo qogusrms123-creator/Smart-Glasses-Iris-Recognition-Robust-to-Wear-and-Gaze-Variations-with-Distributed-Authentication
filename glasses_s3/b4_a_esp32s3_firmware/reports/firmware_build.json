@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "project": "iris_s3_b4_a",
+  "target": "esp32s3",
+  "esp_idf": "v5.5.5",
+  "protocol": 13,
+  "model_onnx_sha256": "ededf0a438e98e8b19f0ff1a54619c3181725c370674d8d30097a1d9d681879f",
+  "embedded_weights_sha256": "436c8029f1b7bc29de340accfe7d9b7618779e37178405d998dd6544d1f02c7f",
+  "app_bytes": 5078208,
+  "app_partition_bytes": 8323072,
+  "app_partition_free_bytes": 3244864,
+  "model_psram_planned_bytes": 1028640,
+  "physical_board_tested": false
+}

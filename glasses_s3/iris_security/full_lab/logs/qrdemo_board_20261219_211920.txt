@@ -1,0 +1,41 @@
+W (10359) IRIS_PRODUCT: IRIS_PRODUCT qr_link espnow ready=1 rc=0x0 counter=9 internal_cost=128
+W (10359) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (14359) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (demo: a QR frame from the paired camera only)
+W (23129) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=ping counter=10 channel=1
+W (24459) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=enroll counter=11 channel=1
+W (24459) IRIS_PRODUCT: IRIS_PRODUCT qr_link dropped reason=enroll_not_allowed source=qr_espnow
+W (25829) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=verify counter=12 channel=1
+W (25829) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=verify source=qr_espnow qr_bytes=0
+W (26719) IRIS_PRODUCT: IRIS_PRODUCT rehearsal extract code=0 jpeg_bytes=34786 valid=0 decode_us=531288 detect_us=63325
+W (30129) IRIS_PRODUCT: IRIS_PRODUCT ram request local=1 free_start=80979 min_idle=80851 min_capture=65331 min_infer=64927 min_warm=64711 min_v10=0 min_request=64711 free_end=80303 stack_free_io=2708/2576/2616/0 main=12764 alloc_failures=0 last=0/0x0
+W (30149) IRIS_PRODUCT: IRIS_PRODUCT v10 op=auth decision=NONE error=- capture_ms=290 infer_ms=-1 hd3_us=-1 warm_ok=3 warm_wait_ms=3379 v10_ms=-1 ticket=0 nonce=0 prepare=0 reserve=0 run=0 result=0 polls=0 total_ms=4314 pool_failures=0 internal_min_free=80303
+W (30319) IRIS_PRODUCT: IRIS_PRODUCT request status=6 network=1 pool_peak=89524 pool_leaked=0
+W (30319) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (demo: a QR frame from the paired camera only)
+W (33249) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=verify counter=13 channel=1
+W (33249) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=verify source=qr_espnow qr_bytes=0
+W (34189) IRIS_PRODUCT: IRIS_PRODUCT rehearsal extract code=0 jpeg_bytes=34895 valid=0 decode_us=559692 detect_us=64271
+W (36099) IRIS_PRODUCT: IRIS_PRODUCT ram request local=1 free_start=80303 min_idle=80175 min_capture=64771 min_infer=64771 min_warm=64591 min_v10=0 min_request=64591 free_end=80303 stack_free_io=2596/2576/2584/0 main=12764 alloc_failures=0 last=0/0x0
+W (36109) IRIS_PRODUCT: IRIS_PRODUCT v10 op=auth decision=NONE error=- capture_ms=311 infer_ms=-1 hd3_us=-1 warm_ok=3 warm_wait_ms=1873 v10_ms=-1 ticket=0 nonce=0 prepare=0 reserve=0 run=0 result=0 polls=0 total_ms=2860 pool_failures=0 internal_min_free=80303
+W (36279) IRIS_PRODUCT: IRIS_PRODUCT request status=6 network=1 pool_peak=88756 pool_leaked=0
+W (36279) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (demo: a QR frame from the paired camera only)
+W (39129) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=verify counter=14 channel=1
+W (39129) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=verify source=qr_espnow qr_bytes=0
+W (40069) IRIS_PRODUCT: IRIS_PRODUCT rehearsal extract code=0 jpeg_bytes=34817 valid=0 decode_us=561644 detect_us=61211
+W (41989) IRIS_PRODUCT: IRIS_PRODUCT ram request local=1 free_start=80303 min_idle=80175 min_capture=64755 min_infer=64755 min_warm=64575 min_v10=0 min_request=64575 free_end=80303 stack_free_io=2596/2576/2584/0 main=12764 alloc_failures=0 last=0/0x0
+W (41999) IRIS_PRODUCT: IRIS_PRODUCT v10 op=auth decision=NONE error=- capture_ms=311 infer_ms=-1 hd3_us=-1 warm_ok=3 warm_wait_ms=1888 v10_ms=-1 ticket=0 nonce=0 prepare=0 reserve=0 run=0 result=0 polls=0 total_ms=2871 pool_failures=0 internal_min_free=80303
+W (42179) IRIS_PRODUCT: IRIS_PRODUCT request status=6 network=1 pool_peak=88392 pool_leaked=0
+W (42179) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (demo: a QR frame from the paired camera only)
+W (45089) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=verify counter=15 channel=1
+W (45089) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=verify source=qr_espnow qr_bytes=0
+W (45089) IRIS_PRODUCT: IRIS_PRODUCT request status=5 network=0 pool_peak=0 pool_leaked=0
+W (45089) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (demo: a QR frame from the paired camera only)
+W (47899) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=verify counter=16 channel=1
+W (47899) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=verify source=qr_espnow qr_bytes=0
+W (47899) IRIS_PRODUCT: IRIS_PRODUCT request status=5 network=0 pool_peak=0 pool_leaked=0
+W (47899) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (demo: a QR frame from the paired camera only)
+W (50769) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=verify counter=17 channel=1
+W (50769) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=verify source=qr_espnow qr_bytes=0
+W (50769) IRIS_PRODUCT: IRIS_PRODUCT request status=5 network=0 pool_peak=0 pool_leaked=0
+W (50769) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (demo: a QR frame from the paired camera only)
+W (53579) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=verify counter=18 channel=1
+W (53579) IRIS_PRODUCT: IRIS_PRODUCT qr_link dropped reason=rate max=6 per_s=60 drops=1

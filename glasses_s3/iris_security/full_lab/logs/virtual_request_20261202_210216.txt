@@ -1,0 +1,38 @@
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  2 2026 15:59:06
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1433) esp_image: Verifying image signature...
+I (1433) secure_boot_v2: Verifying with RSA-PSS...
+I (1436) secure_boot_v2: Signature verified successfully!
+I (1446) boot: Loaded app from partition at offset 0x20000
+I (1446) secure_boot_v2: enabling secure boot v2...
+I (1446) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1447) boot: Checking flash encryption...
+I (1447) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1447) boot: Disabling RNG early entropy source...
+W (1873) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1873) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (16238) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (16248) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=2 locked=0
+W (16248) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (20248) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (20248) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=verify
+W (21168) IRIS_PRODUCT: IRIS_PRODUCT request status=6 network=1 pool_peak=0 pool_leaked=0
+W (21178) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)

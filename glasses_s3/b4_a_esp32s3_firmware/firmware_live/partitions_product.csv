@@ -1,0 +1,9 @@
+# Name, Type, SubType, Offset, Size, Flags
+# Product: nvs_keys holds the NVS XTS key and is encrypted by flash encryption.
+# The table sits at 0xC000 (CONFIG_PARTITION_TABLE_OFFSET) and the app at 0x20000: the signed
+# Secure Boot V2 + Flash Encryption bootloader takes 0xA000 bytes (0xB000 with INFO logs).
+nvs, data, nvs, 0xD000, 0x6000,
+phy_init, data, phy, 0x13000, 0x1000,
+factory, app, factory, 0x20000, 0x7C0000,
+nvs_keys, data, nvs_keys, 0x7E0000, 0x1000, encrypted
+iris_secrets, data, nvs, 0x7F0000, 0x10000,

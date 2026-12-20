@@ -1,0 +1,64 @@
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1886) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4326) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16340
+W (10376) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14376) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (14446) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=cping
+W (14896) IRIS_PRODUCT: IRIS_PRODUCT cping frame taken and wiped in 446 ms
+E (25736) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (25746) esp-tls: Failed to open new connection
+E (25746) transport_base: Failed to open a new connection
+E (25746) HTTP_CLIENT: Connection failed, sock < 0
+W (25746) iris_v10: target 0 /health: ESP_ERR_HTTP_CONNECT tls=-0xffff8d80 verify_flags=0x0 after_ms=10836 uptime_ms=22645
+W (27376) iris_v10: target 0 /health: new connection in 1429 ms
+W (29226) iris_v10: target 1 /health: new connection in 1437 ms
+W (31476) iris_v10: target 2 /health: new connection in 1841 ms
+W (33726) iris_v10: target 3 /health: new connection in 1841 ms
+W (33966) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=11799 new_ms G=12474 A=1638 B=2048 C=2043 keepalive_ms G=204 A=203 B=210 C=203 status G=200 A=200 B=200 C=200 rssi=-28 internal_free_before=67323 largest_before=31744 internal_min_free=9608
+W (33976) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (34466) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=ping
+W (36086) iris_v10: target 0 /health: new connection in 1412 ms
+W (37936) iris_v10: target 1 /health: new connection in 1432 ms
+W (39776) iris_v10: target 2 /health: new connection in 1438 ms
+W (41516) iris_v10: target 3 /health: new connection in 1323 ms
+W (41756) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=31365 new_ms G=1615 A=1647 B=1639 C=1530 keepalive_ms G=201 A=196 B=209 C=204 status G=200 A=200 B=200 C=200 rssi=-27 internal_free_before=66515 largest_before=31744 internal_min_free=9440
+W (41756) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (59606) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=cping
+W (60056) IRIS_PRODUCT: IRIS_PRODUCT cping frame taken and wiped in 451 ms
+W (61686) iris_v10: target 0 /health: new connection in 1412 ms
+W (63536) iris_v10: target 1 /health: new connection in 1432 ms
+W (65266) iris_v10: target 2 /health: new connection in 1330 ms
+W (67006) iris_v10: target 3 /health: new connection in 1327 ms
+W (67246) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=56959 new_ms G=1620 A=1646 B=1537 C=1535 keepalive_ms G=202 A=197 B=206 C=202 status G=200 A=200 B=200 C=200 rssi=-26 internal_free_before=66515 largest_before=31744 internal_min_free=9440
+W (67256) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)

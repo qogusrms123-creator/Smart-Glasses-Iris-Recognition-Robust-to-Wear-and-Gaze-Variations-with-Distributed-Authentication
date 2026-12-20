@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>B4_A_FP32_NATIVE · 보드 홍채 펼치기 + S3 AI</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><a class="brand" href="/">◉ B4_A_FP32_NATIVE <span>IRIS · S3 CROP + FP32 AI</span></a><div class="connection"><i id="led"></i><span id="connection">보드 연결 중</span><button id="connect" class="quiet">다시 연결</button></div></header>
+<div id="demo" hidden>화면 테스트 모드 · 실물 카메라와 AI를 사용하지 않습니다. 결과는 예시 데이터입니다.</div>
+<section class="heading"><div class="eyebrow">XIAO ESP32S3 SENSE · PREVIEW 768×1024 / SHOT 768×1024 · CONTINUOUS AF · GRAYSCALE EFFECT</div><h1>눈을 맞추고, <em>SHOT.</em></h1><p>한쪽 눈을 드래그해 검색 영역을 정하세요. SHOT을 누르면 ESP32-S3가 새 사진에서 홍채 경계를 찾아 512 × 64로 펼치고(Rubber Sheet), 그 펼친 영상으로만 특징 벡터를 추출합니다. 홍채를 찾지 못하면 벡터를 만들지 않습니다.</p></section>
+<div class="workspace"><section class="view-panel">
+<div class="panel-top"><span><i id="liveDot"></i><b id="mode">연결 대기</b></span><span id="fps">768 × 1024 · GRAY · IR STYLE</span></div>
+<div class="viewport"><canvas id="view" width="768" height="1024" aria-label="카메라 미리보기 및 눈 영역 선택"></canvas><div id="placeholder"><span>◉</span><h2>카메라 연결을 기다리고 있습니다</h2><p>IRIS-S3-1024 Wi-Fi 연결을 확인하세요.</p></div></div>
+<div class="toolbar"><div><button id="pause" disabled>미리보기 정지</button><button id="full" disabled>전체 화면</button></div><span class="crop-toggle" id="guideLabel">보드 홍채 펼치기 · 고정</span><span id="roiLabel">영역 768 × 1024</span></div>
+<div class="shot-row"><div><strong id="hint">한쪽 눈이 선명하게 보이도록 맞춰주세요</strong><small>미리보기의 초록·노란 선은 PC가 그리는 조준 안내선입니다. 벡터에는 보드의 검출 결과만 쓰입니다.</small></div><button id="shot" disabled><span>◉</span> SHOT</button></div>
+</section>
+<aside class="result-panel"><div class="eyebrow">CAPTURE RESULT</div><h2>촬영 결과</h2><div id="resultEmpty" class="empty"><span>⌁</span><p>SHOT을 누르면<br>보드가 펼친 홍채와 특징 벡터가<br>여기에 표시됩니다.</p></div>
+<div id="result" hidden><div class="result-images"><img id="inputImage" width="225" height="300" alt="AI에 실제 입력한 영상: 펼친 홍채를 모델 크기에 맞춘 것"><div><span class="badge" id="resultBadge">추론 완료</span><h3 id="resultFrame"></h3><p>실제 AI 입력<br><span id="modelInputNote">펼친 홍채 512 × 64 → 225 × 300</span><br>GRAY8 → FP32</p></div></div><section id="cropResult" class="crop-result" hidden>
+  <h3>AI 입력 원본 · Rubber Sheet <small>512 × 64 · 보드 생성</small></h3><img id="rubberImage" class="strip" width="512" height="64" alt="보드가 동공부터 홍채 바깥 경계까지 펼친 영상">
+  <h3>유효 영역 마스크 <small>보드 생성</small></h3><img id="maskImage" class="strip" width="512" height="64" alt="흰색이 유효한 영역인 밝기 기반 마스크">
+  <h3>보드가 찾은 홍채 <small>검수용</small></h3><img id="irisCutout" width="180" height="180" alt="보드가 추정한 홍채 경계 안의 원본 영상">
+  <p>벡터는 위 Rubber Sheet에서 나옵니다. 보드는 이 영상을 비율을 유지한 채 모델 입력 크기에 맞추고 남는 부분을 회색으로 채웁니다. 눈꺼풀·속눈썹이 포함될 수 있으므로 경계를 검수하세요.</p>
+  <p class="saved" id="boardTimes"></p>
+  <div class="downloads"><a id="boundaryDownload" download="boundary_overlay.png">경계 확인 PNG</a><a id="rubberDownload" download="rubber_sheet.png">Rubber Sheet</a><a id="maskDownload" download="valid_mask.png">마스크</a><a id="cutoutDownload" download="iris_cutout.png">홍채 크롭</a></div>
+</section><div class="metrics"><div><span>추론 시간</span><strong id="latency">—</strong></div><div><span>특징 벡터</span><strong>128<span> DIM</span></strong></div></div><label for="vector">IRIS_FP32</label><textarea id="vector" readonly></textarea><div class="downloads"><button id="copy">벡터 복사</button><a id="download" download="result.json">결과 JSON</a><a id="imageDownload" download="input_512x64.png">입력 PNG</a><a id="originalDownload" download="capture_1mp.jpg">흑백 1MP JPG</a></div><p class="saved" id="saved"></p></div>
+<div class="note">홍채 경계는 자동 추정값입니다. 동공과 홍채의 중심은 같다고 근사하며, 마스크는 밝기와 영상 경계만 검사합니다. 현재 모델은 눈 사진으로 학습된 모델이므로, 펼친 영상으로 뽑은 벡터의 인식 성능은 검증되지 않았습니다. 기존 Final/Final_Crop에서 등록한 벡터와 섞어 비교하지 마세요.</div></aside></div>
+<div id="status" role="status" aria-live="polite">보드에 연결되면 미리보기가 시작됩니다.</div>
+<footer><span>WI-FI MJPEG STREAM</span><span>영역 선택 → 보드: 홍채 검출 → Rubber Sheet → S3 AI</span></footer>
+</main><script src="/app.js"></script></body></html>

@@ -1,0 +1,103 @@
+{
+  "pool_psram": {
+    "log": "glasses_s3/iris_security/full_lab/logs/tls_pool_psram_20261201_185750.txt",
+    "phases": [
+      {
+        "alloc": "pool_psram",
+        "keys": "1",
+        "key_v1": "1",
+        "identity": "1",
+        "radio": "1",
+        "network": "1",
+        "server": "1",
+        "peer": "192.168.4.2",
+        "internal_free": "157447",
+        "internal_largest": "116736",
+        "psram_free": "5290060",
+        "pool_capacity": "131072",
+        "pool_psram": "1",
+        "pool_ready": "1",
+        "runs": "50",
+        "kind": "IRIS_TLS_SETUP"
+      },
+      {
+        "alloc": "pool_psram",
+        "phase": "full",
+        "runs": "3",
+        "ok": "3",
+        "internal_min": "151211",
+        "largest_min": "112640",
+        "largest_first": "112640",
+        "largest_last": "112640",
+        "conn_ms_avg": "764",
+        "conn_ms_max": "1114",
+        "pool_capacity": "131072",
+        "pool_peak_max": "32180",
+        "pool_leak_max": "0",
+        "pool_residue_max": "0",
+        "pool_failures": "0",
+        "kind": "IRIS_TLS_PHASE"
+      },
+      {
+        "alloc": "pool_psram",
+        "phase": "seq",
+        "runs": "50",
+        "ok": "50",
+        "internal_min": "152735",
+        "largest_min": "112640",
+        "largest_first": "112640",
+        "largest_last": "112640",
+        "conn_ms_avg": "748",
+        "conn_ms_max": "1110",
+        "pool_capacity": "131072",
+        "pool_peak_max": "32180",
+        "pool_leak_max": "0",
+        "pool_residue_max": "0",
+        "pool_failures": "0",
+        "kind": "IRIS_TLS_PHASE"
+      },
+      {
+        "stack_bytes": "10240",
+        "internal_used": "31816",
+        "kind": "IRIS_TLS_WORKERS"
+      },
+      {
+        "alloc": "pool_psram",
+        "phase": "conc",
+        "runs": "50",
+        "ok": "50",
+        "internal_min": "112103",
+        "largest_min": "71680",
+        "largest_first": "71680",
+        "largest_last": "71680",
+        "conn_ms_avg": "1516",
+        "conn_ms_max": "1977",
+        "pool_capacity": "131072",
+        "pool_peak_max": "91316",
+        "pool_leak_max": "0",
+        "pool_residue_max": "0",
+        "pool_failures": "0",
+        "kind": "IRIS_TLS_PHASE"
+      },
+      {
+        "alloc": "pool_psram",
+        "result": "PASS",
+        "full": "3/3",
+        "seq": "50/50",
+        "conc": "50/50",
+        "internal_free": "162331",
+        "internal_largest": "112640",
+        "kind": "IRIS_TLS_DONE"
+      }
+    ],
+    "server": {
+      "accepted": 309,
+      "rejected": 0,
+      "replay": 0,
+      "complete": 103,
+      "template_match": 103,
+      "template_mismatch": 0,
+      "expired_partial": 0
+    }
+  }
+}

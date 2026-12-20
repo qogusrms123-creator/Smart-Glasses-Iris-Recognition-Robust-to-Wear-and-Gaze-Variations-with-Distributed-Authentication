@@ -1,0 +1,3 @@
+--flash_mode dio --flash_freq 80m --flash_size keep
+0x20000 iris_s3_b4_a_product.bin
+0xc000 partition_table/partition-table.bin

@@ -1,0 +1,119 @@
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x29 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec 20 2026 14:28:20
+I (45) boot: Multicore bootloader
+I (46) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (817) esp_image: Verifying image signature...
+I (818) secure_boot_v2: Secure boot V2 is not enabled yet and eFuse digest keys are not set
+I (819) secure_boot_v2: Verifying with RSA-PSS...
+I (821) secure_boot_v2: Signature verified successfully!
+I (832) boot: Loaded app from partition at offset 0x20000
+I (832) secure_boot_v2: enabling secure boot v2...
+I (833) efuse: Batch mode of writing fields is enabled
+I (842) esp_image: Verifying image signature...
+I (843) secure_boot_v2: Secure boot V2 is not enabled yet and eFuse digest keys are not set
+I (843) secure_boot_v2: Verifying with RSA-PSS...
+I (846) secure_boot_v2: Signature verified successfully!
+I (847) secure_boot_v2: Secure boot digests absent, generating..
+I (854) secure_boot_v2: Digests successfully calculated, 1 valid signatures (image offset 0x0)
+I (854) secure_boot_v2: 1 signature block(s) found appended to the bootloader.
+I (855) secure_boot_v2: Burning public key hash to eFuse
+I (855) efuse: Writing EFUSE_BLK_KEY0 with purpose 9
+I (1273) secure_boot_v2: Digests successfully calculated, 1 valid signatures (image offset 0x20000)
+I (1273) secure_boot_v2: 1 signature block(s) found appended to the app.
+I (1274) secure_boot_v2: Application key(0) matches with bootloader key(0).
+I (1274) secure_boot_v2: Revoking empty key digest slot (1)...
+I (1274) secure_boot_v2: Revoking empty key digest slot (2)...
+I (1275) secure_boot_v2: blowing secure boot efuse...
+W (1275) secure_boot: UART ROM Download mode kept enabled - SECURITY COMPROMISED
+I (1275) secure_boot: Disable hardware & software JTAG...
+W (1275) efuse: Burn:
+W (1276) efuse: Virtual efuses enabled: Not really burning eFuses
+I (1324) efuse: Batch mode. Prepared fields are committed
+I (1324) secure_boot_v2: Secure boot permanently enabled
+I (1324) boot: Checking flash encryption...
+I (1325) efuse: Batch mode of writing fields is enabled
+I (1325) flash_encrypt: Generating new flash encryption key...
+I (1326) efuse: Writing EFUSE_BLK_KEY1 with purpose 4
+W (1326) flash_encrypt: Not disabling UART bootloader encryption
+I (1326) flash_encrypt: Disable UART bootloader cache...
+I (1326) flash_encrypt: Disable JTAG...
+W (1327) efuse: Burn:
+W (1327) efuse: Virtual efuses enabled: Not really burning eFuses
+I (1375) efuse: Batch mode. Prepared fields are committed
+I (1385) esp_image: Verifying image signature...
+I (1385) secure_boot_v2: Verifying with RSA-PSS...
+I (1388) secure_boot_v2: Signature verified successfully!
+I (2052) flash_encrypt: bootloader encrypted successfully
+I (2102) flash_encrypt: partition table encrypted and loaded successfully
+I (2860) esp_image: Verifying image signature...
+I (2861) secure_boot_v2: Verifying with RSA-PSS...
+I (2864) secure_boot_v2: Signature verified successfully!
+I (2864) flash_encrypt: Encrypting partition 2 at offset 0x20000 (length 0x3c1000)...
+I (5172) flash_encrypt: Done encrypting
+I (5172) flash_encrypt: Encrypting partition 4 at offset 0x7e0000 (length 0x1000)...
+I (5206) flash_encrypt: Done encrypting
+W (5206) efuse: Burn:
+W (5206) efuse: Virtual efuses enabled: Not really burning eFuses
+I (5254) flash_encrypt: Flash encryption completed
+W (5255) flash_encrypt: Flash encryption not really completed. Must disable virtual efuses
+I (5255) boot: Resetting with flash encryption enabled...
+ESP-ROM:esp32s3-20210327
+rst:0x3 (RTC_SW_SYS_RST),boot:0x29 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (44) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (44) boot: compile time Dec 20 2026 14:28:20
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (45) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (46) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (47) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (48) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (53) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (817) esp_image: Verifying image signature...
+I (818) secure_boot_v2: Verifying with RSA-PSS...
+I (820) secure_boot_v2: Signature verified successfully!
+I (831) boot: Loaded app from partition at offset 0x20000
+I (831) secure_boot_v2: enabling secure boot v2...
+I (832) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (832) boot: Checking flash encryption...
+I (832) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (833) boot: Disabling RNG early entropy source...
+W (1258) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1259) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (3228) IRIS_V10CAM: IRIS_V10CAM model crop1_pupil_int8 in=128x160x1 out=2x64x80 load=53 ms psram=523476
+W (3228) IRIS_V10CAM: IRIS_V10CAM model s2lite_int8 in=160x160x1 out=4x80x80 load=87 ms psram=1313900
+W (3228) IRIS_V10CAM: IRIS_V10CAM model c2_int8 in=64x512x1 out=128x1x1 load=301 ms psram=1914840
+W (6128) IRIS_V10CAM: IRIS_V10CAM selftest PASS s1 cos=0.9989 111 ms, s2 cos=0.9948 403 ms, c2 cos=0.9180 1278 ms (synthetic image)
+W (6158) IRIS_S3: IRIS_PRODUCT ram after_v10cam_models internal_free=189703 largest=126976 psram_free=3847864
+W (6358) iris_v10: coordinator on party A's connection
+W (6358) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16372
+W (12518) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (12528) IRIS_PRODUCT: IRIS_PRODUCT qr_link espnow ready=1 rc=0x0 counter=18 internal_cost=128
+W (12528) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (12528) IRIS_PRODUCT: IRIS_PRODUCT ready network=0
+W (23528) IRIS_PRODUCT: IRIS_PRODUCT ram boot free=87435 largest=47104 min_since_boot=53812 alloc_failures=0 last=0/0x0
+W (23528) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (demo: a QR frame from the paired camera only)

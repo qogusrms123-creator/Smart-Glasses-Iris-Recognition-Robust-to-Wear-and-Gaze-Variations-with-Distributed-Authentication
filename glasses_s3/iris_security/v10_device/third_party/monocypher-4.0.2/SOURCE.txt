@@ -1,0 +1,5 @@
+Monocypher 4.0.2 (dual licence: 2-clause BSD or CC-0, see LICENCE.md)
+Source: https://monocypher.org/download/monocypher-4.0.2.tar.gz
+Tarball SHA-256: 38d07179738c0c90677dba3ceb7a7b8496bcfea758ba1a53e803fed30ae0879c (downloaded 2026-12-07, no upstream signature file)
+Copied unchanged: glasses_s3/monocypher.{c,h}, glasses_s3/optional/monocypher-ed25519.{c,h}, LICENCE.md
+Checked here: RFC 8032 test vectors + cross-check against Python cryptography (tests/).

@@ -1,0 +1,57 @@
+1 MB 기기 보안 RAM 검증 준비
+2026-11-20
+
+2026-11-22에 ESP32-S3에서 변환 단독 측정을 마쳤다. 새 실측값과 실행 방법은
+../cancelable_esp32s3_bench/RUN_AND_RESULTS.txt에 있다. 아래는 그 전의 PC 추정과 통합 측정 계획이다.
+
+PC 재현
+프로젝트 폴더에서 아래 명령을 실행한다. macOS의 Clang, CommonCrypto, Python 3.9 이상이 필요하다.
+
+PYTHONDONTWRITEBYTECODE=1 python3 glasses_s3/sparse_projection_c/verify_on_mac.py /Users/minu/Downloads/Capstone/src/cancelable_lab/cancelable.py --esp-firmware-zip /Users/minu/Downloads/Capstone/final.zip
+
+합성 테스트 벡터는 입력 바이트 0x00~0x7f, 마스터 키 0x00~0x1f이다.
+기대 템플릿 16바이트는 cffd621f509b43214cc8832b1df01b7e이다.
+팀 펌웨어의 HMAC-SHA256 공급자를 연결한 뒤 우선 이 결과를 대조한다.
+
+확인한 수치
+- macOS에서 합성 입력 16개와 시험 키 4개를 조합한 64건이 Python 출력과 일치했다.
+- C 코드의 고정 작업 공간 214 B는 좌표 배열, 유도 키, HMAC 출력, 카운터 메시지를 포함한다.
+- 별도 입출력과 마스터 키까지 동시에 잡는 경우의 명시적 버퍼 합은 390 B이다.
+  기존 AI 버퍼를 그대로 넘기는 등 메모리를 공유할 때는 중복으로 산입하지 않는다.
+- Apple Clang 21.0.0, -O2의 코어 함수 프레임은 macOS arm64에서 240 B,
+  32비트 Cortex-M4 교차 빌드에서 48 B이다. 각 부분 합계는 630 B와 438 B이다.
+  Cortex-M4 결과는 컴파일러 추정치이고, 기기에서의 실행이나 ESP32-S3 빌드는 수행하지 않았다.
+  공통으로 HMAC 공급자의 힙·스택, 호출자·태스크 비용 및 기타 보안 기능의 RAM은 빠져 있다.
+
+기존 S3 로그와 전송 버퍼 시나리오
+- final.zip의 firmware_live/sdkconfig는 ESP32-S3, ESP-IDF 5.5.5로 기록되어 있다.
+  기존 시험 설정을 그대로 가정하면 TLS 콘텐츠 길이는 수신 16,384 B, 송신 4,096 B이다.
+- 모델링한 연결당 콘텐츠 버퍼는 20,480 B이다. 한 연결과 세 연결을 각각 동시에
+  유지할 때 변환 대체 추정치 438 B를 더한 부분합은 20,918 B와 61,878 B이다.
+  핸드셰이크, 인증서·세션 객체, 레코드 오버헤드, 비밀분산, HMAC 공급자, 통신 큐 등은 빠져 있다.
+  과거 빌드는 mbedTLS의 내부 RAM 할당 옵션을 사용했다. 최신 설정에서도 같다면 PSRAM 여유와
+  별개로 내부 RAM을 먼저 확인해야 한다. 메모리 영역과 동시성은 최신 빌드에서 다시 확인한다.
+- 이전 S3 추론 자료 12건의 PSRAM 여유 스냅샷은 6,064,780~6,072,856 B였다.
+  이 값은 이전 시험 흐름의 특정 시점에 기록됐다. 최저 여유, 최대 연속 블록,
+  내부 RAM 여유 또는 최종 기기 보안용으로 확보할 수 있는 메모리를 의미하지 않는다.
+
+실물 확보 후 측정 절차
+1. 팀에서 1 MB를 바이트로 확정하고 내부 RAM과 PSRAM의 개별 제한을 확인한다.
+   같은 보드 및 펌웨어 설정으로 카메라·AI·Wi-Fi 기준 실행과 보안 통합 실행을 비교한다.
+2. 빌드 맵에서 추가 정적 데이터와 예약된 태스크 스택을 확인한다. 측정 중 기본 태스크
+   스택과 기존 AI 입력 버퍼를 두 번 세지 않는다. HMAC 공급자와 키 저장소를 따로 확인한다.
+3. 카메라와 AI가 동작하는 상태에서 등록, 첫 인증, 재사용 연결 인증, 연결 끊김과 재연결을
+   각각 반복한다. 여러 서버 연결을 동시에 유지한다면 그 경우도 포함한다.
+4. 각 구간에 대해 내부 RAM과 PSRAM의 현재 여유 힙, 구간 최저 여유, 최대 연속 블록,
+   태스크 스택의 최소 여유 및 지연 시간을 기록한다. 사용량 피크의 기준 시점을 표시하고,
+   모든 계층의 여유량을 단순 합산해서 기기 한계를 판단하지 않는다.
+5. 보고서에 보드와 빌드 구성, 보안 옵션, 연결 수와 측정 횟수, 최악 케이스를 남긴다.
+   1 MB 한도와 개별 메모리 영역을 함께 확인한 뒤 적합 여부를 판단한다.
+
+참고
+Espressif ESP-IDF ESP32-S3 Heap Memory Debugging
+https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/system/heap_debug.html
+Espressif ESP-IDF ESP32-S3 Minimizing RAM Usage
+https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-guides/performance/ram-usage.html
+Espressif ESP-IDF ESP32-S3 Project Configuration
+https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32s3/api-reference/kconfig-reference.html

@@ -1,0 +1,32 @@
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+I (1775) app_init: Project name:     iris_s3_b4_a
+I (1780) IRIS_S3: FIRMWARE=iris_s3_b4_a; B4_A_FP32_NATIVE protocol=13 input=512x64 model=B4_C pipeline=esp32s3_fp32_b4_c_512x64 model_sha256=d5840a6b760ff1a79994f410da4ba6a6db531914276f1e0d7f69f70f8ee4becd
+I (1780) IRIS_S3: FLASH physical_bytes=8388608 model_bytes=6086880
+I (2450) IRIS_S3: FLASH app_bytes=7146048 partition_bytes=8323072 partition_free=1177024 psram_physical_bytes=8388608
+I (2450) IRIS_S3: MEMORY phase=before_model psram_total=8388608 psram_used=2416 psram_free=8386192 psram_min_free=8386192 psram_largest=8257536 internal_free=257403
+I (2480) IRIS_S3: FP32 MODEL layers=80 weights=6086880 bytes (flash, read in place) psram=1398816 bytes (activations, scratch, weight cache) cores=2 output=128 x FP32
+I (2480) IRIS_S3: MEMORY phase=after_model psram_total=8388608 psram_used=1401248 psram_free=6987360 psram_min_free=6987360 psram_largest=6946816 internal_free=240035
+I (2480) IRIS_S3: MEMORY phase=after_pipeline_buffers psram_total=8388608 psram_used=3269048 psram_free=5119560 psram_min_free=5119560 psram_largest=5111808 internal_free=240035
+I (9830) IRIS_S3: CROP SELF TEST decode=EXACT gray_crc32=2232cca3 expected=2232cca3 decode_us=514582
+I (9830) IRIS_S3: CROP SELF TEST geometry cx=502.2899 cy=479.7335 pupil=39.2905 rx=109.4677 ry=100.9766 angle=0.35688 confidence=0.8263 max_error_px=0.00001 angle_error=0.000000
+I (9840) IRIS_S3: CROP SELF TEST sheet=512x64 mismatches=0 max_abs_diff=0 valid_pixels=32370 expected_valid=32370 sheet_crc32=f0115a83
+I (9840) IRIS_S3: CROP SELF TEST timing decode_us=514582 detect_us=97116 unwrap_us=31238 preprocess_us=10597 inference_us=6495920
+I (9840) IRIS_S3: CROP SELF TEST embedding fp32 cosine=1.0000000 max_abs_diff=1.49e-07 (vs onnxruntime)
+I (9840) IRIS_S3: CROP SELF TEST PASS (bit-exact)
+I (9840) IRIS_S3: inference_us=6495920 inference_ms=6495.920 cores=2
+I (9840) IRIS_S3: FP32 LAYER conv count=1 ms=189.2
+I (9840) IRIS_S3: FP32 LAYER depthwise count=11 ms=447.8
+I (9840) IRIS_S3: FP32 LAYER pointwise_fc count=42 ms=5690.9
+I (9840) IRIS_S3: FP32 LAYER avgpool count=9 ms=40.7
+I (9840) IRIS_S3: FP32 LAYER se_scale count=9 ms=95.4
+I (9840) IRIS_S3: FP32 LAYER add count=6 ms=20.3
+I (9840) IRIS_S3: FP32 LAYER l2norm count=1 ms=0.1
+I (9840) IRIS_S3: FP32 LAYER mean_height count=1 ms=11.4
+I (9840) IRIS_S3: OUTPUT PASS fp32 cosine=1.0000000 max_abs_diff=1.49e-07 (vs onnxruntime)
+I (9850) IRIS_S3: MEMORY phase=after_crop_selftest psram_total=8388608 psram_used=3269048 psram_free=5119560 psram_min_free=5119560 psram_largest=5111808 internal_free=239803
+I (9850) IRIS_S3: FIXTURE TESTS COMPLETE; starting live camera input
+E (9860) sccb-ng: SCCB_Write Failed addr:0x21, reg:0xff, data:0x01, ret:259
+E (9860) sccb-ng: SCCB_Read addr phase failed addr:0x21, reg:0x0a, ret:259
+E (9860) sccb-ng: SCCB_Write Failed addr:0x21, reg:0xff, data:0x01, ret:259
+E (9860) sccb-ng: SCCB_Read addr phase failed addr:0x21, reg:0x0a, ret:259

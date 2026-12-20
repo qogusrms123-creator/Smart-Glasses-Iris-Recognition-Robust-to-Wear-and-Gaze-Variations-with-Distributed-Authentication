@@ -1,0 +1,7 @@
+Connecting...
+Detecting chip type... ESP32-S3
+Hard resetting via RTS pin...
+BOARD_BOOT project=iris_s3_live
+I (1895) IRIS_S3: FP32 MODEL layers=79 weights=3978080 bytes (flash, read in place) psram=1028640 bytes (activations, scratch, weight cache) cores=2 output=128 x FP32
+I (1895) IRIS_S3: MEMORY phase=after_pipeline_buffers psram_total=8388608 psram_used=2931644 psram_free=5456964 psram_min_free=5456964 psram_largest=5373952 internal_free=240027
+I (5215) IRIS_LIVE: CAMERA_MODE sensor=0x5640 xclk=20000000 psram_free=4931444 largest=4849664
