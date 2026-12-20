@@ -1,4 +1,0 @@
-extends: b0.yaml
-augmentation: true
-output: ../outputs/b1
-
