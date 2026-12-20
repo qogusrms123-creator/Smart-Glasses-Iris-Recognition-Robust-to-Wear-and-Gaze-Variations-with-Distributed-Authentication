@@ -157,12 +157,13 @@ bash src/iris_security/tests/run.sh
 # 2) 안경 이미지: 가상 eFuse 리허설, 시연용 (QR 신호만 받음)
 IRIS_MODEL=V10CAM IRIS_V10=1 IRIS_QR_DEMO=1 bash src/iris_security/full_lab/build_hardened.sh product_virtual
 
-# 3) CAM QR 스캐너
+# 3) CAM QR 스캐너 (기본 = 엄격 빌드: USB 호스트가 무장시킬 때만 전송, Wi-Fi·소켓 없음)
 idf.py -C src/iris_security/qr_link/cam_scanner -B build-cam -DIDF_TARGET=esp32 build
+#    시연용 무선 빌드(자동 전송·핫스팟 영상)는 IQS_WIRELESS_DEMO=1 을 환경 변수로 주고 빌드
 
 # 4) 결제 시연 (http://127.0.0.1:8090, 관리자 /admin)
 python src/iris_security/qr_link/pay_demo/bridge.py --cam <CAM 포트> --s3 <안경 포트> --mpc-ssh <서버 A>
-python src/iris_security/qr_link/pay_demo/bridge.py --power-only --mpc-ssh <서버 A> --cam-view-key <보기 키 파일>
+#    --power-only (USB는 전원만) 는 시연용 무선 빌드 CAM에서만 동작
 ```
 
 기기 키트 만들기와 굽는 절차는 `src/iris_security/provision/README.md`와 `PHASE2_REHEARSAL_20261202.md`에 있습니다.
@@ -178,13 +179,15 @@ python src/iris_security/qr_link/pay_demo/bridge.py --power-only --mpc-ssh <서�
 | [GLASSES_V10_PATH_20261208.md](docs/reports/v0.3_mpc_link/GLASSES_V10_PATH_20261208.md) | 안경 → 서버 경로 구현과 실측 |
 | [QR_TRIGGER_20261219.md](docs/reports/v0.4_qr_trigger/QR_TRIGGER_20261219.md) | 무선 방식 비교와 QR 트리거 |
 | [SECURITY_REVIEW_20261219.md](docs/reports/v0.4_qr_trigger/SECURITY_REVIEW_20261219.md) | 처음부터 끝까지 위험 평가 |
-| [PAY_DEMO_20261220.md](docs/reports/v1.0_final/PAY_DEMO_20261220.md) | 결제 시연 구성과 결과 |
+| [PAY_DEMO_20261220.md](docs/reports/v1.0_final/PAY_DEMO_20261220.md) | 결제 시연 구성과 결과, 시연 뒤 엄격 모드 복구 |
+| [FINAL_STATE_20261220.md](docs/handover/FINAL_STATE_20261220.md) | **제출 기준 최종 상태** (보드·서버·보안 설정) |
 
 ## 10. 한계와 향후 과제
 
 - **실제 eFuse는 굽지 않았습니다.** 모든 보드 시험은 가상 eFuse 리허설이라, 플래시를 덤프하면 시험용 비밀이 보입니다. 이 문제는 실제 eFuse를 구워야 해결됩니다.
 - **인식 품질:** 연결·보안 경로는 끝까지 정상 동작하지만, 본인 눈이 거부되는 경우가 있습니다. 촬영 정렬과 모델의 문제입니다.
-- **시연용 임시 설정:** 서버 연속 실패 잠금 해제와 MPC 점수 기록은 시연 뒤 되돌려야 합니다(`PAY_DEMO_20261220.md` 4절).
+- **시연용 임시 설정은 모두 되돌렸습니다(2026-12-20 22:45).** 서버 연속 실패 잠금 복구, MPC 점수 기록 제거(로그에 남은 점수 줄도 삭제), 안경의 회로 해시 원복, CAM 엄격 빌드. 자세한 내용은 [FINAL_STATE_20261220.md](docs/handover/FINAL_STATE_20261220.md).
+- **전원:** 배터리로 무선 운용을 시도했지만, 가진 배터리의 전압이 보드 입력 조건(ESP32-CAM 5 V 핀, 500 mA 이상)과 맞지 않아 보드가 안정적으로 켜지지 않았습니다. 최종 시연은 USB 전원(유선)으로 했고, 보드 사이 통신은 처음부터 무선(ESP-NOW)입니다.
 - **향후 과제:** 생체 위조 방지(PAD), 판정을 결제 거래와 묶기, 기기 키 교체 절차, 서버 접근 권한 정리, 네트워크 ACL.
 
 ## 11. 팀과 역할

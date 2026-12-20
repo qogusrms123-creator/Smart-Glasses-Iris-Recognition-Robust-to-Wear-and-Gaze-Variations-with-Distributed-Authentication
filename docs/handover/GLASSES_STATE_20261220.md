@@ -1,5 +1,7 @@
 # 안경 상태 기록 (2026-12-20 14:41 기준, 박민우)
 
+> **이 문서는 14:41 기록입니다. 제출 기준 최종 상태(22:45, 엄격 모드)는 [FINAL_STATE_20261220.md](FINAL_STATE_20261220.md)를 보세요.** 그 뒤로 템플릿은 v10으로 다시 등록했고, CAM은 QR 스캐너(`cam_scanner`)로 바뀌었습니다.
+
 이 문서만 보면 안경 보드(ESP32-S3)와 QR 카메라(ESP32-CAM), 서버가 지금 어떤 상태인지 알 수 있게 정리했습니다. 보드에 올라간 이미지 파일 자체는 안경 `src/glasses_now_20261220/`, CAM `src/glasses_now_20261219/cam/`에 있습니다(해시 `SHA256SUMS.txt`). 전체 요약은 [README.md](../../README.md), 보안 평가는 `src/iris_security/full_lab/SECURITY_REVIEW_20261219.md`.
 
 > **2026-12-20 모델 교체.** 안경 보드는 팀 V10 카메라 파이프라인(S1 동공 크롭 + S2 Lite 분할 + C2 INT8, 3장 평균, ESP-DL)을 넣은 QR 시연 이미지로 바뀌었고, 이 문서는 그 기준입니다. 바뀐 내용·보드 수치는 `src/iris_security/full_lab/V10CAM_MODEL_20261220.md`. **서버 템플릿 v8은 옛 C2 FP32 모델로 등록한 것이라 실제 눈 인증 전에 재등록(v9)과 기준값 결정이 필요합니다**(그 문서 4절). 12-19 C2 이미지는 `src/glasses_now_20261219/s3/`에 남아 있습니다.

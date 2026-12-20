@@ -1,5 +1,10 @@
 // ESP32-CAM QR scanner for the payment demo (pay_demo/README.md).
 //
+// IQS_WIRELESS_DEMO (default 0 = strict): the two wireless conveniences below, "auto" mode and the hotspot
+// view, exist only in a build made with IQS_WIRELESS_DEMO=1 in the environment (CMakeLists.txt). The strict
+// build sends to the glasses only after the USB host armed it, never joins a hotspot, never opens a
+// socket, and refuses "auto 1" and "wifi_set". Hotspot settings left in NVS are ignored.
+//
 // Camera (OV2640, grayscale) -> quirc -> one line per detection on USB serial, plus a small JPEG
 // preview of what the camera sees, so the demo page can show the live view next to the QR code.
 // When the page arms it ("arm 1"), the next decoded QR code is sent ONCE to the glasses' ESP32-S3
@@ -58,6 +63,10 @@
 #include "nvs.h"
 #include "nvs_flash.h"
 #include "quirc.h"
+
+#ifndef IQS_WIRELESS_DEMO
+#define IQS_WIRELESS_DEMO 0
+#endif
 
 #define LINK_BAUD 921600
 #define CMD_BYTES 120
@@ -227,8 +236,10 @@ static bool load_keys(void)
     if (nvs_get_blob(store, "ctr", &counter, &c) != ESP_OK || c != sizeof counter) counter = 0;
     if (nvs_get_blob(store, "ch", &channel, &h) != ESP_OK || channel < 1 || channel > 13) channel = 1;
     size_t ls = sizeof wssid, lp = sizeof wpass, lk = sizeof vkey;
-    view_cfg = nvs_get_str(store, "wssid", wssid, &ls) == ESP_OK && nvs_get_str(store, "wpass", wpass, &lp) == ESP_OK &&
-               nvs_get_blob(store, "vkey", vkey, &lk) == ESP_OK && lk == sizeof vkey;
+    view_cfg = IQS_WIRELESS_DEMO && nvs_get_str(store, "wssid", wssid, &ls) == ESP_OK &&
+               nvs_get_str(store, "wpass", wpass, &lp) == ESP_OK && nvs_get_blob(store, "vkey", vkey, &lk) == ESP_OK &&
+               lk == sizeof vkey;
+    if (!view_cfg) iqr_wipe(wpass, sizeof wpass);
     return ok;
 }
 
@@ -446,7 +457,7 @@ static struct quirc *qr;
 static uint8_t *prev_buf;                    // downscaled preview (PSRAM)
 static int preview_ms = 0, preview_q = 30;  // 0 = no preview until the bridge asks for one
 static bool armed;
-static bool auto_mode = true;                // wireless default; the bridge sends "auto 0"
+static bool auto_mode = IQS_WIRELESS_DEMO;   // demo: wireless default (the bridge sends "auto 0"); strict: never
 static int64_t last_host_us;                 // last command line from the USB host
 #define HOST_GONE_US (10 * 1000 * 1000)
 #define PAY_PREFIX "IRISPAY-"
@@ -554,6 +565,8 @@ static void run_command(char *line)
         if (want && !link_ok) emit("{\"t\":\"err\",\"what\":\"arm\",\"why\":\"no_link_key\"}");
         else armed = want;
         emit_cfg();
+    } else if (!strncmp(line, "wifi_set ", 9) && !IQS_WIRELESS_DEMO) {
+        emit("{\"t\":\"wifi\",\"ok\":0,\"why\":\"strict build: no hotspot\"}");
     } else if (!strncmp(line, "wifi_set ", 9)) {
         char *ssid = line + 9, *tab = strchr(ssid, '\t');
         const size_t ls = tab ? (size_t)(tab - ssid) : 0, lp = tab ? strlen(tab + 1) : 0;
@@ -589,7 +602,8 @@ static void run_command(char *line)
         vTaskDelay(pdMS_TO_TICKS(300));
         esp_restart();
     } else if (!strncmp(line, "auto ", 5)) {
-        auto_mode = atoi(line + 5) != 0;
+        if (!IQS_WIRELESS_DEMO && atoi(line + 5) != 0) emit("{\"t\":\"err\",\"what\":\"auto\",\"why\":\"strict build\"}");
+        else auto_mode = atoi(line + 5) != 0;
         emit_cfg();
     } else if (!strncmp(line, "res ", 4)) {
         for (size_t i = 0; i < RES_COUNT; ++i) {
@@ -715,7 +729,7 @@ static void scan_task(void *arg)
     for (;;) {
         while (xQueueReceive(cmdq, cmd, 0) == pdTRUE) run_command(cmd);
         if (cur_res < 0) { vTaskDelay(pdMS_TO_TICKS(500)); continue; }
-        if (!auto_mode && esp_timer_get_time() - last_host_us > HOST_GONE_US) {
+        if (IQS_WIRELESS_DEMO && !auto_mode && esp_timer_get_time() - last_host_us > HOST_GONE_US) {
             auto_mode = true;                  // host gone: back to wireless behaviour
             armed = false;
             preview_ms = 0;
