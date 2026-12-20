@@ -1,0 +1,86 @@
+# iris_final v5 - 128-D Q10 iris matching on SPDZ-wise 3PC (sy-rep-ring, compile with -R 64)
+#
+# Same interface idea as v4 (each node inputs BOTH of its replicated components for
+# enrolled E and probe P, plus the session tag), with two changes:
+#
+# 1) Overlap consistency by OPENING DIFFERENCES of full 64-bit components
+#    (A.c1 - B.c0, B.c1 - C.c0, C.c1 - A.c0). Honest nodes -> every difference is 0,
+#    so nothing is revealed. A cheating node only learns its own delta. This is exact
+#    (no bit_length assumption), so 32-bit limbs and 64-bit bit-decomposition are gone.
+#    MP-SPDZ input files accept full 64-bit values directly (verified).
+#
+# 2) Client-input validity INSIDE the MPC (v4 had none):
+#    - every coordinate of P (and E) must be in [-1024, 1024]   (exact 64-bit comparisons)
+#    - ||P||^2 and ||E||^2 must be 2^20 +-1%                      (unit vector in Q10)
+#    Without this, a device holding a valid key can send e.g. 1000x a random vector and
+#    pass whenever the hidden dot product is positive (~50% per attempt; reproduced on v4).
+#
+# Public output: exactly one MPC_STATUS_CODE line: -1 ABORT, 0 DENY, 1 ACCEPT.
+#    -1 = overlap/session mismatch (node misbehaviour) OR invalid client vector.
+#    The decision bit is revealed ONLY if all overlaps were consistent.
+import math
+from Compiler.types import sint, cint
+from Compiler.library import print_ln, if_e, else_
+
+DIM = 128
+SCALE = 1024                        # Q10: coordinates in [-1024, 1024]
+NORM = 1 << 20                      # ||x||^2 of a unit vector in Q10
+NORM_LO = math.floor(NORM * 0.99)
+NORM_HI = math.ceil(NORM * 1.01)
+THRESHOLD = 719557                  # B4 C2: FAR 0.1% on CASIA val (keyed rotation + Q10), 2026-12-07
+CHECK_ENROLLED = 'noE' not in program.args   # E is not validated at enrollment in v4/v5 -> check here
+SMALL = 31                          # |values| < 2^30 once coordinates are range-checked
+
+comp, tag = {}, {}
+for p in (0, 1, 2):
+    comp[p] = {}
+    for typ in ('E', 'P'):
+        c0 = sint.get_input_from(p, size=DIM)
+        c1 = sint.get_input_from(p, size=DIM)
+        comp[p][typ] = (c0, c1)
+    tag[p] = sint.get_input_from(p, size=2)          # 128-bit session tag as 2 x 64-bit
+
+# 1) overlap + session consistency (opened differences; all must be exactly 0)
+opened = []
+for typ in ('E', 'P'):
+    for left, right in ((0, 1), (1, 2), (2, 0)):
+        opened.append(((comp[left][typ][1] - comp[right][typ][0]).reveal(), DIM))
+for left, right in ((0, 1), (1, 2)):
+    opened.append(((tag[left] - tag[right]).reveal(), 2))
+mismatch = cint(0)
+for vec, n in opened:
+    # NOTE: in MP-SPDZ (-R 64, verified on v0.4.4) the clear test `v != 0` returns 0 for
+    # v = -2^63, so a node could hide a delta of exactly 2^63. `(v + 1) != 1` catches that
+    # value; together the two tests are nonzero for every nonzero 64-bit difference.
+    arr = cint.Array(n)
+    arr.assign((vec != 0) + ((vec + 1) != 1))
+    mismatch += sum(arr)
+
+# 2) reconstruct x = c0(A) + c0(B) + c0(C)  (mod 2^64)
+def full(typ):
+    return comp[0][typ][0] + comp[1][typ][0] + comp[2][typ][0]
+
+E, P = full('E'), full('P')
+
+def valid_vector(v):
+    # exact for every 64-bit ring element (default bit length = 64 = ring size)
+    inside = (v >= -SCALE) * (v <= SCALE)
+    range_ok = inside.sum().equal(DIM, bit_length=9)
+    sq = sint.dot_product(v, v)                        # < 2^28 when range_ok
+    norm_ok = (1 - sq.less_than(NORM_LO, SMALL)) * (1 - sq.greater_than(NORM_HI, SMALL))
+    return range_ok * norm_ok                         # garbage norm bit is masked by range_ok
+
+valid = valid_vector(P)
+if CHECK_ENROLLED:
+    valid = valid * valid_vector(E)
+
+score = sint.dot_product(E, P)                        # |score| < 2^28 when valid
+accepted = 1 - score.less_than(THRESHOLD, SMALL)
+code = valid * (accepted + 1) - 1                     # -1 invalid vector, 0 DENY, 1 ACCEPT
+
+@if_e(mismatch == 0)
+def _():
+    print_ln('MPC_STATUS_CODE=%s', code.reveal())
+@else_
+def _():
+    print_ln('MPC_STATUS_CODE=-1')
