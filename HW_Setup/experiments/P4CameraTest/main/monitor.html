@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P4 카메라 테스트</title><style>body{font:18px system-ui;margin:auto;padding:16px;max-width:840px}img{width:100%;height:auto;background:#eee}output{display:block;margin:.5em 0}</style>
+<h1>P4 카메라 테스트</h1><output id="rate">프레임 측정 중…</output><img id="camera" alt="카메라 영상">
+<script>
+const camera=document.getElementById('camera'),rate=document.getElementById('rate');
+camera.src='http://'+location.hostname+':81/stream';
+let previous=null;
+async function measure(){
+ try{
+  const response=await fetch('/frames',{cache:'no-store'});
+  if(!response.ok)throw Error();
+  const current=await response.json();
+  if(previous && current.ms>previous.ms){
+   const fps=1000*(current.frames-previous.frames)/(current.ms-previous.ms);
+   rate.textContent=current.width+' × '+current.height+' · 전송 '+fps.toFixed(1)+' FPS';
+  }
+  previous=current;
+ }catch{rate.textContent='보드 응답 대기 중';previous=null;}
+ setTimeout(measure,2000);
+}
+measure();
+</script></html>
