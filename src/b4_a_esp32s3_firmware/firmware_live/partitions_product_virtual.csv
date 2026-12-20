@@ -1,0 +1,9 @@
+# Name, Type, SubType, Offset, Size, Flags
+# Product with virtual eFuses kept in flash (efuse_em): phase-2 rehearsal only, nothing is burned.
+# Same layout as partitions_product.csv; the app shrinks by 64 KiB for efuse_em.
+nvs, data, nvs, 0xD000, 0x6000,
+phy_init, data, phy, 0x13000, 0x1000,
+factory, app, factory, 0x20000, 0x7B0000,
+efuse_em, data, efuse, 0x7D0000, 0x2000,
+nvs_keys, data, nvs_keys, 0x7E0000, 0x1000, encrypted
+iris_secrets, data, nvs, 0x7F0000, 0x10000,

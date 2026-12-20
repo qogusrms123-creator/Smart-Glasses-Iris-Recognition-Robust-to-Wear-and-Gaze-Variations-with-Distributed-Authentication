@@ -1,0 +1,57 @@
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1886) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4293) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16326
+W (10353) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10353) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=1 locked=0
+W (10353) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14353) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (1663223) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=verify
+W (1667683) iris_v10: target 1 /health: new connection in 4258 ms
+W (1667923) iris_v10: target 2 /health: new connection in 4540 ms
+W (1668103) iris_v10: target 3 /health: new connection in 4712 ms
+W (1668233) iris_v10: target 0 /health: new connection in 4830 ms
+W (1672493) IRIS_PRODUCT: IRIS_PRODUCT rehearsal extract code=1 jpeg_bytes=38960 valid=32677 decode_us=535293 detect_us=204805
+W (1676553) IRIS_PRODUCT: IRIS_PRODUCT v10 op=auth decision=DENY error=- capture_ms=282 infer_ms=8985 hd3_us=161548 warm_ok=4 warm_wait_ms=0 v10_ms=3862 ticket=526 nonce=916 prepare=1402 reserve=1918 run=2345 result=3861 polls=5 total_ms=13327 pool_failures=0 internal_min_free=7964
+W (1676563) IRIS_PRODUCT: IRIS_PRODUCT request status=8 network=1 pool_peak=116304 pool_leaked=0
+W (1676563) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (1686713) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=enroll
+W (1687763) IRIS_PRODUCT: IRIS_PRODUCT rehearsal extract code=0 jpeg_bytes=36478 valid=0 decode_us=542785 detect_us=186413
+W (1690053) iris_v10: target 2 /health: new connection in 3138 ms
+W (1690263) iris_v10: target 0 /health: new connection in 3326 ms
+W (1690413) iris_v10: target 3 /health: new connection in 3525 ms
+W (1690413) iris_v10: target 1 /health: new connection in 3535 ms
+W (1690453) IRIS_PRODUCT: IRIS_PRODUCT v10 op=enroll decision=NONE error=- capture_ms=309 infer_ms=-1 hd3_us=-1 warm_ok=4 warm_wait_ms=2647 v10_ms=-1 ticket=0 nonce=0 prepare=0 reserve=0 run=0 result=0 polls=0 total_ms=3731 pool_failures=0 internal_min_free=7964
+W (1690613) IRIS_PRODUCT: IRIS_PRODUCT request status=6 network=1 pool_peak=116672 pool_leaked=0
+W (1690613) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (1695123) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=enroll
+W (1695123) IRIS_PRODUCT: IRIS_PRODUCT request status=5 network=0 pool_peak=0 pool_leaked=0
+W (1695123) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)

@@ -1,0 +1,667 @@
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+IRIS_TLS_RESIDUE_SETUP stage=before_scrub share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=232844/5643828 blocks=11 truncated=0 scan_ms=664
+IRIS_TLS_RESIDUE_SETUP stage=after_scrub share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=232756/5643828 blocks=11 truncated=0 scan_ms=667
+IRIS_TLS_RESIDUE_PATTERNS key=3
+IRIS_TLS_RESIDUE_CONTROL alloc=internal plain=1/1 library_freed=1/0 library_pre_wipe=0 library_alloc=1
+W (21005) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+IRIS_TLS_WAIT_PEER ssid=IRIS-S3-1024
+[mac] join IRIS-S3-1024 attempt 1: rc=0 
+IRIS_TLS_SETUP alloc=internal keys=1 key_v1=1 identity=1 radio=1 network=1 server=1 peer=192.168.4.2 internal_free=146827 internal_largest=106496 psram_free=5050968 pool_capacity=0 pool_psram=0 pool_ready=0 runs=50
+IRIS_TLS_RUN alloc=internal phase=full run=0 ok=1 conn_ms=917,725,729 rc=0,0,0 internal_start=146827 internal_min=110479 largest_after=106496 stack_min=10244 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=full extract=1 decode_us=523522 detect_us=89723 unwrap_us=31692 preprocess_us=12061 inference_us=6493525
+IRIS_TLS_RESIDUE alloc=internal phase=full run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146788/5051296 blocks=11 truncated=0 scan_ms=596
+IRIS_TLS_FULL phase=full run=0 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9649
+IRIS_TLS_RUN alloc=internal phase=full run=1 ok=1 conn_ms=846,920,823 rc=0,0,0 internal_start=146827 internal_min=110455 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=full extract=1 decode_us=515448 detect_us=89597 unwrap_us=31380 preprocess_us=10597 inference_us=6473890
+IRIS_TLS_RESIDUE alloc=internal phase=full run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146788/5051272 blocks=10 truncated=0 scan_ms=597
+IRIS_TLS_FULL phase=full run=1 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9841
+IRIS_TLS_RUN alloc=internal phase=full run=2 ok=1 conn_ms=829,1029,1018 rc=0,0,0 internal_start=146827 internal_min=110479 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=full extract=1 decode_us=515572 detect_us=89203 unwrap_us=31382 preprocess_us=10597 inference_us=6476602
+IRIS_TLS_RESIDUE alloc=internal phase=full run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146788/5051272 blocks=10 truncated=0 scan_ms=588
+IRIS_TLS_FULL phase=full run=2 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=10129
+IRIS_TLS_PHASE alloc=internal phase=full runs=3 ok=3 internal_min=110455 largest_min=106496 largest_first=106496 largest_last=106496 conn_ms_avg=871 conn_ms_max=1029 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=full runs=3 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+E (85015) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (85015) esp-tls: Failed to open new connection
+E (85015) transport_base: Failed to open a new connection
+E (85015) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_untrusted_r1 run=0 ok=0 conn_ms=847,24,0 rc=0,-1,0 internal_start=146739 internal_min=110375 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_untrusted_r1 extract=1 decode_us=515706 detect_us=89248 unwrap_us=31376 preprocess_us=10597 inference_us=6475535
+IRIS_TLS_RESIDUE alloc=internal phase=f_untrusted_r1 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051276 blocks=11 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_untrusted_r1 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8123
+E (94045) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (94045) esp-tls: Failed to open new connection
+E (94045) transport_base: Failed to open a new connection
+E (94055) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_untrusted_r1 run=1 ok=0 conn_ms=1018,54,0 rc=0,-1,0 internal_start=146739 internal_min=110387 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_untrusted_r1 extract=1 decode_us=515826 detect_us=89158 unwrap_us=31376 preprocess_us=11103 inference_us=6474723
+IRIS_TLS_RESIDUE alloc=internal phase=f_untrusted_r1 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051276 blocks=11 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_untrusted_r1 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8324
+E (102825) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (102825) esp-tls: Failed to open new connection
+E (102825) transport_base: Failed to open a new connection
+E (102825) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_untrusted_r1 run=2 ok=0 conn_ms=783,25,0 rc=0,-1,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_untrusted_r1 extract=1 decode_us=515835 detect_us=89036 unwrap_us=31896 preprocess_us=10598 inference_us=6473668
+IRIS_TLS_RESIDUE alloc=internal phase=f_untrusted_r1 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051272 blocks=12 truncated=0 scan_ms=590
+IRIS_TLS_FULL phase=f_untrusted_r1 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8059
+E (111735) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (111735) esp-tls: Failed to open new connection
+E (111735) transport_base: Failed to open a new connection
+E (111735) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_untrusted_r1 run=3 ok=0 conn_ms=920,26,0 rc=0,-1,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_untrusted_r1 extract=1 decode_us=515742 detect_us=89221 unwrap_us=31381 preprocess_us=10597 inference_us=6473636
+IRIS_TLS_RESIDUE alloc=internal phase=f_untrusted_r1 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051296 blocks=11 truncated=0 scan_ms=591
+IRIS_TLS_FULL phase=f_untrusted_r1 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8198
+E (120545) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (120545) esp-tls: Failed to open new connection
+E (120545) transport_base: Failed to open a new connection
+E (120545) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_untrusted_r1 run=4 ok=0 conn_ms=817,25,0 rc=0,-1,0 internal_start=146739 internal_min=110387 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_untrusted_r1 extract=1 decode_us=515408 detect_us=89461 unwrap_us=31382 preprocess_us=10597 inference_us=6475004
+IRIS_TLS_RESIDUE alloc=internal phase=f_untrusted_r1 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051276 blocks=11 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_untrusted_r1 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8094
+IRIS_TLS_PHASE alloc=internal phase=f_untrusted_r1 runs=5 ok=0 internal_min=110371 largest_min=106496 largest_first=106496 largest_last=106496 conn_ms_avg=454 conn_ms_max=1018 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_untrusted_r1 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=0 ok=1 conn_ms=1019,737,731 rc=0,0,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515144 detect_us=89155 unwrap_us=31371 preprocess_us=10597 inference_us=6476484
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051296 blocks=11 truncated=0 scan_ms=597
+IRIS_TLS_FULL phase=recovery run=0 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9740
+IRIS_TLS_FAULT_CASE alloc=internal case=untrusted recipient=1 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=8324 fail_ms_max=54 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+E (139975) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (139985) esp-tls: Failed to open new connection
+E (139985) transport_base: Failed to open a new connection
+E (139985) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wrong_name_r1 run=0 ok=0 conn_ms=782,231,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wrong_name_r1 extract=1 decode_us=515803 detect_us=89127 unwrap_us=31374 preprocess_us=10600 inference_us=6474570
+IRIS_TLS_RESIDUE alloc=internal phase=f_wrong_name_r1 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051272 blocks=12 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_wrong_name_r1 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8264
+E (149015) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (149015) esp-tls: Failed to open new connection
+E (149015) transport_base: Failed to open a new connection
+E (149025) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wrong_name_r1 run=1 ok=0 conn_ms=829,242,0 rc=0,-1,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wrong_name_r1 extract=1 decode_us=515817 detect_us=89244 unwrap_us=31384 preprocess_us=10597 inference_us=6475602
+IRIS_TLS_RESIDUE alloc=internal phase=f_wrong_name_r1 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051272 blocks=12 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_wrong_name_r1 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8324
+E (158025) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (158025) esp-tls: Failed to open new connection
+E (158025) transport_base: Failed to open a new connection
+E (158025) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wrong_name_r1 run=2 ok=0 conn_ms=798,230,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wrong_name_r1 extract=1 decode_us=517589 detect_us=89140 unwrap_us=31378 preprocess_us=10774 inference_us=6479096
+IRIS_TLS_RESIDUE alloc=internal phase=f_wrong_name_r1 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051272 blocks=12 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_wrong_name_r1 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8285
+E (167445) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (167445) esp-tls: Failed to open new connection
+E (167445) transport_base: Failed to open a new connection
+E (167455) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wrong_name_r1 run=3 ok=0 conn_ms=1233,226,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wrong_name_r1 extract=1 decode_us=517426 detect_us=89213 unwrap_us=31389 preprocess_us=10930 inference_us=6475613
+IRIS_TLS_RESIDUE alloc=internal phase=f_wrong_name_r1 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051296 blocks=11 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_wrong_name_r1 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8713
+E (176565) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x2700
+E (176565) esp-tls: Failed to open new connection
+E (176565) transport_base: Failed to open a new connection
+E (176565) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wrong_name_r1 run=4 ok=0 conn_ms=910,233,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wrong_name_r1 extract=1 decode_us=515282 detect_us=89094 unwrap_us=31379 preprocess_us=11108 inference_us=6474507
+IRIS_TLS_RESIDUE alloc=internal phase=f_wrong_name_r1 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051296 blocks=11 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_wrong_name_r1 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8394
+IRIS_TLS_PHASE alloc=internal phase=f_wrong_name_r1 runs=5 ok=0 internal_min=110371 largest_min=106496 largest_first=106496 largest_last=106496 conn_ms_avg=572 conn_ms_max=1233 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_wrong_name_r1 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=1 ok=1 conn_ms=1321,730,1110 rc=0,0,0 internal_start=146739 internal_min=110379 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515135 detect_us=89064 unwrap_us=31372 preprocess_us=11103 inference_us=6474413
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051296 blocks=11 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=recovery run=1 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=10411
+IRIS_TLS_FAULT_CASE alloc=internal case=wrong_name recipient=1 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=8713 fail_ms_max=242 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+E (196525) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (196525) esp-tls: Failed to open new connection
+E (196525) transport_base: Failed to open a new connection
+E (196535) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r1 run=0 ok=0 conn_ms=837,36,0 rc=0,-1,0 internal_start=146739 internal_min=110375 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r1 extract=1 decode_us=517294 detect_us=89555 unwrap_us=31497 preprocess_us=10596 inference_us=6474009
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r1 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051188 blocks=10 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_reset_r1 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8123
+E (205325) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (205325) esp-tls: Failed to open new connection
+E (205325) transport_base: Failed to open a new connection
+E (205335) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r1 run=1 ok=0 conn_ms=810,21,0 rc=0,-1,0 internal_start=146739 internal_min=110375 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r1 extract=1 decode_us=515141 detect_us=89049 unwrap_us=31371 preprocess_us=11127 inference_us=6474184
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r1 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=596
+IRIS_TLS_FULL phase=f_reset_r1 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8083
+E (214115) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (214115) esp-tls: Failed to open new connection
+E (214115) transport_base: Failed to open a new connection
+E (214115) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r1 run=2 ok=0 conn_ms=793,21,0 rc=0,-1,0 internal_start=146739 internal_min=110379 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r1 extract=1 decode_us=515559 detect_us=89162 unwrap_us=31367 preprocess_us=11105 inference_us=6474636
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r1 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_reset_r1 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8065
+E (222935) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (222935) esp-tls: Failed to open new connection
+E (222935) transport_base: Failed to open a new connection
+E (222935) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r1 run=3 ok=0 conn_ms=830,22,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r1 extract=1 decode_us=515833 detect_us=89214 unwrap_us=31381 preprocess_us=10597 inference_us=6476339
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r1 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_reset_r1 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8105
+E (231935) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (231935) esp-tls: Failed to open new connection
+E (231935) transport_base: Failed to open a new connection
+E (231935) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r1 run=4 ok=0 conn_ms=1019,21,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r1 extract=1 decode_us=515816 detect_us=89239 unwrap_us=31386 preprocess_us=10597 inference_us=6474170
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r1 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=597
+IRIS_TLS_FULL phase=f_reset_r1 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8291
+IRIS_TLS_PHASE alloc=internal phase=f_reset_r1 runs=5 ok=0 internal_min=110375 largest_min=106496 largest_first=106496 largest_last=106496 conn_ms_avg=441 conn_ms_max=1019 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_reset_r1 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=2 ok=1 conn_ms=941,728,723 rc=0,0,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515799 detect_us=89230 unwrap_us=31386 preprocess_us=10597 inference_us=6474037
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051204 blocks=11 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=recovery run=2 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9642
+IRIS_TLS_FAULT_CASE alloc=internal case=reset recipient=1 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=8291 fail_ms_max=36 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+W (256195) esp-tls: Failed to open new connection in specified timeout
+E (256195) transport_base: Failed to open a new connection
+E (256195) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r1 run=0 ok=0 conn_ms=909,5012,0 rc=0,-1,0 internal_start=146739 internal_min=110387 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r1 extract=1 decode_us=516638 detect_us=89116 unwrap_us=31392 preprocess_us=11098 inference_us=6475688
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r1 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5050972 blocks=11 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r1 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=13173
+W (270225) esp-tls: Failed to open new connection in specified timeout
+E (270225) transport_base: Failed to open a new connection
+E (270225) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r1 run=1 ok=0 conn_ms=1045,5014,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r1 extract=1 decode_us=516015 detect_us=89285 unwrap_us=31399 preprocess_us=10597 inference_us=6477214
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r1 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5050760 blocks=11 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r1 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=13313
+W (284035) esp-tls: Failed to open new connection in specified timeout
+E (284035) transport_base: Failed to open a new connection
+E (284035) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r1 run=2 ok=0 conn_ms=828,5010,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r1 extract=1 decode_us=517397 detect_us=89519 unwrap_us=31393 preprocess_us=10597 inference_us=6478748
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r1 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5050764 blocks=10 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r1 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=13093
+W (297985) esp-tls: Failed to open new connection in specified timeout
+E (297985) transport_base: Failed to open a new connection
+E (297985) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r1 run=3 ok=0 conn_ms=955,5022,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r1 extract=1 decode_us=517174 detect_us=89554 unwrap_us=31406 preprocess_us=10598 inference_us=6478743
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r1 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5050764 blocks=10 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r1 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=13233
+W (311875) esp-tls: Failed to open new connection in specified timeout
+E (311875) transport_base: Failed to open a new connection
+E (311875) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r1 run=4 ok=0 conn_ms=905,5015,0 rc=0,-1,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r1 extract=1 decode_us=517201 detect_us=89481 unwrap_us=31396 preprocess_us=10597 inference_us=6476888
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r1 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5050648 blocks=10 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_stall_r1 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=13173
+IRIS_TLS_PHASE alloc=internal phase=f_stall_r1 runs=5 ok=0 internal_min=110371 largest_min=106496 largest_first=106496 largest_last=106496 conn_ms_avg=2972 conn_ms_max=5022 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_stall_r1 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=3 ok=1 conn_ms=985,730,719 rc=0,0,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=517221 detect_us=88836 unwrap_us=31900 preprocess_us=10598 inference_us=6476511
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5050972 blocks=11 truncated=0 scan_ms=590
+IRIS_TLS_FULL phase=recovery run=3 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9687
+IRIS_TLS_FAULT_CASE alloc=internal case=stall recipient=1 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=13313 fail_ms_max=5022 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+E (331065) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (331065) esp-tls: Failed to open new connection
+E (331065) transport_base: Failed to open a new connection
+E (331065) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_refused_r1 run=0 ok=0 conn_ms=810,7,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_refused_r1 extract=1 decode_us=515862 detect_us=89429 unwrap_us=31380 preprocess_us=10938 inference_us=6479865
+IRIS_TLS_RESIDUE alloc=internal phase=f_refused_r1 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_refused_r1 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8073
+E (340075) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (340075) esp-tls: Failed to open new connection
+E (340075) transport_base: Failed to open a new connection
+E (340085) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_refused_r1 run=1 ok=0 conn_ms=1038,12,0 rc=0,-1,0 internal_start=146739 internal_min=110387 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_refused_r1 extract=1 decode_us=515823 detect_us=89208 unwrap_us=31549 preprocess_us=10598 inference_us=6474192
+IRIS_TLS_RESIDUE alloc=internal phase=f_refused_r1 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=598
+IRIS_TLS_FULL phase=f_refused_r1 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8301
+E (348865) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (348865) esp-tls: Failed to open new connection
+E (348865) transport_base: Failed to open a new connection
+E (348865) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_refused_r1 run=2 ok=0 conn_ms=805,7,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_refused_r1 extract=1 decode_us=515828 detect_us=89198 unwrap_us=31379 preprocess_us=10597 inference_us=6475815
+IRIS_TLS_RESIDUE alloc=internal phase=f_refused_r1 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_refused_r1 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8066
+E (357905) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (357905) esp-tls: Failed to open new connection
+E (357905) transport_base: Failed to open a new connection
+E (357905) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_refused_r1 run=3 ok=0 conn_ms=1052,19,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_refused_r1 extract=1 decode_us=515828 detect_us=89229 unwrap_us=31382 preprocess_us=10597 inference_us=6475033
+IRIS_TLS_RESIDUE alloc=internal phase=f_refused_r1 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=596
+IRIS_TLS_FULL phase=f_refused_r1 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8323
+E (366695) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (366695) esp-tls: Failed to open new connection
+E (366695) transport_base: Failed to open a new connection
+E (366695) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_refused_r1 run=4 ok=0 conn_ms=818,7,0 rc=0,-1,0 internal_start=146739 internal_min=110379 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_refused_r1 extract=1 decode_us=515844 detect_us=89173 unwrap_us=31370 preprocess_us=10597 inference_us=6475731
+IRIS_TLS_RESIDUE alloc=internal phase=f_refused_r1 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=592
+IRIS_TLS_FULL phase=f_refused_r1 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8077
+IRIS_TLS_PHASE alloc=internal phase=f_refused_r1 runs=5 ok=0 internal_min=110379 largest_min=106496 largest_first=106496 largest_last=106496 conn_ms_avg=458 conn_ms_max=1052 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_refused_r1 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=4 ok=1 conn_ms=1038,718,820 rc=0,0,0 internal_start=146739 internal_min=110387 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515167 detect_us=89468 unwrap_us=31468 preprocess_us=10597 inference_us=6474183
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=590
+IRIS_TLS_FULL phase=recovery run=4 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9826
+IRIS_TLS_FAULT_CASE alloc=internal case=refused recipient=1 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=8323 fail_ms_max=19 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+IRIS_TLS_RUN alloc=internal phase=f_http_error_r1 run=0 ok=0 conn_ms=1148,716,0 rc=0,-1,0 internal_start=146739 internal_min=110375 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_http_error_r1 extract=1 decode_us=515819 detect_us=89199 unwrap_us=31384 preprocess_us=10597 inference_us=6475211
+IRIS_TLS_RESIDUE alloc=internal phase=f_http_error_r1 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=592
+IRIS_TLS_FULL phase=f_http_error_r1 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9115
+IRIS_TLS_RUN alloc=internal phase=f_http_error_r1 run=1 ok=0 conn_ms=944,727,0 rc=0,-1,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_http_error_r1 extract=1 decode_us=515828 detect_us=89220 unwrap_us=31544 preprocess_us=10598 inference_us=6473651
+IRIS_TLS_RESIDUE alloc=internal phase=f_http_error_r1 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051204 blocks=11 truncated=0 scan_ms=596
+IRIS_TLS_FULL phase=f_http_error_r1 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8922
+IRIS_TLS_RUN alloc=internal phase=f_http_error_r1 run=2 ok=0 conn_ms=823,922,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_http_error_r1 extract=1 decode_us=515161 detect_us=89484 unwrap_us=31625 preprocess_us=10597 inference_us=6476051
+IRIS_TLS_RESIDUE alloc=internal phase=f_http_error_r1 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051188 blocks=10 truncated=0 scan_ms=590
+IRIS_TLS_FULL phase=f_http_error_r1 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8998
+IRIS_TLS_RUN alloc=internal phase=f_http_error_r1 run=3 ok=0 conn_ms=845,723,0 rc=0,-1,0 internal_start=146739 internal_min=110395 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_http_error_r1 extract=1 decode_us=515164 detect_us=89160 unwrap_us=31370 preprocess_us=10597 inference_us=6474029
+IRIS_TLS_RESIDUE alloc=internal phase=f_http_error_r1 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=588
+IRIS_TLS_FULL phase=f_http_error_r1 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8820
+IRIS_TLS_RUN alloc=internal phase=f_http_error_r1 run=4 ok=0 conn_ms=1047,1018,0 rc=0,-1,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_http_error_r1 extract=1 decode_us=515791 detect_us=89239 unwrap_us=31386 preprocess_us=10597 inference_us=6474647
+IRIS_TLS_RESIDUE alloc=internal phase=f_http_error_r1 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=591
+IRIS_TLS_FULL phase=f_http_error_r1 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9316
+IRIS_TLS_PHASE alloc=internal phase=f_http_error_r1 runs=5 ok=0 internal_min=110371 largest_min=106496 largest_first=106496 largest_last=106496 conn_ms_avg=891 conn_ms_max=1148 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_http_error_r1 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=5 ok=1 conn_ms=847,714,830 rc=0,0,0 internal_start=146739 internal_min=110379 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515809 detect_us=89225 unwrap_us=31381 preprocess_us=10597 inference_us=6473569
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=5 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051204 blocks=11 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=recovery run=5 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9641
+IRIS_TLS_FAULT_CASE alloc=internal case=http_error recipient=1 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=9316 fail_ms_max=1018 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+IRIS_TLS_RUN alloc=internal phase=f_no_response_r1 run=0 ok=0 conn_ms=820,741,0 rc=0,-1,0 internal_start=146739 internal_min=110387 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_no_response_r1 extract=1 decode_us=515377 detect_us=89177 unwrap_us=31369 preprocess_us=10597 inference_us=6476023
+IRIS_TLS_RESIDUE alloc=internal phase=f_no_response_r1 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051188 blocks=10 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_no_response_r1 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8813
+IRIS_TLS_RUN alloc=internal phase=f_no_response_r1 run=1 ok=0 conn_ms=823,719,0 rc=0,-1,0 internal_start=146739 internal_min=110375 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_no_response_r1 extract=1 decode_us=515727 detect_us=89229 unwrap_us=31382 preprocess_us=10597 inference_us=6473355
+IRIS_TLS_RESIDUE alloc=internal phase=f_no_response_r1 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051188 blocks=10 truncated=0 scan_ms=596
+IRIS_TLS_FULL phase=f_no_response_r1 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8792
+IRIS_TLS_RUN alloc=internal phase=f_no_response_r1 run=2 ok=0 conn_ms=1036,722,0 rc=0,-1,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_no_response_r1 extract=1 decode_us=515291 detect_us=89185 unwrap_us=31379 preprocess_us=10597 inference_us=6474416
+IRIS_TLS_RESIDUE alloc=internal phase=f_no_response_r1 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051184 blocks=11 truncated=0 scan_ms=588
+IRIS_TLS_FULL phase=f_no_response_r1 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9010
+IRIS_TLS_RUN alloc=internal phase=f_no_response_r1 run=3 ok=0 conn_ms=839,919,0 rc=0,-1,0 internal_start=146739 internal_min=110379 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_no_response_r1 extract=1 decode_us=515811 detect_us=89333 unwrap_us=31387 preprocess_us=10598 inference_us=6477009
+IRIS_TLS_RESIDUE alloc=internal phase=f_no_response_r1 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051188 blocks=10 truncated=0 scan_ms=596
+IRIS_TLS_FULL phase=f_no_response_r1 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9012
+IRIS_TLS_RUN alloc=internal phase=f_no_response_r1 run=4 ok=0 conn_ms=815,735,0 rc=0,-1,0 internal_start=146739 internal_min=110379 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_no_response_r1 extract=1 decode_us=515743 detect_us=89294 unwrap_us=31390 preprocess_us=10597 inference_us=6476437
+IRIS_TLS_RESIDUE alloc=internal phase=f_no_response_r1 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051188 blocks=10 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_no_response_r1 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8803
+IRIS_TLS_PHASE alloc=internal phase=f_no_response_r1 runs=5 ok=0 internal_min=110371 largest_min=106496 largest_first=106496 largest_last=106496 conn_ms_avg=817 conn_ms_max=1036 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_no_response_r1 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=6 ok=1 conn_ms=1041,989,750 rc=0,0,0 internal_start=146739 internal_min=110371 largest_after=106496 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515146 detect_us=89162 unwrap_us=31374 preprocess_us=10597 inference_us=6479557
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=6 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146700/5051180 blocks=10 truncated=0 scan_ms=590
+IRIS_TLS_FULL phase=recovery run=6 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=10037
+IRIS_TLS_FAULT_CASE alloc=internal case=no_response recipient=1 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=9012 fail_ms_max=919 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+E (510565) esp-tls-mbedtls: read error :-0x004C
+E (510565) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r1 run=0 ok=0 conn_ms=852,6650,0 rc=0,-1,0 internal_start=146739 internal_min=110387 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r1 extract=1 decode_us=515804 detect_us=89329 unwrap_us=31385 preprocess_us=10598 inference_us=6474323
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r1 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050956 blocks=13 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_drip_r1 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14753
+E (526035) esp-tls-mbedtls: read error :-0x004C
+E (526035) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r1 run=1 ok=0 conn_ms=1042,6459,0 rc=0,-1,0 internal_start=146607 internal_min=110247 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r1 extract=1 decode_us=515163 detect_us=89151 unwrap_us=31367 preprocess_us=10597 inference_us=6475673
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r1 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050952 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_drip_r1 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+E (541505) esp-tls-mbedtls: read error :-0x004C
+E (541505) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r1 run=2 ok=0 conn_ms=825,6678,0 rc=0,-1,0 internal_start=146607 internal_min=110263 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r1 extract=1 decode_us=515923 detect_us=89229 unwrap_us=31383 preprocess_us=10597 inference_us=6474024
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r1 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_drip_r1 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+E (556975) esp-tls-mbedtls: read error :-0x004C
+E (556975) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r1 run=3 ok=0 conn_ms=819,6681,0 rc=0,-1,0 internal_start=146607 internal_min=110263 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r1 extract=1 decode_us=516151 detect_us=89206 unwrap_us=31385 preprocess_us=10597 inference_us=6476350
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r1 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050840 blocks=13 truncated=0 scan_ms=596
+IRIS_TLS_FULL phase=f_drip_r1 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14753
+E (572445) esp-tls-mbedtls: read error :-0x004C
+E (572445) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r1 run=4 ok=0 conn_ms=953,6548,0 rc=0,-1,0 internal_start=146607 internal_min=110263 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r1 extract=1 decode_us=515839 detect_us=89176 unwrap_us=31374 preprocess_us=10932 inference_us=6475366
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r1 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050832 blocks=13 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_drip_r1 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14753
+IRIS_TLS_PHASE alloc=internal phase=f_drip_r1 runs=5 ok=0 internal_min=110247 largest_min=73728 largest_first=73728 largest_last=73728 conn_ms_avg=3751 conn_ms_max=6681 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_drip_r1 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=7 ok=1 conn_ms=811,730,724 rc=0,0,0 internal_start=146607 internal_min=110243 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515146 detect_us=89058 unwrap_us=31368 preprocess_us=11117 inference_us=6477071
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=7 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=589
+IRIS_TLS_FULL phase=recovery run=7 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9518
+IRIS_TLS_FAULT_CASE alloc=internal case=drip recipient=1 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=14754 fail_ms_max=6681 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+E (590725) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (590735) esp-tls: Failed to open new connection
+E (590735) transport_base: Failed to open a new connection
+E (590735) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r0 run=0 ok=0 conn_ms=93,0,0 rc=-1,0,0 internal_start=146607 internal_min=117095 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r0 extract=1 decode_us=515155 detect_us=89395 unwrap_us=31369 preprocess_us=10695 inference_us=6475063
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r0 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051164 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_reset_r0 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=7344
+E (598825) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (598825) esp-tls: Failed to open new connection
+E (598825) transport_base: Failed to open a new connection
+E (598825) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r0 run=1 ok=0 conn_ms=124,0,0 rc=-1,0,0 internal_start=146607 internal_min=117095 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r0 extract=1 decode_us=515398 detect_us=89536 unwrap_us=31377 preprocess_us=10597 inference_us=6475061
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r0 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051164 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_reset_r0 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=7375
+E (606905) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (606905) esp-tls: Failed to open new connection
+E (606905) transport_base: Failed to open a new connection
+E (606915) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r0 run=2 ok=0 conn_ms=124,0,0 rc=-1,0,0 internal_start=146607 internal_min=117095 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r0 extract=1 decode_us=515727 detect_us=89293 unwrap_us=31387 preprocess_us=10597 inference_us=6473551
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r0 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051164 blocks=14 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_reset_r0 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=7374
+E (615205) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (615205) esp-tls: Failed to open new connection
+E (615205) transport_base: Failed to open a new connection
+E (615205) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r0 run=3 ok=0 conn_ms=327,0,0 rc=-1,0,0 internal_start=146607 internal_min=117095 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r0 extract=1 decode_us=515824 detect_us=89222 unwrap_us=31376 preprocess_us=10597 inference_us=6473571
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r0 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051164 blocks=14 truncated=0 scan_ms=592
+IRIS_TLS_FULL phase=f_reset_r0 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=7577
+E (623295) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (623295) esp-tls: Failed to open new connection
+E (623295) transport_base: Failed to open a new connection
+E (623295) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r0 run=4 ok=0 conn_ms=128,0,0 rc=-1,0,0 internal_start=146607 internal_min=117095 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r0 extract=1 decode_us=515877 detect_us=89263 unwrap_us=31386 preprocess_us=10597 inference_us=6474333
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r0 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051164 blocks=14 truncated=0 scan_ms=590
+IRIS_TLS_FULL phase=f_reset_r0 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=7379
+IRIS_TLS_PHASE alloc=internal phase=f_reset_r0 runs=5 ok=0 internal_min=117095 largest_min=73728 largest_first=73728 largest_last=73728 conn_ms_avg=159 conn_ms_max=327 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_reset_r0 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=8 ok=1 conn_ms=959,910,897 rc=0,0,0 internal_start=146607 internal_min=110255 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515582 detect_us=89238 unwrap_us=31382 preprocess_us=10597 inference_us=6474304
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=8 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=590
+IRIS_TLS_FULL phase=recovery run=8 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=10017
+IRIS_TLS_FAULT_CASE alloc=internal case=reset recipient=0 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=7577 fail_ms_max=327 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+W (647025) esp-tls: Failed to open new connection in specified timeout
+E (647025) transport_base: Failed to open a new connection
+E (647025) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r0 run=0 ok=0 conn_ms=5033,0,0 rc=-1,0,0 internal_start=146607 internal_min=116783 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r0 extract=1 decode_us=515981 detect_us=88842 unwrap_us=31905 preprocess_us=10597 inference_us=6473705
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r0 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050944 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r0 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=12283
+W (660035) esp-tls: Failed to open new connection in specified timeout
+E (660035) transport_base: Failed to open a new connection
+E (660035) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r0 run=1 ok=0 conn_ms=5040,0,0 rc=-1,0,0 internal_start=146607 internal_min=117095 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r0 extract=1 decode_us=516070 detect_us=88842 unwrap_us=31896 preprocess_us=10597 inference_us=6476927
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r0 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050740 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r0 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=12293
+W (673245) esp-tls: Failed to open new connection in specified timeout
+E (673245) transport_base: Failed to open a new connection
+E (673245) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r0 run=2 ok=0 conn_ms=5237,0,0 rc=-1,0,0 internal_start=146607 internal_min=117095 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r0 extract=1 decode_us=516295 detect_us=88837 unwrap_us=31907 preprocess_us=10597 inference_us=6479701
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r0 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050608 blocks=15 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_stall_r0 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=12494
+W (686345) esp-tls: Failed to open new connection in specified timeout
+E (686345) transport_base: Failed to open a new connection
+E (686345) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r0 run=3 ok=0 conn_ms=5128,0,0 rc=-1,0,0 internal_start=146607 internal_min=117095 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r0 extract=1 decode_us=516146 detect_us=88941 unwrap_us=31909 preprocess_us=10597 inference_us=6478875
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r0 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050736 blocks=15 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r0 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=12383
+W (699655) esp-tls: Failed to open new connection in specified timeout
+E (699655) transport_base: Failed to open a new connection
+E (699655) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r0 run=4 ok=0 conn_ms=5338,0,0 rc=-1,0,0 internal_start=146607 internal_min=117095 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r0 extract=1 decode_us=515517 detect_us=88942 unwrap_us=31896 preprocess_us=10597 inference_us=6478739
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r0 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050736 blocks=15 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r0 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=12593
+IRIS_TLS_PHASE alloc=internal phase=f_stall_r0 runs=5 ok=0 internal_min=116783 largest_min=73728 largest_first=73728 largest_last=73728 conn_ms_avg=5155 conn_ms_max=5338 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_stall_r0 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=9 ok=1 conn_ms=780,748,894 rc=0,0,0 internal_start=146607 internal_min=110259 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515753 detect_us=89178 unwrap_us=32091 preprocess_us=10597 inference_us=6478586
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=9 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050952 blocks=14 truncated=0 scan_ms=590
+IRIS_TLS_FULL phase=recovery run=9 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9677
+IRIS_TLS_FAULT_CASE alloc=internal case=stall recipient=0 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=12593 fail_ms_max=5338 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+E (725515) esp-tls-mbedtls: read error :-0x004C
+E (725515) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r0 run=0 ok=0 conn_ms=7498,0,0 rc=-1,0,0 internal_start=146607 internal_min=110263 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r0 extract=1 decode_us=516130 detect_us=89290 unwrap_us=31390 preprocess_us=10597 inference_us=6479384
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r0 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050944 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_drip_r0 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+E (740985) esp-tls-mbedtls: read error :-0x004C
+E (740985) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r0 run=1 ok=0 conn_ms=7503,0,0 rc=-1,0,0 internal_start=146607 internal_min=110263 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r0 extract=1 decode_us=515292 detect_us=89159 unwrap_us=31375 preprocess_us=10597 inference_us=6474448
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r0 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050816 blocks=15 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_drip_r0 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+E (756455) esp-tls-mbedtls: read error :-0x004C
+E (756455) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r0 run=2 ok=0 conn_ms=7503,0,0 rc=-1,0,0 internal_start=146607 internal_min=110255 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r0 extract=1 decode_us=515824 detect_us=89180 unwrap_us=31373 preprocess_us=10597 inference_us=6474137
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r0 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050944 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_drip_r0 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+E (771925) esp-tls-mbedtls: read error :-0x004C
+E (771925) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r0 run=3 ok=0 conn_ms=7503,0,0 rc=-1,0,0 internal_start=146607 internal_min=110263 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r0 extract=1 decode_us=515145 detect_us=89058 unwrap_us=31366 preprocess_us=11100 inference_us=6474481
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r0 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050944 blocks=14 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_drip_r0 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+E (787395) esp-tls-mbedtls: read error :-0x004C
+E (787395) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r0 run=4 ok=0 conn_ms=7503,0,0 rc=-1,0,0 internal_start=146607 internal_min=110239 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r0 extract=1 decode_us=515833 detect_us=89103 unwrap_us=31372 preprocess_us=10599 inference_us=6473952
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r0 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050816 blocks=15 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_drip_r0 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+IRIS_TLS_PHASE alloc=internal phase=f_drip_r0 runs=5 ok=0 internal_min=110239 largest_min=73728 largest_first=73728 largest_last=73728 conn_ms_avg=7502 conn_ms_max=7503 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_drip_r0 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=10 ok=1 conn_ms=968,747,723 rc=0,0,0 internal_start=146607 internal_min=110255 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=515289 detect_us=89076 unwrap_us=31719 preprocess_us=10597 inference_us=6474139
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=10 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146220/5051184 blocks=14 truncated=0 scan_ms=598
+IRIS_TLS_FULL phase=recovery run=10 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9689
+IRIS_TLS_FAULT_CASE alloc=internal case=drip recipient=0 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=14754 fail_ms_max=7503 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+E (807565) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (807565) esp-tls: Failed to open new connection
+E (807565) transport_base: Failed to open a new connection
+E (807565) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r2 run=0 ok=0 conn_ms=1044,735,20 rc=0,0,-1 internal_start=146607 internal_min=110239 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r2 extract=1 decode_us=515463 detect_us=89562 unwrap_us=31380 preprocess_us=10597 inference_us=6473890
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r2 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=589
+IRIS_TLS_FULL phase=f_reset_r2 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9049
+E (817285) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (817285) esp-tls: Failed to open new connection
+E (817285) transport_base: Failed to open a new connection
+E (817285) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r2 run=1 ok=0 conn_ms=796,941,21 rc=0,0,-1 internal_start=146607 internal_min=110247 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r2 extract=1 decode_us=515296 detect_us=89094 unwrap_us=31374 preprocess_us=10599 inference_us=6474919
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r2 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051184 blocks=14 truncated=0 scan_ms=589
+IRIS_TLS_FULL phase=f_reset_r2 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9010
+E (827105) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (827105) esp-tls: Failed to open new connection
+E (827105) transport_base: Failed to open a new connection
+E (827115) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r2 run=2 ok=0 conn_ms=803,1023,31 rc=0,0,-1 internal_start=146607 internal_min=110247 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r2 extract=1 decode_us=515656 detect_us=89123 unwrap_us=31385 preprocess_us=11111 inference_us=6477202
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r2 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=597
+IRIS_TLS_FULL phase=f_reset_r2 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9112
+E (836925) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (836925) esp-tls: Failed to open new connection
+E (836925) transport_base: Failed to open a new connection
+E (836925) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r2 run=3 ok=0 conn_ms=1003,826,21 rc=0,0,-1 internal_start=146607 internal_min=110263 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r2 extract=1 decode_us=515820 detect_us=89230 unwrap_us=31385 preprocess_us=11092 inference_us=6474335
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r2 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=596
+IRIS_TLS_FULL phase=f_reset_r2 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9101
+E (846975) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7280
+E (846975) esp-tls: Failed to open new connection
+E (846985) transport_base: Failed to open a new connection
+E (846985) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_reset_r2 run=4 ok=0 conn_ms=1327,735,20 rc=0,0,-1 internal_start=146607 internal_min=110239 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_reset_r2 extract=1 decode_us=515804 detect_us=89184 unwrap_us=31377 preprocess_us=10597 inference_us=6473913
+IRIS_TLS_RESIDUE alloc=internal phase=f_reset_r2 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_reset_r2 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9334
+IRIS_TLS_PHASE alloc=internal phase=f_reset_r2 runs=5 ok=0 internal_min=110239 largest_min=73728 largest_first=73728 largest_last=73728 conn_ms_avg=623 conn_ms_max=1327 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_reset_r2 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=11 ok=1 conn_ms=800,1023,1031 rc=0,0,0 internal_start=146607 internal_min=110239 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=517604 detect_us=89154 unwrap_us=31381 preprocess_us=10599 inference_us=6474333
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=11 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=592
+IRIS_TLS_FULL phase=recovery run=11 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=10105
+IRIS_TLS_FAULT_CASE alloc=internal case=reset recipient=2 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=9334 fail_ms_max=31 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+W (873055) esp-tls: Failed to open new connection in specified timeout
+E (873055) transport_base: Failed to open a new connection
+E (873055) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r2 run=0 ok=0 conn_ms=1460,805,5017 rc=0,0,-1 internal_start=146607 internal_min=110239 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r2 extract=1 decode_us=515482 detect_us=89578 unwrap_us=31373 preprocess_us=10597 inference_us=6474025
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r2 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050836 blocks=14 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_stall_r2 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14533
+W (887805) esp-tls: Failed to open new connection in specified timeout
+E (887805) transport_base: Failed to open a new connection
+E (887805) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r2 run=1 ok=0 conn_ms=940,825,5011 rc=0,0,-1 internal_start=146607 internal_min=110243 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r2 extract=1 decode_us=516114 detect_us=89273 unwrap_us=31561 preprocess_us=10598 inference_us=6479051
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r2 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050620 blocks=13 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_stall_r2 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14033
+W (902575) esp-tls: Failed to open new connection in specified timeout
+E (902575) transport_base: Failed to open a new connection
+E (902575) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r2 run=2 ok=0 conn_ms=1039,744,5014 rc=0,0,-1 internal_start=146607 internal_min=110239 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r2 extract=1 decode_us=515851 detect_us=89546 unwrap_us=31376 preprocess_us=10597 inference_us=6478031
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r2 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050740 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r2 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14053
+W (917395) esp-tls: Failed to open new connection in specified timeout
+E (917395) transport_base: Failed to open a new connection
+E (917395) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r2 run=3 ok=0 conn_ms=1020,815,5014 rc=0,0,-1 internal_start=146607 internal_min=110239 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r2 extract=1 decode_us=515571 detect_us=89197 unwrap_us=31381 preprocess_us=11146 inference_us=6477301
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r2 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050736 blocks=15 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r2 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14103
+W (931945) esp-tls: Failed to open new connection in specified timeout
+E (931945) transport_base: Failed to open a new connection
+E (931945) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_stall_r2 run=4 ok=0 conn_ms=836,726,5014 rc=0,0,-1 internal_start=146607 internal_min=110259 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_stall_r2 extract=1 decode_us=516757 detect_us=89322 unwrap_us=31403 preprocess_us=10746 inference_us=6478728
+IRIS_TLS_RESIDUE alloc=internal phase=f_stall_r2 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050736 blocks=15 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_stall_r2 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=13833
+IRIS_TLS_PHASE alloc=internal phase=f_stall_r2 runs=5 ok=0 internal_min=110239 largest_min=73728 largest_first=73728 largest_last=73728 conn_ms_avg=2285 conn_ms_max=5017 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_stall_r2 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=12 ok=1 conn_ms=925,833,725 rc=0,0,0 internal_start=146607 internal_min=110247 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=516151 detect_us=89274 unwrap_us=31399 preprocess_us=10598 inference_us=6478343
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=12 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050952 blocks=14 truncated=0 scan_ms=590
+IRIS_TLS_FULL phase=recovery run=12 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9737
+IRIS_TLS_FAULT_CASE alloc=internal case=stall recipient=2 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=14533 fail_ms_max=5017 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+E (957865) esp-tls-mbedtls: read error :-0x004C
+E (957865) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r2 run=0 ok=0 conn_ms=837,806,5854 rc=0,0,-1 internal_start=146607 internal_min=110259 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r2 extract=1 decode_us=515614 detect_us=89206 unwrap_us=31379 preprocess_us=10738 inference_us=6480317
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r2 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050956 blocks=13 truncated=0 scan_ms=593
+IRIS_TLS_FULL phase=f_drip_r2 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+E (973335) esp-tls-mbedtls: read error :-0x004C
+E (973335) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r2 run=1 ok=0 conn_ms=821,729,5953 rc=0,0,-1 internal_start=146607 internal_min=110243 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r2 extract=1 decode_us=515728 detect_us=89256 unwrap_us=31385 preprocess_us=10597 inference_us=6474072
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r2 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050820 blocks=15 truncated=0 scan_ms=595
+IRIS_TLS_FULL phase=f_drip_r2 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+E (988805) esp-tls-mbedtls: read error :-0x004C
+E (988805) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r2 run=2 ok=0 conn_ms=798,723,5981 rc=0,0,-1 internal_start=146607 internal_min=110239 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r2 extract=1 decode_us=517776 detect_us=89166 unwrap_us=31393 preprocess_us=11104 inference_us=6474487
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r2 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=592
+IRIS_TLS_FULL phase=f_drip_r2 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+E (1004275) esp-tls-mbedtls: read error :-0x004C
+E (1004275) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r2 run=3 ok=0 conn_ms=1010,728,5763 rc=0,0,-1 internal_start=146607 internal_min=110247 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r2 extract=1 decode_us=515457 detect_us=89434 unwrap_us=31370 preprocess_us=11122 inference_us=6475236
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r2 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050952 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_drip_r2 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14753
+E (1019745) esp-tls-mbedtls: read error :-0x004C
+E (1019745) transport_base: esp_tls_conn_read error, errno=Socket is not connected
+IRIS_TLS_RUN alloc=internal phase=f_drip_r2 run=4 ok=0 conn_ms=907,722,5873 rc=0,0,-1 internal_start=146607 internal_min=110263 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_drip_r2 extract=1 decode_us=515591 detect_us=89114 unwrap_us=31384 preprocess_us=10599 inference_us=6474503
+IRIS_TLS_RESIDUE alloc=internal phase=f_drip_r2 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5050948 blocks=13 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_drip_r2 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=14754
+IRIS_TLS_PHASE alloc=internal phase=f_drip_r2 runs=5 ok=0 internal_min=110239 largest_min=73728 largest_first=73728 largest_last=73728 conn_ms_avg=2500 conn_ms_max=5981 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_drip_r2 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=13 ok=1 conn_ms=789,719,830 rc=0,0,0 internal_start=146607 internal_min=110247 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=517664 detect_us=89485 unwrap_us=31910 preprocess_us=10597 inference_us=6475065
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=13 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051168 blocks=13 truncated=0 scan_ms=588
+IRIS_TLS_FULL phase=recovery run=13 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9589
+IRIS_TLS_FAULT_CASE alloc=internal case=drip recipient=2 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=0 network_lost=0 request_ms_max=14754 fail_ms_max=5981 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+IRIS_TLS_WIFI_DROP stop=1
+E (1039385) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x004E
+E (1039385) esp-tls: Failed to open new connection
+E (1039385) transport_base: Failed to open a new connection
+E (1039385) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wifi_drop_r1 run=0 ok=0 conn_ms=933,444,0 rc=0,-1,0 internal_start=146607 internal_min=108075 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wifi_drop_r1 extract=1 decode_us=515834 detect_us=89208 unwrap_us=31375 preprocess_us=10597 inference_us=6475025
+IRIS_TLS_RESIDUE alloc=internal phase=f_wifi_drop_r1 run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=151568/5054600 blocks=16 truncated=0 scan_ms=591
+IRIS_TLS_FULL phase=f_wifi_drop_r1 run=0 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8628
+IRIS_TLS_WAIT_PEER ssid=IRIS-S3-1024
+[mac] join IRIS-S3-1024 attempt 1: rc=0 
+IRIS_TLS_WIFI_RESTART ok=1
+IRIS_TLS_WIFI_DROP stop=1
+E (1060725) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x004E
+E (1060725) esp-tls: Failed to open new connection
+E (1060725) transport_base: Failed to open a new connection
+E (1060725) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wifi_drop_r1 run=1 ok=0 conn_ms=795,436,0 rc=0,-1,0 internal_start=146607 internal_min=108075 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wifi_drop_r1 extract=1 decode_us=522289 detect_us=89191 unwrap_us=32781 preprocess_us=10801 inference_us=6530091
+IRIS_TLS_RESIDUE alloc=internal phase=f_wifi_drop_r1 run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=151568/5054600 blocks=14 truncated=0 scan_ms=592
+IRIS_TLS_FULL phase=f_wifi_drop_r1 run=1 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8541
+IRIS_TLS_WAIT_PEER ssid=IRIS-S3-1024
+[mac] join IRIS-S3-1024 attempt 1: rc=0 
+IRIS_TLS_WIFI_RESTART ok=1
+IRIS_TLS_WIFI_DROP stop=1
+E (1083095) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x004E
+E (1083095) esp-tls: Failed to open new connection
+E (1083095) transport_base: Failed to open a new connection
+E (1083095) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wifi_drop_r1 run=2 ok=0 conn_ms=911,439,0 rc=0,-1,0 internal_start=146607 internal_min=108075 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wifi_drop_r1 extract=1 decode_us=522639 detect_us=92889 unwrap_us=31749 preprocess_us=10599 inference_us=6491105
+IRIS_TLS_RESIDUE alloc=internal phase=f_wifi_drop_r1 run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=151568/5054608 blocks=14 truncated=0 scan_ms=592
+IRIS_TLS_FULL phase=f_wifi_drop_r1 run=2 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8637
+IRIS_TLS_WAIT_PEER ssid=IRIS-S3-1024
+[mac] join IRIS-S3-1024 attempt 1: rc=0 
+IRIS_TLS_WIFI_RESTART ok=1
+IRIS_TLS_WIFI_DROP stop=1
+E (1105355) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x004E
+E (1105355) esp-tls: Failed to open new connection
+E (1105355) transport_base: Failed to open a new connection
+E (1105355) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wifi_drop_r1 run=3 ok=0 conn_ms=810,437,0 rc=0,-1,0 internal_start=146607 internal_min=108075 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wifi_drop_r1 extract=1 decode_us=524160 detect_us=90573 unwrap_us=31379 preprocess_us=10596 inference_us=6492319
+IRIS_TLS_RESIDUE alloc=internal phase=f_wifi_drop_r1 run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=151568/5054608 blocks=14 truncated=0 scan_ms=594
+IRIS_TLS_FULL phase=f_wifi_drop_r1 run=3 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8534
+IRIS_TLS_WAIT_PEER ssid=IRIS-S3-1024
+[mac] join IRIS-S3-1024 attempt 1: rc=0 
+IRIS_TLS_WIFI_RESTART ok=1
+IRIS_TLS_WIFI_DROP stop=1
+E (1127625) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x004E
+E (1127625) esp-tls: Failed to open new connection
+E (1127625) transport_base: Failed to open a new connection
+E (1127625) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=internal phase=f_wifi_drop_r1 run=4 ok=0 conn_ms=818,437,0 rc=0,-1,0 internal_start=146607 internal_min=108075 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=f_wifi_drop_r1 extract=1 decode_us=519885 detect_us=89701 unwrap_us=32388 preprocess_us=11683 inference_us=6496013
+IRIS_TLS_RESIDUE alloc=internal phase=f_wifi_drop_r1 run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=151568/5054608 blocks=14 truncated=0 scan_ms=592
+IRIS_TLS_FULL phase=f_wifi_drop_r1 run=4 status=9 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=8532
+IRIS_TLS_WAIT_PEER ssid=IRIS-S3-1024
+[mac] join IRIS-S3-1024 attempt 1: rc=0 
+IRIS_TLS_WIFI_RESTART ok=1
+IRIS_TLS_PHASE alloc=internal phase=f_wifi_drop_r1 runs=5 ok=0 internal_min=108075 largest_min=73728 largest_first=73728 largest_last=73728 conn_ms_avg=646 conn_ms_max=933 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=f_wifi_drop_r1 runs=5 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=internal phase=recovery run=14 ok=1 conn_ms=1110,747,718 rc=0,0,0 internal_start=146607 internal_min=110239 largest_after=73728 stack_min=568 pool_peak=0 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=recovery extract=1 decode_us=520131 detect_us=89678 unwrap_us=32626 preprocess_us=10998 inference_us=6496472
+IRIS_TLS_RESIDUE alloc=internal phase=recovery run=14 share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=146560/5051256 blocks=11 truncated=0 scan_ms=589
+IRIS_TLS_FULL phase=recovery run=14 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2933280 request_ms=9857
+IRIS_TLS_FAULT_CASE alloc=internal case=wifi_drop recipient=1 runs=5 transport=5 unclean=0 secret_runs=0 buffer_runs=0 over_lifetime=0 drops=5 network_lost=0 request_ms_max=8637 fail_ms_max=444 pool_leak_max=0 pool_residue_max=0 recovery=1 result=PASS
+IRIS_TLS_PHASE alloc=internal phase=recovery runs=15 ok=15 internal_min=110239 largest_min=73728 largest_first=106496 largest_last=73728 conn_ms_avg=852 conn_ms_max=1321 pool_capacity=0 pool_peak_max=0 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=internal phase=recovery runs=15 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_FAULT_DONE alloc=internal result=PASS recovery=15/15 internal_before=146827 internal_after=146607 largest_before=106496 largest_after=73728
+IRIS_TLS_DONE alloc=internal result=PASS full=3/3 seq=0/0 conc=0/0 internal_free=153111 internal_largest=73728

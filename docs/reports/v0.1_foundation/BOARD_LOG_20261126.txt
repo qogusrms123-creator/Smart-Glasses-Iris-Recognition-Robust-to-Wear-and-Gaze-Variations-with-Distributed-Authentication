@@ -1,0 +1,119 @@
+=== 기존 V3 부팅 ===
+I (968) esp_psram: Found 8MB PSRAM device
+I (1391) app_init: Project name:     iris_s3_live
+I (1391) app_init: ESP-IDF:          v5.5.5
+I (1395) IRIS_S3: FIRMWARE=iris_s3_live; FINAL_CROP_V3_FP32 BOARD_CROP_UNWRAP protocol=12; XGA MJPEG preview, SHOT = board JPEG decode + iris detect + Rubber Sheet 512x64 + FP32 inference
+I (1895) IRIS_S3: FP32 MODEL layers=79 weights=3978080 bytes (flash, read in place) psram=1028640 bytes (activations, scratch, weight cache) cores=2 output=128 x FP32
+I (1895) IRIS_S3: MODEL INPUT rubber_sheet 512x64 (no resizing)
+I (4495) IRIS_S3: CROP SELF TEST PASS (bit-exact)
+I (4495) IRIS_S3: OUTPUT PASS fp32 cosine=1.0000000 max_abs_diff=1.04e-07 (vs onnxruntime)
+I (5215) IRIS_LIVE: CAMERA_MODE sensor=0x5640 xclk=20000000 psram_free=4931444 largest=4849664
+WIFI_READY
+
+=== B4 A 기본 부팅과 RAM ===
+I (975) esp_psram: Found 8MB PSRAM device
+I (1398) app_init: Project name:     iris_s3_b4_a
+I (1403) IRIS_S3: FIRMWARE=iris_s3_b4_a; B4_A_FP32_NATIVE protocol=13 input=512x64 model_sha256=436c8029f1b7bc29de340accfe7d9b7618779e37178405d998dd6544d1f02c7f
+I (1883) IRIS_S3: MEMORY phase=before_model psram_total=8388608 psram_used=2416 psram_free=8386192 psram_min_free=8386192 psram_largest=8257536 internal_free=257403
+I (1903) IRIS_S3: FP32 MODEL layers=80 weights=4019168 bytes (flash, read in place) psram=1028640 bytes (activations, scratch, weight cache) cores=2 output=128 x FP32
+I (1903) IRIS_S3: MEMORY phase=after_model psram_total=8388608 psram_used=1031072 psram_free=7357536 psram_min_free=7357536 psram_largest=7340032 internal_free=240035
+I (1903) IRIS_S3: MEMORY phase=after_pipeline_buffers psram_total=8388608 psram_used=2898872 psram_free=5489736 psram_min_free=5489736 psram_largest=5373952 internal_free=240035
+I (6583) IRIS_S3: CROP SELF TEST timing decode_us=514675 detect_us=97111 unwrap_us=31198 preprocess_us=10592 inference_us=3812357
+I (6583) IRIS_S3: CROP SELF TEST PASS (bit-exact)
+I (6583) IRIS_S3: inference_us=3812357 inference_ms=3812.357 cores=2
+I (6583) IRIS_S3: OUTPUT PASS fp32 cosine=1.0000000 max_abs_diff=2.24e-07 (vs onnxruntime)
+I (6583) IRIS_S3: MEMORY phase=after_crop_selftest psram_total=8388608 psram_used=2898872 psram_free=5489736 psram_min_free=5489736 psram_largest=5373952 internal_free=239803
+I (7303) IRIS_LIVE: CAMERA_MODE sensor=0x5640 xclk=20000000 psram_free=4964216 largest=4849664
+I (12473) IRIS_LIVE: AF_INIT=PASS
+WIFI_READY
+
+=== 무선 비활성 보호 시험 ===
+I (833) esp_psram: Found 8MB PSRAM device
+I (1256) app_init: Project name:     iris_s3_b4_a_lab
+I (1260) IRIS_S3: FIRMWARE=iris_s3_b4_a_lab; B4_A_FP32_NATIVE protocol=13 input=512x64 model_sha256=436c8029f1b7bc29de340accfe7d9b7618779e37178405d998dd6544d1f02c7f
+I (1670) IRIS_S3: MEMORY phase=before_model psram_total=8388608 psram_used=2416 psram_free=8386192 psram_min_free=8386192 psram_largest=8257536 internal_free=338319
+I (1690) IRIS_S3: FP32 MODEL layers=80 weights=4019168 bytes (flash, read in place) psram=1028640 bytes (activations, scratch, weight cache) cores=2 output=128 x FP32
+I (1690) IRIS_S3: MEMORY phase=after_model psram_total=8388608 psram_used=1031072 psram_free=7357536 psram_min_free=7357536 psram_largest=7340032 internal_free=320951
+I (1690) IRIS_S3: MEMORY phase=after_pipeline_buffers psram_total=8388608 psram_used=2898872 psram_free=5489736 psram_min_free=5489736 psram_largest=5373952 internal_free=320951
+IRIS_RAM group=b4_fixture_mock_transport status=0 elapsed_us=4577997 internal_start_free=320951 internal_min_free=314551 internal_drop_bound=6400 psram_start_free=5489708 psram_min_free=5489708 psram_drop_bound=0 internal_end_free=320951 psram_end_free=5489708 internal_end_largest=270336 psram_end_largest=5373952 task_stack_min_free=13028
+IRIS_RAM_PHASE group=b4_fixture_mock_transport phase=captured internal_free=320951 psram_free=5489708
+IRIS_RAM_PHASE group=b4_fixture_mock_transport phase=inferred internal_free=320951 psram_free=5489708
+IRIS_RAM_PHASE group=b4_fixture_mock_transport phase=protected internal_free=320951 psram_free=5489708
+IRIS_RAM_PHASE group=b4_fixture_mock_transport phase=sent internal_free=320951 psram_free=5489708
+IRIS_LAB_STAGES group=b4_fixture_mock_transport extract=1 decode_us=512802 detect_us=96601 unwrap_us=30915 preprocess_us=10585 inference_us=3811428
+IRIS_SECURITY_FIXTURE group=b4_fixture_mock_transport result=PASS status=0 shares=3 replay_rejected=1 fixed_workspace=438 transport=mock
+
+=== 카메라·Wi-Fi 진단 1회차 ===
+I (957) esp_psram: Found 8MB PSRAM device
+I (1380) app_init: Project name:     iris_s3_b4_a_radio_lab
+I (1385) IRIS_S3: FIRMWARE=iris_s3_b4_a_radio_lab; B4_A_FP32_NATIVE protocol=13 input=512x64 model_sha256=436c8029f1b7bc29de340accfe7d9b7618779e37178405d998dd6544d1f02c7f
+I (1855) IRIS_S3: MEMORY phase=before_model psram_total=8388608 psram_used=2416 psram_free=8386192 psram_min_free=8386192 psram_largest=8257536 internal_free=266547
+I (1875) IRIS_S3: FP32 MODEL layers=80 weights=4019168 bytes (flash, read in place) psram=1028640 bytes (activations, scratch, weight cache) cores=2 output=128 x FP32
+I (1875) IRIS_S3: MEMORY phase=after_model psram_total=8388608 psram_used=1031072 psram_free=7357536 psram_min_free=7357536 psram_largest=7340032 internal_free=249179
+I (1875) IRIS_S3: MEMORY phase=after_pipeline_buffers psram_total=8388608 psram_used=2898872 psram_free=5489736 psram_min_free=5489736 psram_largest=5373952 internal_free=249179
+I (2595) IRIS_LIVE: CAMERA_MODE sensor=0x5640 xclk=20000000 psram_free=4964216 largest=4849664
+I (7765) IRIS_LIVE: AF_INIT=PASS
+I (7875) IRIS_LIVE: IRIS_CAMERA_LAB ready=1 autofocus=1 raw_http=off
+IRIS_RAM group=b4_live_camera_radio_mock status=-1 elapsed_us=727224 internal_start_free=164663 internal_min_free=164663 internal_drop_bound=0 psram_start_free=4898732 psram_min_free=4898716 psram_drop_bound=16 internal_end_free=164663 psram_end_free=4898732 internal_end_largest=122880 psram_end_largest=4849664 task_stack_min_free=12480
+IRIS_RAM_PHASE group=b4_live_camera_radio_mock phase=captured internal_free=164663 psram_free=4898732
+IRIS_LAB_STAGES group=b4_live_camera_radio_mock extract=0 decode_us=479819 detect_us=54438 unwrap_us=0 preprocess_us=0 inference_us=0
+IRIS_SECURITY_FIXTURE group=b4_live_camera_radio_mock result=FAIL status=6 shares=0 replay_rejected=1 fixed_workspace=438 transport=mock
+IRIS_CAMERA_LAB captured=1 jpeg_bytes=29153 live_extract=0 protected=0
+IRIS_RAM group=b4_reference_radio_baseline status=0 elapsed_us=4593621 internal_start_free=164663 internal_min_free=158515 internal_drop_bound=6148 psram_start_free=4898732 psram_min_free=4898548 psram_drop_bound=184 internal_end_free=164663 psram_end_free=4898740 internal_end_largest=122880 psram_end_largest=4849664 task_stack_min_free=12480
+IRIS_RAM_PHASE group=b4_reference_radio_baseline phase=captured internal_free=164663 psram_free=4898732
+IRIS_RAM_PHASE group=b4_reference_radio_baseline phase=inferred internal_free=164663 psram_free=4898740
+IRIS_LAB_STAGES group=b4_reference_radio_baseline extract=1 decode_us=517264 detect_us=97709 unwrap_us=31211 preprocess_us=10618 inference_us=3823829
+IRIS_RAM group=b4_reference_radio_protected status=0 elapsed_us=4593636 internal_start_free=164663 internal_min_free=158515 internal_drop_bound=6148 psram_start_free=4898740 psram_min_free=4898548 psram_drop_bound=192 internal_end_free=164663 psram_end_free=4898732 internal_end_largest=122880 psram_end_largest=4849664 task_stack_min_free=12352
+IRIS_RAM_PHASE group=b4_reference_radio_protected phase=captured internal_free=164663 psram_free=4898740
+IRIS_RAM_PHASE group=b4_reference_radio_protected phase=inferred internal_free=164663 psram_free=4898740
+IRIS_RAM_PHASE group=b4_reference_radio_protected phase=protected internal_free=164663 psram_free=4898740
+IRIS_RAM_PHASE group=b4_reference_radio_protected phase=sent internal_free=164663 psram_free=4898732
+IRIS_LAB_STAGES group=b4_reference_radio_protected extract=1 decode_us=516014 detect_us=97733 unwrap_us=31292 preprocess_us=10888 inference_us=3821998
+IRIS_SECURITY_FIXTURE group=b4_reference_radio_protected result=PASS status=0 shares=3 replay_rejected=1 fixed_workspace=438 transport=mock
+IRIS_SECURITY_RADIO_DONE captured=1 baseline=1 protected=1 tls=off
+
+=== 카메라·Wi-Fi 진단 2회차 ===
+I (957) esp_psram: Found 8MB PSRAM device
+I (1380) app_init: Project name:     iris_s3_b4_a_radio_lab
+I (1385) IRIS_S3: FIRMWARE=iris_s3_b4_a_radio_lab; B4_A_FP32_NATIVE protocol=13 input=512x64 model_sha256=436c8029f1b7bc29de340accfe7d9b7618779e37178405d998dd6544d1f02c7f
+I (1855) IRIS_S3: MEMORY phase=before_model psram_total=8388608 psram_used=2416 psram_free=8386192 psram_min_free=8386192 psram_largest=8257536 internal_free=266547
+I (1875) IRIS_S3: FP32 MODEL layers=80 weights=4019168 bytes (flash, read in place) psram=1028640 bytes (activations, scratch, weight cache) cores=2 output=128 x FP32
+I (1875) IRIS_S3: MEMORY phase=after_model psram_total=8388608 psram_used=1031072 psram_free=7357536 psram_min_free=7357536 psram_largest=7340032 internal_free=249179
+I (1875) IRIS_S3: MEMORY phase=after_pipeline_buffers psram_total=8388608 psram_used=2898872 psram_free=5489736 psram_min_free=5489736 psram_largest=5373952 internal_free=249179
+I (2595) IRIS_LIVE: CAMERA_MODE sensor=0x5640 xclk=20000000 psram_free=4964216 largest=4849664
+I (7765) IRIS_LIVE: AF_INIT=PASS
+I (7875) IRIS_LIVE: IRIS_CAMERA_LAB ready=1 autofocus=1 raw_http=off
+IRIS_RAM group=b4_live_camera_radio_mock status=-1 elapsed_us=725096 internal_start_free=164663 internal_min_free=164323 internal_drop_bound=340 psram_start_free=4898732 psram_min_free=4898716 psram_drop_bound=16 internal_end_free=164663 psram_end_free=4898732 internal_end_largest=122880 psram_end_largest=4849664 task_stack_min_free=12480
+IRIS_RAM_PHASE group=b4_live_camera_radio_mock phase=captured internal_free=164663 psram_free=4898732
+IRIS_LAB_STAGES group=b4_live_camera_radio_mock extract=0 decode_us=479582 detect_us=53690 unwrap_us=0 preprocess_us=0 inference_us=0
+IRIS_SECURITY_FIXTURE group=b4_live_camera_radio_mock result=FAIL status=6 shares=0 replay_rejected=1 fixed_workspace=438 transport=mock
+IRIS_CAMERA_LAB captured=1 jpeg_bytes=29149 live_extract=0 protected=0
+IRIS_RAM group=b4_reference_radio_baseline status=0 elapsed_us=4592377 internal_start_free=164663 internal_min_free=158515 internal_drop_bound=6148 psram_start_free=4898732 psram_min_free=4898548 psram_drop_bound=184 internal_end_free=164663 psram_end_free=4898740 internal_end_largest=122880 psram_end_largest=4849664 task_stack_min_free=12480
+IRIS_RAM_PHASE group=b4_reference_radio_baseline phase=captured internal_free=164663 psram_free=4898732
+IRIS_RAM_PHASE group=b4_reference_radio_baseline phase=inferred internal_free=164663 psram_free=4898740
+IRIS_LAB_STAGES group=b4_reference_radio_baseline extract=1 decode_us=517285 detect_us=97693 unwrap_us=31213 preprocess_us=10619 inference_us=3821867
+IRIS_RAM group=b4_reference_radio_protected status=0 elapsed_us=4594553 internal_start_free=164663 internal_min_free=158515 internal_drop_bound=6148 psram_start_free=4898740 psram_min_free=4898548 psram_drop_bound=192 internal_end_free=164663 psram_end_free=4898732 internal_end_largest=122880 psram_end_largest=4849664 task_stack_min_free=12368
+IRIS_RAM_PHASE group=b4_reference_radio_protected phase=captured internal_free=164663 psram_free=4898740
+IRIS_RAM_PHASE group=b4_reference_radio_protected phase=inferred internal_free=164663 psram_free=4898740
+IRIS_RAM_PHASE group=b4_reference_radio_protected phase=protected internal_free=164663 psram_free=4898740
+IRIS_RAM_PHASE group=b4_reference_radio_protected phase=sent internal_free=164663 psram_free=4898732
+IRIS_LAB_STAGES group=b4_reference_radio_protected extract=1 decode_us=516168 detect_us=97749 unwrap_us=31292 preprocess_us=10729 inference_us=3820652
+IRIS_SECURITY_FIXTURE group=b4_reference_radio_protected result=PASS status=0 shares=3 replay_rejected=1 fixed_workspace=438 transport=mock
+IRIS_SECURITY_RADIO_DONE captured=1 baseline=1 protected=1 tls=off
+
+=== 전체 플래시 복구 후 V3 부팅 ===
+I (968) esp_psram: Found 8MB PSRAM device
+I (1391) app_init: Project name:     iris_s3_live
+I (1395) IRIS_S3: FIRMWARE=iris_s3_live; FINAL_CROP_V3_FP32 BOARD_CROP_UNWRAP protocol=12; XGA MJPEG preview, SHOT = board JPEG decode + iris detect + Rubber Sheet 512x64 + FP32 inference
+I (1875) IRIS_S3: MEMORY phase=before_model psram_total=8388608 psram_used=2416 psram_free=8386192 psram_min_free=8386192 psram_largest=8257536 internal_free=257395
+I (1895) IRIS_S3: FP32 MODEL layers=79 weights=3978080 bytes (flash, read in place) psram=1028640 bytes (activations, scratch, weight cache) cores=2 output=128 x FP32
+I (1895) IRIS_S3: MEMORY phase=after_model psram_total=8388608 psram_used=1031072 psram_free=7357536 psram_min_free=7357536 psram_largest=7340032 internal_free=240027
+I (1895) IRIS_S3: MEMORY phase=after_pipeline_buffers psram_total=8388608 psram_used=2931644 psram_free=5456964 psram_min_free=5456964 psram_largest=5373952 internal_free=240027
+I (4485) IRIS_S3: CROP SELF TEST timing decode_us=514564 detect_us=97111 unwrap_us=31207 preprocess_us=11708 inference_us=1726779
+I (4495) IRIS_S3: CROP SELF TEST PASS (bit-exact)
+I (4495) IRIS_S3: inference_us=1726779 inference_ms=1726.779 cores=2
+I (4495) IRIS_S3: OUTPUT PASS fp32 cosine=1.0000000 max_abs_diff=1.04e-07 (vs onnxruntime)
+I (4495) IRIS_S3: MEMORY phase=after_crop_selftest psram_total=8388608 psram_used=2931644 psram_free=5456964 psram_min_free=5456964 psram_largest=5373952 internal_free=239795
+I (5215) IRIS_LIVE: CAMERA_MODE sensor=0x5640 xclk=20000000 psram_free=4931444 largest=4849664
+I (10385) IRIS_LIVE: AF_INIT=PASS
+WIFI_READY

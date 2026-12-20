@@ -1,0 +1,71 @@
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+IRIS_TLS_RESIDUE_SETUP stage=before_scrub share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=236492/5882924 blocks=12 truncated=0 scan_ms=688
+IRIS_TLS_RESIDUE_SETUP stage=after_scrub share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=236404/5882924 blocks=12 truncated=0 scan_ms=690
+IRIS_TLS_RESIDUE_PATTERNS key=3
+IRIS_TLS_RESIDUE_CONTROL alloc=pool_psram plain=1/1 library_freed=0/0 library_pre_wipe=1 library_alloc=1
+W (20359) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+IRIS_TLS_WAIT_PEER ssid=IRIS-S3-1024
+[mac] join IRIS-S3-1024 attempt 1: rc=0 
+IRIS_TLS_SETUP alloc=pool_psram keys=1 key_v1=1 identity=1 radio=1 network=1 server=1 peer=192.168.4.2 internal_free=150735 internal_largest=110592 psram_free=5290064 pool_capacity=131072 pool_psram=1 pool_ready=1 runs=10
+IRIS_TLS_RUN alloc=pool_psram phase=full run=0 ok=1 conn_ms=817,705,716 rc=0,0,0 internal_start=150735 internal_min=144587 largest_after=110592 stack_min=11200 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=full extract=1 decode_us=520709 detect_us=101004 unwrap_us=31308 preprocess_us=10591 inference_us=3831048
+IRIS_TLS_RESIDUE alloc=pool_psram phase=full run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290392 blocks=11 truncated=0 scan_ms=622
+IRIS_TLS_FULL run=0 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2687520
+IRIS_TLS_RUN alloc=pool_psram phase=full run=1 ok=1 conn_ms=848,717,817 rc=0,0,0 internal_start=150735 internal_min=144587 largest_after=110592 stack_min=11216 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=full extract=1 decode_us=517640 detect_us=97555 unwrap_us=31252 preprocess_us=10592 inference_us=3821035
+IRIS_TLS_RESIDUE alloc=pool_psram phase=full run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290396 blocks=12 truncated=0 scan_ms=613
+IRIS_TLS_FULL run=1 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2687520
+IRIS_TLS_RUN alloc=pool_psram phase=full run=2 ok=1 conn_ms=802,816,715 rc=0,0,0 internal_start=150735 internal_min=144587 largest_after=110592 stack_min=11264 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=full extract=1 decode_us=516304 detect_us=97606 unwrap_us=31578 preprocess_us=10594 inference_us=3818474
+IRIS_TLS_RESIDUE alloc=pool_psram phase=full run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290372 blocks=11 truncated=0 scan_ms=614
+IRIS_TLS_FULL run=2 status=0 pool_clean=1 residue_nonzero=0 residue_checked=2687520
+IRIS_TLS_PHASE alloc=pool_psram phase=full runs=3 ok=3 internal_min=144587 largest_min=110592 largest_first=110592 largest_last=110592 conn_ms_avg=772 conn_ms_max=848 pool_capacity=131072 pool_peak_max=32180 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=pool_psram phase=full runs=3 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=0 ok=1 conn_ms=758,744,717 rc=0,0,0 internal_start=150735 internal_min=146251 largest_after=110592 stack_min=10976 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290368 blocks=10 truncated=0 scan_ms=619
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=1 ok=1 conn_ms=785,704,726 rc=0,0,0 internal_start=150735 internal_min=146251 largest_after=110592 stack_min=10976 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290372 blocks=11 truncated=0 scan_ms=615
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=2 ok=1 conn_ms=752,757,723 rc=0,0,0 internal_start=150735 internal_min=146139 largest_after=110592 stack_min=10976 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290392 blocks=11 truncated=0 scan_ms=3711
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=3 ok=1 conn_ms=787,1126,719 rc=0,0,0 internal_start=150735 internal_min=146251 largest_after=110592 stack_min=10976 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290372 blocks=11 truncated=0 scan_ms=613
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=4 ok=1 conn_ms=989,721,717 rc=0,0,0 internal_start=150735 internal_min=146251 largest_after=110592 stack_min=10976 pool_peak=32176 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290368 blocks=10 truncated=0 scan_ms=613
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=5 ok=1 conn_ms=791,703,944 rc=0,0,0 internal_start=150735 internal_min=146251 largest_after=110592 stack_min=10976 pool_peak=32164 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=5 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290372 blocks=11 truncated=0 scan_ms=621
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=6 ok=1 conn_ms=978,716,818 rc=0,0,0 internal_start=150735 internal_min=146251 largest_after=110592 stack_min=10960 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=6 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290368 blocks=10 truncated=0 scan_ms=618
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=7 ok=1 conn_ms=951,964,716 rc=0,0,0 internal_start=150735 internal_min=146251 largest_after=110592 stack_min=10960 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=7 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290372 blocks=12 truncated=0 scan_ms=619
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=8 ok=1 conn_ms=786,723,708 rc=0,0,0 internal_start=150735 internal_min=146251 largest_after=110592 stack_min=10960 pool_peak=32164 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=8 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290372 blocks=11 truncated=0 scan_ms=612
+IRIS_TLS_RUN alloc=pool_psram phase=seq run=9 ok=1 conn_ms=792,718,713 rc=0,0,0 internal_start=150735 internal_min=146251 largest_after=110592 stack_min=10960 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=seq run=9 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=150696/5290372 blocks=11 truncated=0 scan_ms=617
+IRIS_TLS_PHASE alloc=pool_psram phase=seq runs=10 ok=10 internal_min=146139 largest_min=110592 largest_first=110592 largest_last=110592 conn_ms_avg=792 conn_ms_max=1126 pool_capacity=131072 pool_peak_max=32180 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=pool_psram phase=seq runs=10 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_WORKERS stack_bytes=10240 internal_used=31816
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=0 ok=1 conn_ms=1727,1052,1731 rc=0,0,0 internal_start=118919 internal_min=105599 largest_after=65536 stack_min=10960 pool_peak=90876 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290332 blocks=15 truncated=0 scan_ms=613
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=1 ok=1 conn_ms=1598,1072,1714 rc=0,0,0 internal_start=118559 internal_min=105599 largest_after=65536 stack_min=10960 pool_peak=90840 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290308 blocks=14 truncated=0 scan_ms=614
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=2 ok=1 conn_ms=1801,1180,1794 rc=0,0,0 internal_start=118559 internal_min=105599 largest_after=65536 stack_min=10960 pool_peak=91028 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290308 blocks=14 truncated=0 scan_ms=609
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=3 ok=1 conn_ms=1721,1058,1724 rc=0,0,0 internal_start=118559 internal_min=105599 largest_after=65536 stack_min=10960 pool_peak=90476 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290332 blocks=15 truncated=0 scan_ms=614
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=4 ok=1 conn_ms=1807,1174,1799 rc=0,0,0 internal_start=118559 internal_min=105599 largest_after=65536 stack_min=10960 pool_peak=90152 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290308 blocks=14 truncated=0 scan_ms=613
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=5 ok=1 conn_ms=1727,1036,1702 rc=0,0,0 internal_start=118559 internal_min=105599 largest_after=65536 stack_min=10960 pool_peak=90868 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=5 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290332 blocks=15 truncated=0 scan_ms=614
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=6 ok=1 conn_ms=1701,1016,1693 rc=0,0,0 internal_start=118559 internal_min=105599 largest_after=65536 stack_min=10960 pool_peak=90528 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=6 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290308 blocks=14 truncated=0 scan_ms=619
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=7 ok=1 conn_ms=1800,1066,1803 rc=0,0,0 internal_start=118559 internal_min=105491 largest_after=65536 stack_min=10960 pool_peak=91024 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=7 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290308 blocks=14 truncated=0 scan_ms=615
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=8 ok=1 conn_ms=1763,1028,1757 rc=0,0,0 internal_start=118559 internal_min=105599 largest_after=65536 stack_min=10960 pool_peak=90536 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=8 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290312 blocks=15 truncated=0 scan_ms=617
+IRIS_TLS_RUN alloc=pool_psram phase=conc run=9 ok=1 conn_ms=1753,1079,1756 rc=0,0,0 internal_start=118559 internal_min=105599 largest_after=65536 stack_min=10960 pool_peak=90516 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool_psram phase=conc run=9 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=118512/5290308 blocks=14 truncated=0 scan_ms=611
+IRIS_TLS_WORKER_STACK_MIN 6708,6740,6740
+IRIS_TLS_RESIDUE_WORKERS_FREED share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=150696/5290392 blocks=11 truncated=0 scan_ms=614
+IRIS_TLS_PHASE alloc=pool_psram phase=conc runs=10 ok=10 internal_min=105491 largest_min=65536 largest_first=65536 largest_last=65536 conn_ms_avg=1521 conn_ms_max=1807 pool_capacity=131072 pool_peak_max=91028 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=pool_psram phase=conc runs=10 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_DONE alloc=pool_psram result=PASS full=3/3 seq=10/10 conc=10/10 internal_free=157239 internal_largest=110592

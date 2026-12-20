@@ -1,0 +1,96 @@
+{
+  "stage": "batchnorm_folded_fp32_onnx",
+  "variant": "C2",
+  "exporter": "tools/export_b4_onnx.py (export_onnx of the B4 training code, board self-test inputs)",
+  "checkpoint": "B4_C_best283_to500_lr0003_results.zip:runs/b4-C-seed42-best283-lr3e4-to500/best.pt",
+  "checkpoint_sha256": "0414eacf72fd9644cb8c7730203cf464a2cfc8a3587e4aab686763286837df75",
+  "model_sha256": "245a5452c6e81f227658fd62ba3fea1d51c4b5d60c7a0d9e7717b1b189f2dbb8",
+  "onnx_file": "iris_fp32_C2.onnx",
+  "input": {
+    "name": "eye",
+    "shape": [
+      1,
+      1,
+      64,
+      512
+    ],
+    "dtype": "float32"
+  },
+  "output": {
+    "name": "embedding",
+    "shape": [
+      1,
+      128
+    ],
+    "dtype": "float32"
+  },
+  "opset": 17,
+  "dynamic_axes": false,
+  "batchnorm_folded": true,
+  "operators": [
+    "Add",
+    "Clip",
+    "Constant",
+    "Conv",
+    "Div",
+    "Flatten",
+    "Gemm",
+    "GlobalAveragePool",
+    "HardSigmoid",
+    "HardSwish",
+    "Mul",
+    "ReduceL2",
+    "ReduceMean",
+    "Relu"
+  ],
+  "initializer_bytes": 6086880,
+  "profile": {
+    "variant": "C",
+    "input_shape": [
+      1,
+      1,
+      64,
+      512
+    ],
+    "feature_shape": [
+      1,
+      720,
+      8,
+      16
+    ],
+    "output_shape": [
+      1,
+      128
+    ],
+    "modified_stride_layers": [
+      "4.block.1.0",
+      "9.block.1.0"
+    ],
+    "parameters": 1529368,
+    "fp32_parameter_bytes": 6117472,
+    "folded_fp32_weight_bytes": 6086880,
+    "folded_fp32_weight_MB": 6.08688,
+    "conv_linear_MACs": 122976640,
+    "MAC_definition": "one multiply-accumulate; Conv and Linear only, batch=1",
+    "meets_parameter_limit": true,
+    "meets_weight_limit": true,
+    "board_runtime_verified": false
+  },
+  "preprocessing": {
+    "source": "Rubber Sheet 512x64",
+    "normalization": "(gray / 255 - 0.5) / 0.5"
+  },
+  "versions": {
+    "torch": "2.8.0",
+    "onnx": "1.19.1",
+    "onnxruntime": "1.19.2"
+  },
+  "verification_inputs": [
+    "board self-test sheet",
+    "random sheets seed 42 x3"
+  ],
+  "max_abs_pytorch_onnx_error": 1.4901161193847656e-07,
+  "max_abs_batchnorm_fold_error": 1.4901161193847656e-07,
+  "max_abs_vs_check_onnx": null,
+  "board_verified": false
+}

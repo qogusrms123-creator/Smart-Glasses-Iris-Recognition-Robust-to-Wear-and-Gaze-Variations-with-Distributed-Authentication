@@ -1,0 +1,20 @@
+{
+  "accepted": 129,
+  "rejected": 0,
+  "replay": 0,
+  "complete": 18,
+  "template_match": 18,
+  "template_mismatch": 0,
+  "expired_partial": 60,
+  "fault_untrusted": 5,
+  "fault_reset": 15,
+  "fault_stall": 15,
+  "fault_http_error": 5,
+  "fault_no_response": 5,
+  "fault_drip0": 5,
+  "fault_drip1": 5,
+  "fault_drip2": 5,
+  "drip_cut": 15,
+  "drip_finished": 0,
+  "drip_hold_max_s": 8.07
+}

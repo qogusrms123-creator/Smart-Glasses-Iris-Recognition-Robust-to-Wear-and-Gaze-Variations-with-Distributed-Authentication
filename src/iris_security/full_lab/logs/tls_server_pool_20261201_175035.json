@@ -1,0 +1,9 @@
+{
+  "accepted": 256,
+  "rejected": 0,
+  "replay": 0,
+  "complete": 53,
+  "template_match": 53,
+  "template_mismatch": 0,
+  "expired_partial": 50
+}

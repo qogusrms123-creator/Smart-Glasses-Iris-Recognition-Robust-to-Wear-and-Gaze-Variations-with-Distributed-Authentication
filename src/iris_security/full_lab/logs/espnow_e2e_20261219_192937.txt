@@ -1,0 +1,16 @@
+cam_ready=True s3_ready=True qr_sent_at=15.41s
+   0.93 CAM W (665) IQR_CAM: IQR_CAM ready channel=1 counter=2 (send: qr <content> | ping)
+  10.13 S3  W (10375) IRIS_PRODUCT: IRIS_PRODUCT qr_link espnow ready=1 rc=0x0 counter=0 internal_cost=128
+  14.13 S3  W (10375) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+  14.13 S3  W (14385) IRIS_PRODUCT: IRIS_PRODUCT ram boot free=82055 largest=40960 min_since_boot=48468 alloc_failures=0 last=0/0x0
+  14.34 S3  W (14495) IRIS_PRODUCT: IRIS_PRODUCT simeye=1 (rehearsal: infer the embedded test eye instead of the frame)
+  14.81 CAM W (14605) IQR_CAM: IQR_CAM sent kind=ping counter=3 channel=1 ok=1 channels_tried=1 ms=15
+  14.87 S3  W (15035) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=ping counter=3 channel=1
+  15.49 S3  W (15705) IRIS_PRODUCT: IRIS_PRODUCT qr_link frame kind=verify counter=4 channel=1
+  15.49 S3  W (15705) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=verify source=qr_espnow qr_bytes=0
+  15.53 CAM W (15265) IQR_CAM: IQR_CAM sent kind=verify counter=4 channel=1 ok=1 channels_tried=1 ms=16
+  15.80 S3  W (15985) IRIS_PRODUCT: IRIS_PRODUCT rehearsal simeye: test eye replaces the camera frame
+  24.20 S3  W (24355) IRIS_PRODUCT: IRIS_PRODUCT rehearsal extract code=1 jpeg_bytes=63998 valid=32358 decode_us=560632 detect_us=109238
+  28.49 S3  W (28735) IRIS_PRODUCT: IRIS_PRODUCT ram request local=1 free_start=80907 min_idle=80779 min_capture=65271 min_infer=58719 min_warm=58719 min_v10=58719 min_request=58719 free_end=80231 stack_free_io=2580/2512/2600/0 main=11248 alloc_failures=0 last=0/0x0
+  28.52 S3  W (28745) IRIS_PRODUCT: IRIS_PRODUCT v10 op=auth decision=DENY error=- capture_ms=284 infer_ms=8368 hd3_us=158185 warm_ok=3 warm_wait_ms=0 v10_ms=4182 ticket=367 nonce=713 prepare=1182 reserve=1601 run=1947 result=4182 polls=9 total_ms=13039 pool_failures=0 in
+  28.62 S3  W (28765) IRIS_PRODUCT: IRIS_PRODUCT request status=8 network=1 pool_peak=90684 pool_leaked=0

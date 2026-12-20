@@ -1,0 +1,51 @@
+{
+  "pipeline": "esp32s3_fp32_b4_c2_512x64",
+  "format": "fp32_engine_b4 (1x1 weights blocked by 4 output channels)",
+  "source_onnx": "iris_fp32_C2.onnx",
+  "source_onnx_sha256": "245a5452c6e81f227658fd62ba3fea1d51c4b5d60c7a0d9e7717b1b189f2dbb8",
+  "model_sha256": "f57a2b2aaee700a43d3899aea400c42ae786b7072298fc6ea553bcbdd90bf1d6",
+  "weights_file": "iris_fp32_weights.bin",
+  "weight_bytes": 6086880,
+  "weight_location": "flash (memory-mapped, not copied)",
+  "activation_arena_bytes": 983040,
+  "depthwise_scratch_bytes": 70176,
+  "weight_cache_bytes": 345600,
+  "activation_location": "PSRAM",
+  "layers": 80,
+  "multiply_adds": 122976640,
+  "preprocessing": {
+    "resize_mode": "none",
+    "normalization": "(gray / 255 - 0.5) / 0.5",
+    "source": "Rubber Sheet 512x64"
+  },
+  "input": {
+    "dtype": "float32",
+    "shape": [
+      1,
+      1,
+      64,
+      512
+    ],
+    "layout": "NCHW",
+    "bytes": 131072
+  },
+  "output": {
+    "name": "embedding",
+    "dtype": "float32",
+    "shape": [
+      1,
+      128
+    ],
+    "bytes": 512,
+    "l2_normalized": true
+  },
+  "target": "esp32s3 (hardware FPU, single precision)",
+  "fixtures": {
+    "selftest": [
+      0.079603,
+      -0.051524,
+      -0.16234,
+      0.040984
+    ]
+  }
+}

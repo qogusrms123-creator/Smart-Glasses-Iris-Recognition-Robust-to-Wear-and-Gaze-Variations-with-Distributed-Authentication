@@ -1,0 +1,14 @@
+{
+  "accepted": 65,
+  "rejected": 0,
+  "replay": 0,
+  "complete": 10,
+  "template_match": 10,
+  "template_mismatch": 0,
+  "expired_partial": 35,
+  "fault_untrusted": 5,
+  "fault_reset": 5,
+  "fault_stall": 5,
+  "fault_http_error": 5,
+  "fault_no_response": 5
+}

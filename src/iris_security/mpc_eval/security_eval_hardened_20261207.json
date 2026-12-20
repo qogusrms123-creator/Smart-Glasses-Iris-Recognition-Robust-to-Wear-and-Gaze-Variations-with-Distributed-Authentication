@@ -1,0 +1,110 @@
+{
+ "when": "2026-12-07 20:39:44",
+ "results": [
+  {
+   "test": "T0 baseline well-formed request",
+   "expected": "ACCEPT or DENY",
+   "observed": 1,
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 replayed prepare (same session)",
+   "expected": "rejected or idempotent same receipt, no 2nd run",
+   "observed": "HTTP 400",
+   "pass": true,
+   "detail": "{\"error\":\"nonce_missing_expired_or_used\"}"
+  },
+  {
+   "test": "T3 share replaced after signing",
+   "expected": "rejected",
+   "observed": "HTTP 400",
+   "pass": true,
+   "detail": "{\"error\":\"pair_hash_mismatch\"}"
+  },
+  {
+   "test": "T7a reserve without receipts",
+   "expected": "rejected",
+   "observed": "HTTP 400",
+   "pass": true,
+   "detail": "{\"error\":\"unknown_session\"}"
+  },
+  {
+   "test": "T4 request signed by an unregistered key",
+   "expected": "rejected at prepare",
+   "observed": "Abort",
+   "pass": true,
+   "detail": "A:/auth/prepare:bad_device_signature"
+  },
+  {
+   "test": "T11 unknown device id",
+   "expected": "rejected",
+   "observed": "Abort",
+   "pass": true,
+   "detail": "A:/nonce:unregistered_device_or_wrong_version"
+  },
+  {
+   "test": "T5 amplified vector (norm x128)",
+   "expected": "ABORT (never ACCEPT)",
+   "observed": 2,
+   "pass": true,
+   "detail": "[ABORT] a server reported failure: {'A': ('ABORT', 'in_circuit_share_or_session_mismatch'), 'B': ('ABORT', 'in_circuit_share_or_session_mismatch'), 'C': ('ABORT', 'in_circuit_share_or_session_mismatch')}"
+  },
+  {
+   "test": "T12 coordinate 5000 (range check)",
+   "expected": "ABORT (never ACCEPT)",
+   "observed": 2,
+   "pass": true,
+   "detail": "[ABORT] a server reported failure: {'A': ('ABORT', 'in_circuit_share_or_session_mismatch'), 'B': ('ABORT', 'in_circuit_share_or_session_mismatch'), 'C': ('ABORT', 'in_circuit_share_or_session_mismatch')}"
+  },
+  {
+   "test": "T6 inconsistent replicated shares",
+   "expected": "ABORT (never ACCEPT)",
+   "observed": 2,
+   "pass": true,
+   "detail": "[ABORT] a server reported failure: {'A': ('ABORT', 'in_circuit_share_or_session_mismatch'), 'B': ('ABORT', 'in_circuit_share_or_session_mismatch'), 'C': ('ABORT', 'in_circuit_share_or_session_mismatch')}"
+  },
+  {
+   "test": "T8a /status without token",
+   "expected": "403",
+   "observed": "HTTP 404",
+   "pass": true,
+   "detail": "{\"error\":\"not_found\"}"
+  },
+  {
+   "test": "T8b /status with a wrong token",
+   "expected": "403",
+   "observed": "HTTP 404",
+   "pass": true,
+   "detail": "{\"error\":\"not_found\"}"
+  },
+  {
+   "test": "T9 /admin/devices unsigned",
+   "expected": "rejected",
+   "observed": "HTTP 403",
+   "pass": true,
+   "detail": "{\"error\":\"admin_read_auth_required\"}"
+  },
+  {
+   "test": "T13 oversized body (20 kB)",
+   "expected": "rejected",
+   "observed": "HTTP 400",
+   "pass": true,
+   "detail": "{\"error\":\"bad_payload_length\"}"
+  },
+  {
+   "test": "T2 ticket used after 125 s",
+   "expected": "rejected",
+   "observed": "HTTP 400",
+   "pass": true,
+   "detail": "{\"error\":\"expired_ticket\"}"
+  },
+  {
+   "test": "T10 coordinator rate limit",
+   "expected": "429/4xx after 20",
+   "observed": "20 x 201, then [400]",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

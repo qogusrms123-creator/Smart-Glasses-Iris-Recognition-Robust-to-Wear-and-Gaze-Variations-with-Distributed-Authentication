@@ -1,0 +1,52 @@
+{
+  "scope": "Synthetic pairs only. Decision agreement with FP32 cosine, not biometric error rates.",
+  "checked_fp32_vectors": 3072,
+  "checked_invalid_inputs": 4,
+  "calibration_pairs": 512,
+  "evaluation_pairs": 512,
+  "cosine_boundary": 0.88,
+  "quantization_only_changes": 0,
+  "boundary_stress": {
+    "target_cosine_interval": [
+      0.879,
+      0.881
+    ],
+    "pairs": 512,
+    "quantization_only_changes": 71
+  },
+  "mean_absolute_cosine_change": 0.00034230408515484117,
+  "maximum_absolute_cosine_change": 0.0021609595624119127,
+  "near_boundary_pairs": 71,
+  "per_key": [
+    {
+      "key_index": 0,
+      "match_count_threshold": 107,
+      "protected_changed_from_fp32": 44,
+      "changed_near_boundary": 28
+    },
+    {
+      "key_index": 1,
+      "match_count_threshold": 104,
+      "protected_changed_from_fp32": 44,
+      "changed_near_boundary": 18
+    },
+    {
+      "key_index": 2,
+      "match_count_threshold": 106,
+      "protected_changed_from_fp32": 45,
+      "changed_near_boundary": 22
+    },
+    {
+      "key_index": 3,
+      "match_count_threshold": 108,
+      "protected_changed_from_fp32": 56,
+      "changed_near_boundary": 32
+    },
+    {
+      "key_index": 4,
+      "match_count_threshold": 106,
+      "protected_changed_from_fp32": 45,
+      "changed_near_boundary": 22
+    }
+  ]
+}

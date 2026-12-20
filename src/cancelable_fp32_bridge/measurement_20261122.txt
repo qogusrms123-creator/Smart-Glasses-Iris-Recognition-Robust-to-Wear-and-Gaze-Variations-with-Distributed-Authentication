@@ -1,0 +1,4 @@
+CAN_BENCH version=2 idf=v5.5.5 mode=ram_only cpu_mhz=240 stage=fp32_quantize_and_sparse fixed_buffers=390 fp32_input_bytes=512 workspace=214 configured_main_stack=6144 internal_heap_total=349492 external_heap_registered=0
+CAN_BENCH phase=first trials=1 vector=ok fastest_us=6423 slowest_us=6423 total_us=6423 quant_total_us=50 internal_free_before=330996 internal_min_free=330636 internal_free_after=330908 internal_low_watermark_drop=360 largest_internal_after=262144 main_task_min_free_before=4968 main_task_min_free_after=4968
+CAN_BENCH phase=repeated trials=100 vector=ok fastest_us=6414 slowest_us=6422 total_us=641820 quant_total_us=5074 internal_free_before=330908 internal_min_free=330636 internal_free_after=330908 internal_low_watermark_drop=272 largest_internal_after=262144 main_task_min_free_before=4968 main_task_min_free_after=4968
+CAN_BENCH done=1 returning_to_flash_boot=1

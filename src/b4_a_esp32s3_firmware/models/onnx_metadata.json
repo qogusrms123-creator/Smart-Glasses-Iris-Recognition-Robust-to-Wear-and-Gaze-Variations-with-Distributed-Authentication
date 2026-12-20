@@ -1,0 +1,126 @@
+{
+  "stage": "batchnorm_folded_fp32_onnx",
+  "variant": "A",
+  "checkpoint_sha256": "12e03bb03178024ac4904090e766adeeeb0ea90e021cd8c5e52b3aa05d003ee3",
+  "model_sha256": "ededf0a438e98e8b19f0ff1a54619c3181725c370674d8d30097a1d9d681879f",
+  "onnx_file": "iris_fp32_A.onnx",
+  "input": {
+    "name": "eye",
+    "shape": [
+      1,
+      1,
+      64,
+      512
+    ],
+    "dtype": "float32"
+  },
+  "output": {
+    "name": "embedding",
+    "shape": [
+      1,
+      128
+    ],
+    "dtype": "float32"
+  },
+  "opset": 17,
+  "dynamic_axes": false,
+  "batchnorm_folded": true,
+  "operators": [
+    "Add",
+    "Clip",
+    "Constant",
+    "Conv",
+    "Div",
+    "Flatten",
+    "Gemm",
+    "GlobalAveragePool",
+    "HardSigmoid",
+    "HardSwish",
+    "Mul",
+    "ReduceL2",
+    "ReduceMean",
+    "Relu"
+  ],
+  "initializer_bytes": 4019168,
+  "profile": {
+    "variant": "A",
+    "input_shape": [
+      1,
+      1,
+      64,
+      512
+    ],
+    "feature_shape": [
+      1,
+      576,
+      8,
+      16
+    ],
+    "output_shape": [
+      1,
+      128
+    ],
+    "modified_stride_layers": [
+      "4.block.1.0",
+      "9.block.1.0"
+    ],
+    "parameters": 1010880,
+    "fp32_parameter_bytes": 4043520,
+    "folded_fp32_weight_bytes": 4019168,
+    "folded_fp32_weight_MB": 4.019168,
+    "conv_linear_MACs": 79648768,
+    "MAC_definition": "one multiply-accumulate; Conv and Linear only, batch=1",
+    "meets_parameter_limit": true,
+    "meets_weight_limit": true,
+    "board_runtime_verified": false
+  },
+  "preprocessing": {
+    "version": "rubber_sheet_v1",
+    "roi": "board_unwrapped_iris",
+    "grayscale": "PIL L",
+    "resize": "none; preserve native 512x64 pixels",
+    "size": [
+      64,
+      512
+    ],
+    "pixel_scale": "x / 255",
+    "mean": [
+      0.5
+    ],
+    "std": [
+      0.5
+    ],
+    "mirror": false,
+    "l2_normalized": true,
+    "l2_eps": 1e-12,
+    "source_wh": [
+      512,
+      64
+    ],
+    "angular_axis": "width; periodic",
+    "radial_axis": "height; pupil to limbus",
+    "masks_used": false,
+    "resize_mode": "stretch",
+    "pad_value": 128,
+    "board_preprocessing_update_required": true,
+    "preserve_aspect_ratio": true
+  },
+  "versions": {
+    "smartglasses-iris-ai": "0.4.0",
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "numpy": "2.2.6",
+    "Pillow": "11.3.0",
+    "PyYAML": "6.0.2",
+    "onnx": "1.18.0",
+    "onnxruntime": "1.22.1",
+    "esp-ppq": null,
+    "git_commit": null,
+    "source_sha256": "2af8bed769843d702138d3451126a981cf949eb30c529a47d0bcd8a0ceecc7b4"
+  },
+  "max_abs_pytorch_onnx_error": 1.30385160446167e-07,
+  "max_abs_batchnorm_fold_error": 1.0151416063308716e-07,
+  "verification_samples": 4,
+  "board_verified": false,
+  "full_network_quantized": false
+}

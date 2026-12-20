@@ -1,0 +1,348 @@
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1886) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4326) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16343
+W (10376) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14376) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (14456) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=ping
+W (16326) iris_v10: target 0 /health: new connection in 1707 ms
+W (18216) iris_v10: target 1 /health: new connection in 1432 ms
+W (20476) iris_v10: target 2 /health: new connection in 1842 ms
+W (24366) iris_v10: target 3 /health: new connection in 3540 ms
+W (25726) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=11356 new_ms G=1863 A=1639 B=2049 C=3747 keepalive_ms G=254 A=203 B=143 C=1330 status G=200 A=200 B=200 C=200 rssi=-28 internal_free_before=67323 largest_before=31744 internal_min_free=9612
+W (25736) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1887) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4327) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16343
+W (10377) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10377) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (10377) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14377) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (14457) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=cping
+W (14897) IRIS_PRODUCT: IRIS_PRODUCT cping frame taken and wiped in 439 ms
+W (16707) iris_v10: target 0 /health: new connection in 1596 ms
+W (18557) iris_v10: target 1 /health: new connection in 1432 ms
+W (20497) iris_v10: target 2 /health: new connection in 1535 ms
+W (22747) iris_v10: target 3 /health: new connection in 1847 ms
+W (22987) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=11799 new_ms G=1802 A=1638 B=1742 C=2049 keepalive_ms G=204 A=204 B=203 C=203 status G=200 A=200 B=200 C=200 rssi=-26 internal_free_before=67323 largest_before=31744 internal_min_free=9612
+W (22997) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1886) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4326) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16344
+W (10376) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14376) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (14456) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=ping
+W (16176) iris_v10: target 0 /health: new connection in 1508 ms
+W (17916) iris_v10: target 1 /health: new connection in 1385 ms
+W (20166) iris_v10: target 2 /health: new connection in 1848 ms
+W (21916) iris_v10: target 3 /health: new connection in 1339 ms
+W (22156) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=11355 new_ms G=1715 A=1592 B=2049 C=1537 keepalive_ms G=147 A=203 B=203 C=207 status G=200 A=200 B=200 C=200 rssi=-28 internal_free_before=67323 largest_before=31744 internal_min_free=9612
+W (22156) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1886) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4326) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16346
+W (10376) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14386) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (14446) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=cping
+W (14896) IRIS_PRODUCT: IRIS_PRODUCT cping frame taken and wiped in 449 ms
+W (16996) iris_v10: target 0 /health: new connection in 1879 ms
+W (18736) iris_v10: target 1 /health: new connection in 1332 ms
+W (20476) iris_v10: target 2 /health: new connection in 1330 ms
+W (22216) iris_v10: target 3 /health: new connection in 1330 ms
+W (22456) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=11799 new_ms G=2086 A=1537 B=1543 C=1536 keepalive_ms G=203 A=203 B=197 C=203 status G=200 A=200 B=200 C=200 rssi=-28 internal_free_before=67327 largest_before=31744 internal_min_free=9612
+W (22456) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1887) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4326) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16344
+W (10376) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14376) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (14486) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=ping
+W (16166) iris_v10: target 0 /health: new connection in 1475 ms
+W (17906) iris_v10: target 1 /health: new connection in 1379 ms
+W (22416) iris_v10: target 2 /health: new connection in 4094 ms
+W (25896) iris_v10: target 3 /health: new connection in 3071 ms
+W (26136) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=11383 new_ms G=1681 A=1585 B=4301 C=3277 keepalive_ms G=154 A=204 B=203 C=203 status G=200 A=200 B=200 C=200 rssi=-26 internal_free_before=67323 largest_before=31744 internal_min_free=9612
+W (26146) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1886) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4326) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16346
+W (10376) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14386) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (14446) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=cping
+W (14896) IRIS_PRODUCT: IRIS_PRODUCT cping frame taken and wiped in 450 ms
+W (16996) iris_v10: target 0 /health: new connection in 1878 ms
+W (18726) iris_v10: target 1 /health: new connection in 1332 ms
+W (20476) iris_v10: target 2 /health: new connection in 1332 ms
+W (22516) iris_v10: target 3 /health: new connection in 1638 ms
+W (22756) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=11799 new_ms G=2088 A=1529 B=1541 C=1840 keepalive_ms G=204 A=203 B=206 C=200 status G=200 A=200 B=200 C=200 rssi=-28 internal_free_before=67323 largest_before=31744 internal_min_free=9612
+W (22756) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1886) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4326) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16344
+W (10386) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10386) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (10386) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14386) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (14446) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=ping
+W (16156) iris_v10: target 0 /health: new connection in 1504 ms
+W (17906) iris_v10: target 1 /health: new connection in 1365 ms
+W (19636) iris_v10: target 2 /health: new connection in 1330 ms
+W (21686) iris_v10: target 3 /health: new connection in 1637 ms
+W (21926) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=11346 new_ms G=1705 A=1577 B=1537 C=1844 keepalive_ms G=167 A=197 B=203 C=203 status G=200 A=200 B=200 C=200 rssi=-29 internal_free_before=67327 largest_before=31744 internal_min_free=9612
+W (21926) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+ESP-ROM:esp32s3-20210327
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+W (29) boot.esp32s3: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+I (45) boot: ESP-IDF v5.5.5 2nd stage bootloader
+I (45) boot: compile time Dec  8 2026 19:27:04
+I (45) boot: Multicore bootloader
+I (45) boot: chip revision: v0.2
+I (46) boot: efuse block revision: v1.4
+I (46) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (47) boot: ## Label            Usage          Type ST Offset   Length
+I (47) boot:  0 nvs              WiFi data        01 02 0000d000 00006000
+I (47) boot:  1 phy_init         RF data          01 01 00013000 00001000
+I (48) boot:  2 factory          factory app      00 00 00020000 007b0000
+W (48) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (49) efuse: [Virtual] Loading virtual efuse blocks from flash
+I (54) boot:  3 efuse_em         efuse            01 05 007d0000 00002000
+I (54) boot:  4 nvs_keys         NVS keys         01 04 007e0000 00001000
+I (54) boot:  5 iris_secrets     WiFi data        01 02 007f0000 00010000
+I (55) boot: End of partition table
+I (1445) esp_image: Verifying image signature...
+I (1446) secure_boot_v2: Verifying with RSA-PSS...
+I (1449) secure_boot_v2: Signature verified successfully!
+I (1459) boot: Loaded app from partition at offset 0x20000
+I (1459) secure_boot_v2: enabling secure boot v2...
+I (1459) secure_boot_v2: secure boot v2 is already enabled, continuing..
+I (1460) boot: Checking flash encryption...
+I (1460) flash_encrypt: flash encryption is enabled (1 plaintext flashes left)
+I (1460) boot: Disabling RNG early entropy source...
+W (1886) efuse: [Virtual] try loading efuses from flash: 0x7d0000 (offset)
+W (1886) efuse: [Virtual] Loading virtual efuse blocks from flash
+W (4326) IRIS_PRODUCT: IRIS_PRODUCT v10 credentials device=mac-lab-20261207-0001 version=8 load_us=16344
+W (10376) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT attempts failures=0 locked=0
+W (10376) IRIS_PRODUCT: IRIS_PRODUCT ready network=1
+W (14376) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)
+W (14426) IRIS_PRODUCT: IRIS_PRODUCT trigger operation=cping
+W (14896) IRIS_PRODUCT: IRIS_PRODUCT cping frame taken and wiped in 466 ms
+W (16546) iris_v10: target 0 /health: new connection in 1419 ms
+W (18386) iris_v10: target 1 /health: new connection in 1432 ms
+W (20536) iris_v10: target 2 /health: new connection in 1740 ms
+W (23806) iris_v10: target 3 /health: new connection in 1629 ms
+W (24046) IRIS_PRODUCT: IRIS_PRODUCT v10 ping order=GABC uptime_ms=11799 new_ms G=1643 A=1639 B=1946 C=3064 keepalive_ms G=194 A=203 B=212 C=203 status G=200 A=200 B=200 C=200 rssi=-28 internal_free_before=67323 largest_before=31744 internal_min_free=9612
+W (24056) IRIS_PRODUCT: IRIS_PRODUCT trigger_wait (rehearsal: send verify or enroll)

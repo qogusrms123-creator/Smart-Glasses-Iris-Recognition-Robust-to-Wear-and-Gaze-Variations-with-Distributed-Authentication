@@ -1,0 +1,497 @@
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+IRIS_TLS_RESIDUE_SETUP stage=before_scrub share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=172920/6014004 blocks=11 truncated=0 scan_ms=699
+IRIS_TLS_RESIDUE_SETUP stage=after_scrub share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=172832/6014004 blocks=11 truncated=0 scan_ms=697
+IRIS_TLS_RESIDUE_PATTERNS key=3
+IRIS_TLS_RESIDUE_CONTROL alloc=pool plain=1/1 library_freed=0/0 library_pre_wipe=1 library_alloc=1
+W (20379) IRIS_LIVE: IRIS_HARDENED_RADIO camera=1 autofocus=1 wifi=station_unconnected ap=0 http=0 rc=ESP_OK
+IRIS_TLS_WAIT_PEER ssid=IRIS-S3-1024
+[mac] join IRIS-S3-1024 attempt 1: rc=0 
+IRIS_TLS_SETUP alloc=pool keys=1 key_v1=1 identity=1 radio=1 network=1 server=1 peer=192.168.4.2 internal_free=86903 internal_largest=45056 psram_free=5421140 pool_capacity=65536 pool_psram=0 pool_ready=1 runs=50
+IRIS_TLS_RUN alloc=pool phase=full run=0 ok=1 conn_ms=951,720,711 rc=0,0,0 internal_start=86903 internal_min=80755 largest_after=45056 stack_min=11288 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=full extract=1 decode_us=524069 detect_us=97576 unwrap_us=31798 preprocess_us=10592 inference_us=3861432
+IRIS_TLS_RESIDUE alloc=pool phase=full run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421304 blocks=8 truncated=0 scan_ms=627
+IRIS_TLS_FULL run=0 status=0 residue_nonzero=0 residue_checked=2687520
+IRIS_TLS_RUN alloc=pool phase=full run=1 ok=1 conn_ms=781,719,706 rc=0,0,0 internal_start=86903 internal_min=80755 largest_after=45056 stack_min=11320 pool_peak=32176 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=full extract=1 decode_us=515658 detect_us=97839 unwrap_us=31245 preprocess_us=10592 inference_us=3820741
+IRIS_TLS_RESIDUE alloc=pool phase=full run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421304 blocks=8 truncated=0 scan_ms=620
+IRIS_TLS_FULL run=1 status=0 residue_nonzero=0 residue_checked=2687520
+IRIS_TLS_RUN alloc=pool phase=full run=2 ok=1 conn_ms=885,707,705 rc=0,0,0 internal_start=86903 internal_min=80755 largest_after=45056 stack_min=472 pool_peak=32164 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_LAB_STAGES group=full extract=1 decode_us=515032 detect_us=97499 unwrap_us=31237 preprocess_us=10593 inference_us=3821059
+IRIS_TLS_RESIDUE alloc=pool phase=full run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=619
+IRIS_TLS_FULL run=2 status=0 residue_nonzero=0 residue_checked=2687520
+IRIS_TLS_PHASE alloc=pool phase=full runs=3 ok=3 internal_min=80755 largest_min=45056 largest_first=45056 largest_last=45056 conn_ms_avg=765 conn_ms_max=951 pool_capacity=65536 pool_peak_max=32180 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=pool phase=full runs=3 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_RUN alloc=pool phase=seq run=0 ok=1 conn_ms=889,716,716 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=625
+IRIS_TLS_RUN alloc=pool phase=seq run=1 ok=1 conn_ms=903,714,1128 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32176 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=623
+IRIS_TLS_RUN alloc=pool phase=seq run=2 ok=1 conn_ms=797,714,720 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=628
+IRIS_TLS_RUN alloc=pool phase=seq run=3 ok=1 conn_ms=912,703,711 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=622
+IRIS_TLS_RUN alloc=pool phase=seq run=4 ok=1 conn_ms=805,816,715 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=622
+IRIS_TLS_RUN alloc=pool phase=seq run=5 ok=1 conn_ms=926,704,913 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32164 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=5 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=625
+IRIS_TLS_RUN alloc=pool phase=seq run=6 ok=1 conn_ms=763,753,715 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=6 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=627
+IRIS_TLS_RUN alloc=pool phase=seq run=7 ok=1 conn_ms=754,775,800 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=7 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=629
+IRIS_TLS_RUN alloc=pool phase=seq run=8 ok=1 conn_ms=795,742,712 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=8 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=629
+IRIS_TLS_RUN alloc=pool phase=seq run=9 ok=1 conn_ms=773,817,713 rc=0,0,0 internal_start=86563 internal_min=81967 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=9 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=625
+IRIS_TLS_RUN alloc=pool phase=seq run=10 ok=1 conn_ms=800,718,716 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=10 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=624
+IRIS_TLS_RUN alloc=pool phase=seq run=11 ok=1 conn_ms=1003,703,828 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32164 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=11 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=623
+IRIS_TLS_RUN alloc=pool phase=seq run=12 ok=1 conn_ms=967,763,709 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32164 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=12 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=628
+IRIS_TLS_RUN alloc=pool phase=seq run=13 ok=1 conn_ms=794,718,745 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=13 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=621
+IRIS_TLS_RUN alloc=pool phase=seq run=14 ok=1 conn_ms=881,813,820 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32176 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=14 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=624
+IRIS_TLS_RUN alloc=pool phase=seq run=15 ok=1 conn_ms=960,757,716 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=15 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=624
+IRIS_TLS_RUN alloc=pool phase=seq run=16 ok=1 conn_ms=1215,814,817 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=16 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=622
+IRIS_TLS_RUN alloc=pool phase=seq run=17 ok=1 conn_ms=799,719,714 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=17 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=626
+IRIS_TLS_RUN alloc=pool phase=seq run=18 ok=1 conn_ms=801,708,726 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=18 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=622
+IRIS_TLS_RUN alloc=pool phase=seq run=19 ok=1 conn_ms=1101,824,814 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32160 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=19 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421304 blocks=8 truncated=0 scan_ms=628
+IRIS_TLS_RUN alloc=pool phase=seq run=20 ok=1 conn_ms=1036,708,790 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=20 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=624
+IRIS_TLS_RUN alloc=pool phase=seq run=21 ok=1 conn_ms=797,703,833 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=21 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=625
+IRIS_TLS_RUN alloc=pool phase=seq run=22 ok=1 conn_ms=767,747,710 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=22 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421288 blocks=9 truncated=0 scan_ms=624
+IRIS_TLS_RUN alloc=pool phase=seq run=23 ok=1 conn_ms=907,713,821 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=23 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=627
+IRIS_TLS_RUN alloc=pool phase=seq run=24 ok=1 conn_ms=801,708,720 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=24 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=8 truncated=0 scan_ms=629
+IRIS_TLS_RUN alloc=pool phase=seq run=25 ok=1 conn_ms=760,753,819 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=25 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=626
+IRIS_TLS_RUN alloc=pool phase=seq run=26 ok=1 conn_ms=793,718,813 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=26 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=623
+IRIS_TLS_RUN alloc=pool phase=seq run=27 ok=1 conn_ms=770,749,917 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=27 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=621
+IRIS_TLS_RUN alloc=pool phase=seq run=28 ok=1 conn_ms=763,709,709 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32164 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=28 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=627
+IRIS_TLS_RUN alloc=pool phase=seq run=29 ok=1 conn_ms=848,720,923 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32176 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=29 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421304 blocks=8 truncated=0 scan_ms=627
+IRIS_TLS_RUN alloc=pool phase=seq run=30 ok=1 conn_ms=787,712,733 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=30 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=626
+IRIS_TLS_RUN alloc=pool phase=seq run=31 ok=1 conn_ms=750,758,718 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32164 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=31 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=621
+IRIS_TLS_RUN alloc=pool phase=seq run=32 ok=1 conn_ms=1116,707,716 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=32 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=8 truncated=0 scan_ms=619
+IRIS_TLS_RUN alloc=pool phase=seq run=33 ok=1 conn_ms=773,849,717 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32176 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=33 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=628
+IRIS_TLS_RUN alloc=pool phase=seq run=34 ok=1 conn_ms=997,731,710 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=34 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=619
+IRIS_TLS_RUN alloc=pool phase=seq run=35 ok=1 conn_ms=787,730,709 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=35 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=621
+IRIS_TLS_RUN alloc=pool phase=seq run=36 ok=1 conn_ms=761,757,716 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=36 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=624
+IRIS_TLS_RUN alloc=pool phase=seq run=37 ok=1 conn_ms=759,1062,718 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32164 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=37 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=628
+IRIS_TLS_RUN alloc=pool phase=seq run=38 ok=1 conn_ms=750,707,719 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=38 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=621
+IRIS_TLS_RUN alloc=pool phase=seq run=39 ok=1 conn_ms=1013,855,826 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32176 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=39 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=623
+IRIS_TLS_RUN alloc=pool phase=seq run=40 ok=1 conn_ms=797,922,744 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=40 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=624
+IRIS_TLS_RUN alloc=pool phase=seq run=41 ok=1 conn_ms=871,716,713 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=41 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=627
+IRIS_TLS_RUN alloc=pool phase=seq run=42 ok=1 conn_ms=1004,709,703 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32176 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=42 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=621
+IRIS_TLS_RUN alloc=pool phase=seq run=43 ok=1 conn_ms=779,705,716 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=43 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=628
+IRIS_TLS_RUN alloc=pool phase=seq run=44 ok=1 conn_ms=849,714,922 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=44 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=622
+IRIS_TLS_RUN alloc=pool phase=seq run=45 ok=1 conn_ms=761,709,707 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=45 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=620
+IRIS_TLS_RUN alloc=pool phase=seq run=46 ok=1 conn_ms=858,715,816 rc=0,0,0 internal_start=86903 internal_min=82307 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=46 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=619
+IRIS_TLS_RUN alloc=pool phase=seq run=47 ok=1 conn_ms=815,814,714 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32180 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=47 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=626
+IRIS_TLS_RUN alloc=pool phase=seq run=48 ok=1 conn_ms=802,712,720 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32172 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=48 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421280 blocks=9 truncated=0 scan_ms=624
+IRIS_TLS_RUN alloc=pool phase=seq run=49 ok=1 conn_ms=1000,715,716 rc=0,0,0 internal_start=86903 internal_min=82495 largest_after=45056 stack_min=472 pool_peak=32156 pool_leak=0 pool_residue=0 pool_fail=0
+IRIS_TLS_RESIDUE alloc=pool phase=seq run=49 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=86864/5421284 blocks=8 truncated=0 scan_ms=627
+IRIS_TLS_PHASE alloc=pool phase=seq runs=50 ok=50 internal_min=81967 largest_min=45056 largest_first=45056 largest_last=45056 conn_ms_avg=791 conn_ms_max=1215 pool_capacity=65536 pool_peak_max=32180 pool_leak_max=0 pool_residue_max=0 pool_failures=0
+IRIS_TLS_RESIDUE_PHASE alloc=pool phase=seq runs=50 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_WORKERS stack_bytes=10240 internal_used=31840
+E (212669) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (212669) esp-tls: create_ssl_handle failed
+E (212669) esp-tls: Failed to open new connection
+E (212669) transport_base: Failed to open a new connection
+E (212669) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=0 ok=0 conn_ms=85,1060,1082 rc=-1,0,0 internal_start=55063 internal_min=41923 largest_after=31744 stack_min=472 pool_peak=62996 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=0 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=620
+E (214409) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (214409) esp-tls: create_ssl_handle failed
+E (214409) esp-tls: Failed to open new connection
+E (214409) transport_base: Failed to open a new connection
+E (214409) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=1 ok=0 conn_ms=109,1132,1132 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62968 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=1 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=623
+E (216149) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (216149) esp-tls: create_ssl_handle failed
+E (216149) esp-tls: Failed to open new connection
+E (216149) transport_base: Failed to open a new connection
+E (216149) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=2 ok=0 conn_ms=1083,1055,74 rc=0,0,-1 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=63020 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=2 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=625
+E (217889) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (217889) esp-tls: create_ssl_handle failed
+E (217889) esp-tls: Failed to open new connection
+E (217889) transport_base: Failed to open a new connection
+E (217899) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=3 ok=0 conn_ms=110,1125,1125 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=63000 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=3 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=620
+E (219629) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (219629) esp-tls: create_ssl_handle failed
+E (219629) esp-tls: Failed to open new connection
+E (219629) transport_base: Failed to open a new connection
+E (219629) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=4 ok=0 conn_ms=77,1307,1312 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62980 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=4 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=623
+E (221569) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (221569) esp-tls: create_ssl_handle failed
+E (221569) esp-tls: Failed to open new connection
+E (221569) transport_base: Failed to open a new connection
+E (221569) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=5 ok=0 conn_ms=1210,1201,66 rc=0,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=64372 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=5 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=619
+E (223419) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (223419) esp-tls: create_ssl_handle failed
+E (223419) esp-tls: Failed to open new connection
+E (223419) transport_base: Failed to open a new connection
+E (223419) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=6 ok=0 conn_ms=79,1101,1105 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62980 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=6 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=620
+E (225169) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (225169) esp-tls: create_ssl_handle failed
+E (225169) esp-tls: Failed to open new connection
+E (225169) transport_base: Failed to open a new connection
+E (225169) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=7 ok=0 conn_ms=84,1404,1407 rc=-1,0,0 internal_start=54703 internal_min=41619 largest_after=31744 stack_min=472 pool_peak=62976 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=7 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=619
+E (227209) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (227209) esp-tls: create_ssl_handle failed
+E (227209) esp-tls: Failed to open new connection
+E (227209) transport_base: Failed to open a new connection
+E (227209) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=8 ok=0 conn_ms=87,1071,1092 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62992 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=8 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=624
+E (228949) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (228949) esp-tls: create_ssl_handle failed
+E (228949) esp-tls: Failed to open new connection
+E (228949) transport_base: Failed to open a new connection
+E (228959) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=9 ok=0 conn_ms=102,1218,1222 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=63008 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=9 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=624
+E (230789) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (230789) esp-tls: create_ssl_handle failed
+E (230789) esp-tls: Failed to open new connection
+E (230789) transport_base: Failed to open a new connection
+E (230799) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=10 ok=0 conn_ms=81,1078,1096 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62976 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=10 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=619
+E (232529) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (232529) esp-tls: create_ssl_handle failed
+E (232529) esp-tls: Failed to open new connection
+E (232529) transport_base: Failed to open a new connection
+E (232529) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=11 ok=0 conn_ms=1124,1116,85 rc=0,0,-1 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62976 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=11 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=624
+E (234269) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (234269) esp-tls: create_ssl_handle failed
+E (234279) esp-tls: Failed to open new connection
+E (234279) transport_base: Failed to open a new connection
+E (234279) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=12 ok=0 conn_ms=78,1096,1100 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62984 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=12 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=625
+E (236009) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (236009) esp-tls: create_ssl_handle failed
+E (236009) esp-tls: Failed to open new connection
+E (236009) transport_base: Failed to open a new connection
+E (236019) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=13 ok=0 conn_ms=1202,1194,70 rc=0,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62996 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=13 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=617
+E (237949) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (237949) esp-tls: create_ssl_handle failed
+E (237949) esp-tls: Failed to open new connection
+E (237949) transport_base: Failed to open a new connection
+E (237959) HTTP_CLIENT: Connection failed, sock < 0
+E (238879) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x0010
+E (238879) esp-tls: Failed to open new connection
+E (238879) transport_base: Failed to open a new connection
+E (238879) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=14 ok=0 conn_ms=1105,1226,182 rc=-1,0,-1 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=64240 pool_leak=0 pool_residue=0 pool_fail=2
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=14 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=620
+E (239699) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (239699) esp-tls: create_ssl_handle failed
+E (239699) esp-tls: Failed to open new connection
+E (239699) transport_base: Failed to open a new connection
+E (239709) HTTP_CLIENT: Connection failed, sock < 0
+E (240619) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x0010
+E (240619) esp-tls: Failed to open new connection
+E (240619) transport_base: Failed to open a new connection
+E (240619) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=15 ok=0 conn_ms=989,1063,71 rc=-1,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=64252 pool_leak=0 pool_residue=0 pool_fail=2
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=15 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=623
+E (241439) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (241439) esp-tls: create_ssl_handle failed
+E (241439) esp-tls: Failed to open new connection
+E (241439) transport_base: Failed to open a new connection
+E (241439) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=16 ok=0 conn_ms=111,1128,1128 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62960 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=16 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=617
+E (243189) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (243189) esp-tls: create_ssl_handle failed
+E (243189) esp-tls: Failed to open new connection
+E (243189) transport_base: Failed to open a new connection
+E (243189) HTTP_CLIENT: Connection failed, sock < 0
+E (244089) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x0010
+E (244089) esp-tls: Failed to open new connection
+E (244089) transport_base: Failed to open a new connection
+E (244089) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=17 ok=0 conn_ms=96,1210,995 rc=-1,0,-1 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=64288 pool_leak=0 pool_residue=0 pool_fail=2
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=17 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=626
+E (245129) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (245129) esp-tls: create_ssl_handle failed
+E (245129) esp-tls: Failed to open new connection
+E (245129) transport_base: Failed to open a new connection
+E (245129) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=18 ok=0 conn_ms=185,1215,1218 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62992 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=18 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=617
+E (246869) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (246869) esp-tls: create_ssl_handle failed
+E (246869) esp-tls: Failed to open new connection
+E (246869) transport_base: Failed to open a new connection
+E (246869) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=19 ok=0 conn_ms=1209,1206,76 rc=0,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62956 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=19 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=620
+E (248709) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (248719) esp-tls: create_ssl_handle failed
+E (248719) esp-tls: Failed to open new connection
+E (248719) transport_base: Failed to open a new connection
+E (248719) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=20 ok=0 conn_ms=83,1080,1097 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62996 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=20 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=618
+E (250449) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (250459) esp-tls: create_ssl_handle failed
+E (250459) esp-tls: Failed to open new connection
+E (250459) transport_base: Failed to open a new connection
+E (250459) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=21 ok=0 conn_ms=95,1117,1120 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62944 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=21 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=626
+E (252199) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (252199) esp-tls: create_ssl_handle failed
+E (252199) esp-tls: Failed to open new connection
+E (252199) transport_base: Failed to open a new connection
+E (252199) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=22 ok=0 conn_ms=75,1058,1083 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62956 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=22 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=623
+E (253939) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (253939) esp-tls: create_ssl_handle failed
+E (253939) esp-tls: Failed to open new connection
+E (253939) transport_base: Failed to open a new connection
+E (253939) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=23 ok=0 conn_ms=1121,1115,90 rc=0,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62960 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=23 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=617
+E (255679) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (255679) esp-tls: create_ssl_handle failed
+E (255679) esp-tls: Failed to open new connection
+E (255679) transport_base: Failed to open a new connection
+E (255679) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=24 ok=0 conn_ms=86,1449,1455 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62988 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=24 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=621
+E (257719) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (257719) esp-tls: create_ssl_handle failed
+E (257719) esp-tls: Failed to open new connection
+E (257719) transport_base: Failed to open a new connection
+E (257729) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=25 ok=0 conn_ms=1069,1067,41 rc=0,0,-1 internal_start=54703 internal_min=41619 largest_after=31744 stack_min=472 pool_peak=62996 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=25 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421224 blocks=12 truncated=0 scan_ms=619
+E (259669) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (259669) esp-tls: create_ssl_handle failed
+E (259669) esp-tls: Failed to open new connection
+E (259669) transport_base: Failed to open a new connection
+E (259669) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=26 ok=0 conn_ms=290,1273,1293 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62968 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=26 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=622
+E (261409) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (261409) esp-tls: create_ssl_handle failed
+E (261409) esp-tls: Failed to open new connection
+E (261409) transport_base: Failed to open a new connection
+E (261409) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=27 ok=0 conn_ms=1128,1122,96 rc=0,0,-1 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62992 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=27 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=620
+E (263149) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (263149) esp-tls: create_ssl_handle failed
+E (263149) esp-tls: Failed to open new connection
+E (263149) transport_base: Failed to open a new connection
+E (263149) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=28 ok=0 conn_ms=1092,1064,78 rc=0,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62972 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=28 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=616
+E (264889) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (264889) esp-tls: create_ssl_handle failed
+E (264889) esp-tls: Failed to open new connection
+E (264889) transport_base: Failed to open a new connection
+E (264889) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=29 ok=0 conn_ms=99,1079,1100 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62980 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=29 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=625
+E (266629) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (266629) esp-tls: create_ssl_handle failed
+E (266629) esp-tls: Failed to open new connection
+E (266629) transport_base: Failed to open a new connection
+E (266629) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=30 ok=0 conn_ms=1129,1122,97 rc=0,0,-1 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62952 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=30 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=619
+E (268369) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (268369) esp-tls: create_ssl_handle failed
+E (268369) esp-tls: Failed to open new connection
+E (268369) transport_base: Failed to open a new connection
+E (268379) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=31 ok=0 conn_ms=81,1207,1211 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62964 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=31 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=625
+E (270219) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (270219) esp-tls: create_ssl_handle failed
+E (270219) esp-tls: Failed to open new connection
+E (270219) transport_base: Failed to open a new connection
+E (270219) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=32 ok=0 conn_ms=77,1065,1082 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62964 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=32 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=624
+E (271959) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (271959) esp-tls: create_ssl_handle failed
+E (271959) esp-tls: Failed to open new connection
+E (271959) transport_base: Failed to open a new connection
+E (271959) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=33 ok=0 conn_ms=1126,1119,94 rc=0,0,-1 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62960 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=33 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=622
+E (273699) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (273699) esp-tls: create_ssl_handle failed
+E (273699) esp-tls: Failed to open new connection
+E (273699) transport_base: Failed to open a new connection
+E (273699) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=34 ok=0 conn_ms=1104,1102,75 rc=0,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62976 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=34 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=624
+E (275439) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (275439) esp-tls: create_ssl_handle failed
+E (275439) esp-tls: Failed to open new connection
+E (275439) transport_base: Failed to open a new connection
+E (275439) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=35 ok=0 conn_ms=80,1071,1088 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62984 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=35 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=618
+E (277179) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (277179) esp-tls: create_ssl_handle failed
+E (277179) esp-tls: Failed to open new connection
+E (277179) transport_base: Failed to open a new connection
+E (277189) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=36 ok=0 conn_ms=102,1122,1126 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62980 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=36 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=619
+E (278919) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (278919) esp-tls: create_ssl_handle failed
+E (278929) esp-tls: Failed to open new connection
+E (278929) transport_base: Failed to open a new connection
+E (278929) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=37 ok=0 conn_ms=1411,1405,80 rc=0,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62972 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=37 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=618
+E (280969) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (280969) esp-tls: create_ssl_handle failed
+E (280969) esp-tls: Failed to open new connection
+E (280969) transport_base: Failed to open a new connection
+E (280969) HTTP_CLIENT: Connection failed, sock < 0
+E (281899) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x0010
+E (281899) esp-tls: Failed to open new connection
+E (281899) transport_base: Failed to open a new connection
+E (281899) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=38 ok=0 conn_ms=84,1102,1016 rc=-1,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=64264 pool_leak=0 pool_residue=0 pool_fail=2
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=38 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=623
+E (282709) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (282709) esp-tls: create_ssl_handle failed
+E (282709) esp-tls: Failed to open new connection
+E (282709) transport_base: Failed to open a new connection
+E (282709) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=39 ok=0 conn_ms=88,1111,1114 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=63056 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=39 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5420560 blocks=13 truncated=0 scan_ms=622
+E (284449) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (284449) esp-tls: create_ssl_handle failed
+E (284449) esp-tls: Failed to open new connection
+E (284449) transport_base: Failed to open a new connection
+E (284449) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=40 ok=0 conn_ms=1118,1112,76 rc=0,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62968 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=40 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421224 blocks=12 truncated=0 scan_ms=620
+E (286189) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (286189) esp-tls: create_ssl_handle failed
+E (286189) esp-tls: Failed to open new connection
+E (286189) transport_base: Failed to open a new connection
+E (286199) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=41 ok=0 conn_ms=72,1075,1083 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=63164 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=41 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=623
+E (287929) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (287929) esp-tls: create_ssl_handle failed
+E (287929) esp-tls: Failed to open new connection
+E (287929) transport_base: Failed to open a new connection
+E (287939) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=42 ok=0 conn_ms=95,1112,1121 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=63004 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=42 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=625
+E (289669) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (289669) esp-tls: create_ssl_handle failed
+E (289669) esp-tls: Failed to open new connection
+E (289669) transport_base: Failed to open a new connection
+E (289669) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=43 ok=0 conn_ms=67,1196,1202 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=64368 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=43 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=624
+E (291609) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (291609) esp-tls: create_ssl_handle failed
+E (291609) esp-tls: Failed to open new connection
+E (291609) transport_base: Failed to open a new connection
+E (291609) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=44 ok=0 conn_ms=1184,1157,168 rc=0,0,-1 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=63024 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=44 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=624
+E (293359) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (293359) esp-tls: create_ssl_handle failed
+E (293359) esp-tls: Failed to open new connection
+E (293359) transport_base: Failed to open a new connection
+E (293369) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=45 ok=0 conn_ms=102,1123,1126 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62940 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=45 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=619
+E (295509) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (295509) esp-tls: create_ssl_handle failed
+E (295509) esp-tls: Failed to open new connection
+E (295509) transport_base: Failed to open a new connection
+E (295509) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=46 ok=0 conn_ms=487,1511,1514 rc=-1,0,0 internal_start=54703 internal_min=41931 largest_after=31744 stack_min=472 pool_peak=62984 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=46 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5420572 blocks=12 truncated=0 scan_ms=621
+E (297249) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (297249) esp-tls: create_ssl_handle failed
+E (297249) esp-tls: Failed to open new connection
+E (297249) transport_base: Failed to open a new connection
+E (297259) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=47 ok=0 conn_ms=1088,1069,80 rc=0,0,-1 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62940 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=47 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=620
+E (298989) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (298989) esp-tls: create_ssl_handle failed
+E (298989) esp-tls: Failed to open new connection
+E (298989) transport_base: Failed to open a new connection
+E (298999) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=48 ok=0 conn_ms=101,1117,1117 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62964 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=48 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421228 blocks=12 truncated=0 scan_ms=618
+E (300729) esp-tls-mbedtls: mbedtls_ssl_setup returned -0x7F00
+E (300739) esp-tls: create_ssl_handle failed
+E (300739) esp-tls: Failed to open new connection
+E (300739) transport_base: Failed to open a new connection
+E (300739) HTTP_CLIENT: Connection failed, sock < 0
+IRIS_TLS_RUN alloc=pool phase=conc run=49 ok=0 conn_ms=92,1108,1113 rc=-1,0,0 internal_start=54703 internal_min=41907 largest_after=31744 stack_min=472 pool_peak=62948 pool_leak=0 pool_residue=0 pool_fail=1
+IRIS_TLS_RESIDUE alloc=pool phase=conc run=49 share=0/0 nonce=0/0 key=0/0 pem=0/0 pre_wipe=0,0,0,0 scanned=54656/5421232 blocks=11 truncated=0 scan_ms=622
+IRIS_TLS_WORKER_STACK_MIN 6556,6548,6716
+IRIS_TLS_RESIDUE_WORKERS_FREED share=0/0 nonce=0/0 key=0/0 pem=0/0 scanned=86864/5421304 blocks=8 truncated=0 scan_ms=621
+IRIS_TLS_PHASE alloc=pool phase=conc runs=50 ok=0 internal_min=41619 largest_min=31744 largest_first=31744 largest_last=31744 conn_ms_avg=802 conn_ms_max=1514 pool_capacity=65536 pool_peak_max=64372 pool_leak_max=0 pool_residue_max=0 pool_failures=54
+IRIS_TLS_RESIDUE_PHASE alloc=pool phase=conc runs=50 share_runs=0 nonce_runs=0 key_runs=0 pem_runs=0 share_max=0 nonce_max=0 key_max=0 pem_max=0 pre_share_runs=0 pre_nonce_runs=0 pre_key_runs=0 pre_pem_runs=0 truncated_runs=0
+IRIS_TLS_DONE alloc=pool result=FAIL full=3/3 seq=50/50 conc=0/50 internal_free=91875 internal_largest=45056

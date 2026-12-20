@@ -1,0 +1,9 @@
+# Name, Type, SubType, Offset, Size, Flags
+# QEMU V10 image (build_hardened.sh virtual with IRIS_V10=1): the product's key layout at the top of
+# flash. nvs_keys holds the NVS XTS key (plaintext here: QEMU has no flash encryption), iris_secrets
+# the encrypted V10 credentials. Both come from iris_security/provision/v10_kit.py.
+nvs, data, nvs, 0x9000, 0x6000,
+phy_init, data, phy, 0xf000, 0x1000,
+factory, app, factory, 0x10000, 0x7D0000,
+nvs_keys, data, nvs_keys, 0x7E0000, 0x1000, encrypted
+iris_secrets, data, nvs, 0x7F0000, 0x10000,

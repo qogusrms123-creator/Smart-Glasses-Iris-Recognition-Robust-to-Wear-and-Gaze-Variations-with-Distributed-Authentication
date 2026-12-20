@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "vectors": 13,
+  "max_abs_difference": 2.551823854446411e-07,
+  "min_cosine": 0.9999999999992719,
+  "samples": [
+    "training_export",
+    "camera_selftest_sheet",
+    "black",
+    "white",
+    "angular_ramp",
+    "random_0",
+    "random_1",
+    "random_2",
+    "random_3",
+    "random_4",
+    "random_5",
+    "random_6",
+    "random_7"
+  ]
+}

@@ -1,0 +1,15 @@
+--- a/party_node.py
++++ b/party_node.py
+@@ -609,6 +609,12 @@
+ AUTH_FAIL_LOCK=5            # consecutive DENY -> no new auth for AUTH_FAIL_LOCK_S after the last DENY
+ AUTH_FAIL_LOCK_S=900
+ AUTH_FAIL_HARD=10           # consecutive DENY -> locked until 'party_node.py unlock-device' on this server
++# 2026-12-20: overridable for a supervised test period only (systemd drop-in 20-test-nolock.conf);
++# the defaults above are the production policy. Remove the drop-in and restart to restore it.
++import os as _os
++AUTH_FAIL_LOCK=int(_os.environ.get('IRIS_AUTH_FAIL_LOCK',AUTH_FAIL_LOCK))
++AUTH_FAIL_LOCK_S=int(_os.environ.get('IRIS_AUTH_FAIL_LOCK_S',AUTH_FAIL_LOCK_S))
++AUTH_FAIL_HARD=int(_os.environ.get('IRIS_AUTH_FAIL_HARD',AUTH_FAIL_HARD))
+ 
+ def auth_lock_reason(db,device,version,now=None):
+     """None, or why new auth sessions of this device are refused on this server.

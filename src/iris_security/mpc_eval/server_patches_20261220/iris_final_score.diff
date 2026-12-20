@@ -1,0 +1,23 @@
+--- a/Programs/Source/iris_final.mpc
++++ b/Programs/Source/iris_final.mpc
+@@ -18,6 +18,12 @@
+ # Public output: exactly one MPC_STATUS_CODE line: -1 ABORT, 0 DENY, 1 ACCEPT.
+ #    -1 = overlap/session mismatch (node misbehaviour) OR invalid client vector.
+ #    The decision bit is revealed ONLY if all overlaps were consistent.
++# 2026-12-20 (operator score): when the overlaps are consistent, also one MPC_SCORE line with
++#    the Q10 dot product E.P (cosine = score / 2^20), or 0 when a vector is invalid. A score
++#    oracle would let whoever picks the probe read E out (a one-hot probe 1024*e_i passes the
++#    norm check and returns E[i]), so the score must never reach the device: the three servers
++#    keep it in their private per-session log only and it is NOT in the signed receipt. The
++#    glasses, and anyone holding a device key, still learn one bit per attempt.
+ import math
+ from Compiler.types import sint, cint
+ from Compiler.library import print_ln, if_e, else_
+@@ -81,6 +87,7 @@
+ @if_e(mismatch == 0)
+ def _():
+     print_ln('MPC_STATUS_CODE=%s', code.reveal())
++    print_ln('MPC_SCORE=%s', (score * valid).reveal())
+ @else_
+ def _():
+     print_ln('MPC_STATUS_CODE=-1')

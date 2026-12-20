@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRIS 결제 관리자</title>
+<style>
+  :root { --bg: #0d1016; --card: #151a23; --card2: #1b212c; --ink: #e8eaef; --muted: #8b93a3; --line: #262d3a;
+          --ok: #38d97a; --bad: #ff6b6f; --warn: #ffc44d; --info: #7aa8ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif; font-size: 14px; }
+  header { display: flex; align-items: center; gap: 14px; padding: 14px 22px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 2; }
+  header h1 { font-size: 18px; margin: 0; letter-spacing: -0.3px; }
+  header .sp { flex: 1; }
+  header a { color: var(--info); text-decoration: none; }
+  .badge { padding: 4px 10px; border-radius: 999px; background: #232836; color: var(--muted); font-size: 12px; }
+  .badge.on { background: #11331f; color: var(--ok); } .badge.off { background: #3a1517; color: var(--bad); } .badge.arm { background: #3a2a07; color: var(--warn); }
+  main { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(340px, 1fr); gap: 16px; padding: 16px 22px 30px; }
+  @media (max-width: 1100px) { main { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .card h2 { font-size: 15px; margin: 0 0 12px; display: flex; justify-content: space-between; align-items: center; }
+  .card h2 small { color: var(--muted); font-weight: 400; font-size: 12.5px; }
+  .col { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .verdict { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .bar { position: relative; height: 12px; background: #232836; border-radius: 6px; margin-top: 8px; overflow: hidden; }
+  .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; background: var(--info); }
+  .bar b { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--warn); }
+  .big .sub { display: block; color: var(--muted); font-size: 11.5px; margin-top: 2px; }
+  .tpl { display: inline-block; margin: 1px 4px 1px 0; }
+  .big { background: var(--card2); border-radius: 12px; padding: 14px; }
+  .big span { display: block; color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+  .big b { font-size: 22px; letter-spacing: -0.4px; }
+  .big.ok b { color: var(--ok); } .big.bad b { color: var(--bad); } .big.run b { color: var(--info); }
+  .flow { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 12px; }
+  .node { background: var(--card2); border-radius: 10px; padding: 9px 10px; border: 1px solid transparent; }
+  .node b { display: block; font-size: 13px; } .node span { color: var(--muted); font-size: 12px; }
+  .node.ok { border-color: #1f5a37; } .node.ok b { color: var(--ok); }
+  .node.bad { border-color: #6a2427; } .node.bad b { color: var(--bad); }
+  .node.run { border-color: #34508a; } .node.run b { color: var(--info); }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { padding: 8px 6px; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { color: var(--muted); font-weight: 500; font-size: 12.5px; border-top: 0; }
+  td.num { font-variant-numeric: tabular-nums; }
+  .kv { display: grid; grid-template-columns: 150px 1fr; gap: 7px 12px; }
+  .kv span { color: var(--muted); }
+  .note { color: var(--muted); font-size: 12.5px; line-height: 1.55; background: var(--card2); border-radius: 10px; padding: 10px 12px; margin-top: 10px; }
+  .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; background: #232836; }
+  .pill.ok { background: #11331f; color: var(--ok); } .pill.bad { background: #3a1517; color: var(--bad); } .pill.cancel { color: var(--muted); }
+  .frames { display: flex; gap: 6px; flex-wrap: wrap; }
+  .frames .pill { font-size: 12.5px; }
+  .cam { position: relative; background: #000; border-radius: 10px; overflow: hidden; aspect-ratio: 4 / 3; height: min(52vh, 560px); max-width: 100%; margin: 0 auto; }
+  .cam.r90, .cam.r270 { aspect-ratio: 3 / 4; }
+  .rot { position: absolute; left: 50%; top: 50%; width: 100%; height: 100%; transform: translate(-50%, -50%); }
+  .cam.r90 .rot, .cam.r270 .rot { width: 133.334%; height: 75%; }
+  .cam.r90 .rot { transform: translate(-50%, -50%) rotate(90deg); }
+  .cam.r180 .rot { transform: translate(-50%, -50%) rotate(180deg); }
+  .cam.r270 .rot { transform: translate(-50%, -50%) rotate(270deg); }
+  .cam img, .cam canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+  .nocam { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--muted); z-index: 1; background: #000; padding: 20px; text-align: center; line-height: 1.5; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+  .stats div { background: var(--card2); border-radius: 8px; padding: 7px 9px; }
+  .stats span { display: block; color: var(--muted); font-size: 11.5px; } .stats b { font-size: 16px; font-variant-numeric: tabular-nums; }
+  .ctl { display: grid; grid-template-columns: 74px 1fr 26px; align-items: center; gap: 8px; margin-top: 6px; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+  select, button { background: #232836; color: var(--ink); border: 1px solid #2f3646; border-radius: 8px; padding: 6px 10px; font: inherit; cursor: pointer; }
+  button.primary { background: #2f5bff; border-color: #2f5bff; }
+  .testqr { display: none; margin-top: 10px; text-align: center; }
+  .testqr.show { display: block; }
+  .testqr svg { width: 260px; height: 260px; background: #fff; border-radius: 8px; }
+  .log { background: #0a0c10; border-radius: 9px; padding: 8px 10px; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; color: var(--muted);
+         height: 220px; overflow-y: auto; white-space: pre-wrap; word-break: break-all; }
+  .log .ok { color: var(--ok); } .log .bad { color: var(--bad); } .log .info { color: var(--info); }
+</style>
+</head>
+<body>
+<header>
+  <h1>IRIS 결제 관리자</h1>
+  <span class="badge" id="bCam">카메라</span><span class="badge" id="bS3">안경 로그</span><span class="badge" id="bArm">대기</span><span class="badge" id="bMode">-</span>
+  <span class="sp"></span>
+  <a href="/" target="_blank">상점 화면 ↗</a>
+</header>
+<main>
+  <div class="col">
+    <section class="card">
+      <h2>현재 결제 <small id="curMeta">결제 없음</small></h2>
+      <div class="verdict">
+        <div class="big" id="vMpc"><span>MPC 판정</span><b>-</b></div>
+        <div class="big" id="vCos"><span>코사인 유사도</span><b>-</b><em class="sub" id="vCosSub">기준 0.6862</em><div class="bar"><i id="cosBar" style="width:0"></i><b id="cosThr" style="left:68.62%"></b></div></div>
+        <div class="big" id="vPay"><span>결제</span><b>-</b></div>
+        <div class="big" id="vTime"><span>QR → 결과</span><b>-</b></div>
+      </div>
+      <div class="flow">
+        <div class="node" id="n1"><b>QR 인식</b><span>-</span></div>
+        <div class="node" id="n2"><b>ESP-NOW 전송</b><span>-</span></div>
+        <div class="node" id="n3"><b>안경 시작</b><span>-</span></div>
+        <div class="node" id="n4"><b>홍채 추출</b><span>-</span></div>
+        <div class="node" id="n5"><b>MPC 비교</b><span>-</span></div>
+        <div class="node" id="n6"><b>결과</b><span>-</span></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>인증 상세</h2>
+      <div class="kv" id="detail">
+        <span>원인</span><b id="dCause">-</b>
+        <span>홍채 추출 (사진별)</span><div class="frames" id="dFrames">-</div>
+        <span>안경 처리 시간</span><span id="dDevice" style="color:var(--ink)">-</span>
+        <span>MPC (V10) 시간</span><span id="dMpcMs" style="color:var(--ink)">-</span>
+        <span>서버 오류</span><span id="dErr" style="color:var(--ink)">-</span>
+        <span>ESP-NOW</span><span id="dSend" style="color:var(--ink)">-</span>
+        <span>판정 기준</span><span style="color:var(--ink)">코사인 유사도 ≥ 0.6862 (Q10 정수 내적 ≥ 719,557)</span>
+        <span>MPC 점수 (Q10 내적)</span><span id="dScore" style="color:var(--ink)">-</span>
+        <span>기준과의 차이</span><span id="dMargin" style="color:var(--ink)">-</span>
+        <span>점수 ↔ 판정 일치</span><span id="dParity" style="color:var(--ink)">-</span>
+        <span>서버 세션</span><span id="dSession" style="color:var(--ink)">-</span>
+      </div>
+      <div class="note">유사도는 서버 3곳이 비밀 분산된 조각으로 계산합니다. 2026-12-20부터 회로가 점수(등록 E와 이번 P의 Q10 내적,
+        코사인 = 점수 / 2<sup>20</sup>)를 <b>서버들의 비공개 로그에만</b> 남기고, 이 화면은 서버 A에서 읽어 옵니다(읽기 전용 SSH).
+        안경이 받는 서명된 결과에는 여전히 <b>일치 / 불일치 한 비트</b>만 들어갑니다. 점수가 안경 쪽으로 나가면,
+        기기 키를 가진 사람이 원-핫 벡터를 보내 등록 템플릿을 한 좌표씩 읽어 낼 수 있기 때문입니다.
+        유사도는 cancelable 변환(HD3 + Q10) 뒤의 값이며, 변환 전 임베딩끼리의 코사인과 거의 같습니다(HD3 회전은 내적을 보존하고, Q10 반올림 오차만 남음).</div>
+    </section>
+
+    <section class="card">
+      <h2>등록된 홍채 (서버 A 기준) <small><span id="enrMeta">-</span> <button id="enrBtn">새로 고침</button></small></h2>
+      <table>
+        <thead><tr><th>기기</th><th>템플릿</th><th>인증 (ACCEPT / DENY)</th><th>마지막 인증</th><th>상태</th></tr></thead>
+        <tbody id="enr"></tbody>
+      </table>
+      <div class="note">템플릿은 서버 3곳에 비밀 분산 조각으로만 있습니다. 이 표는 버전, 활성 여부, 기록만 보여 줍니다.</div>
+    </section>
+
+    <section class="card">
+      <h2>결제 기록 <small id="histCount">0건</small></h2>
+      <table>
+        <thead><tr><th>시각</th><th>주문</th><th>구분</th><th>금액</th><th>결과</th><th>MPC</th><th>코사인</th><th>원인</th><th>QR</th><th>총</th></tr></thead>
+        <tbody id="hist"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <div class="col">
+    <section class="card">
+      <h2>카메라 (ESP32-CAM) <small id="camMeta">-</small></h2>
+      <div class="cam r90" id="camBox"><div class="nocam" id="nocam">카메라 영상 기다리는 중</div><div class="rot"><img id="camImg" alt="" src="/stream.mjpg"><canvas id="camCv"></canvas></div></div>
+      <div class="stats">
+        <div><span>FPS</span><b id="kFps">-</b></div>
+        <div><span>디코드 ms</span><b id="kDec">-</b></div>
+        <div><span>QR 찾음 /초</span><b id="kGrid">-</b></div>
+        <div><span>읽음 /초</span><b id="kOk">-</b></div>
+      </div>
+      <div class="row">
+        해상도 <select id="res"><option selected>qvga</option><option>hvga</option><option>vga</option><option>svga</option><option>xga</option></select>
+        회전 <select id="rot"><option value="0">0°</option><option value="90" selected>시계 90°</option><option value="180">180°</option><option value="270">반시계 90°</option></select>
+        <label><input type="checkbox" data-flag="hmirror"> 좌우</label>
+        <label><input type="checkbox" data-flag="vflip"> 상하</label>
+      </div>
+      <div class="ctl"><span>대비</span><input type="range" min="-2" max="2" value="0" data-set="contrast"><output>0</output></div>
+      <div class="ctl"><span>밝기</span><input type="range" min="-2" max="2" value="0" data-set="brightness"><output>0</output></div>
+      <div class="ctl"><span>노출</span><input type="range" min="-2" max="2" value="0" data-set="ae_level"><output>0</output></div>
+      <div class="row">
+        <button id="testBtn">인식 테스트 QR (안경으로 안 보냄)</button>
+        <button id="testClose">닫기</button>
+      </div>
+      <div class="testqr" id="testQr"></div>
+    </section>
+    <section class="card">
+      <h2>실시간 로그</h2>
+      <div class="log" id="log"></div>
+    </section>
+  </div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const won = (n) => (n || 0).toLocaleString("ko-KR") + "원";
+const sec = (ms) => ms === undefined || ms === null ? "-" : (ms / 1000).toFixed(2) + "s";
+function log(msg, cls = "") {
+  const el = $("log"), d = document.createElement("div");
+  d.className = cls; d.textContent = new Date().toLocaleTimeString("ko-KR", { hour12: false }) + "  " + msg;
+  el.appendChild(d); while (el.childNodes.length > 300) el.removeChild(el.firstChild); el.scrollTop = el.scrollHeight;
+}
+async function api(path, body) {
+  const r = await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body || {}) });
+  return r.json().catch(() => ({}));
+}
+const cam = (cmd) => api("/api/cam", { cmd }).then((r) => { if (!r.ok) log("카메라 명령 실패: " + cmd, "bad"); });
+
+// ---------- camera ----------
+let rotDeg = parseInt(localStorage.getItem("camRot") ?? "90", 10);
+function applyRot() { $("rot").value = String(rotDeg); $("camBox").className = "cam" + (rotDeg ? " r" + rotDeg : ""); }
+$("rot").onchange = () => { rotDeg = parseInt($("rot").value, 10); localStorage.setItem("camRot", rotDeg); applyRot(); };
+applyRot();
+$("camImg").onload = () => { $("nocam").style.display = "none"; };
+$("res").onchange = () => cam("res " + $("res").value);
+document.querySelectorAll("input[data-set]").forEach((el) => {
+  el.oninput = () => { el.nextElementSibling.textContent = el.value; };
+  el.onchange = () => cam(`set ${el.dataset.set} ${el.value}`);
+});
+document.querySelectorAll("input[data-flag]").forEach((el) => { el.onchange = () => cam(`set ${el.dataset.flag} ${el.checked ? 1 : 0}`); });
+$("testBtn").onclick = async () => {
+  const o = await api("/api/order", { mode: "test" });
+  $("testQr").innerHTML = o.svg + `<div style="margin-top:6px;color:var(--muted)">${o.token} · ${o.modules}×${o.modules}</div>`;
+  $("testQr").className = "testqr show";
+};
+$("testClose").onclick = async () => { $("testQr").className = "testqr"; await api("/api/order/close"); };
+
+const cv = $("camCv"), ctx = cv.getContext("2d");
+let lastDet = null, lastDetAt = 0, curToken = null;
+function drawOverlay() {
+  const W = cv.offsetWidth, H = cv.offsetHeight;
+  if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
+  ctx.clearRect(0, 0, W, H);
+  if (lastDet && performance.now() - lastDetAt < 700) {
+    const s = Math.min(W / lastDet.w, H / lastDet.h), ox = (W - lastDet.w * s) / 2, oy = (H - lastDet.h * s) / 2;
+    for (const c of lastDet.codes) {
+      const match = c.ok && c.text === curToken;
+      ctx.strokeStyle = c.ok ? (match ? "#38e07b" : "#ffc44d") : "#ff5a5f"; ctx.lineWidth = 3; ctx.beginPath();
+      for (let i = 0; i < 4; i++) { const x = ox + c.c[2 * i] * s, y = oy + c.c[2 * i + 1] * s; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }
+      ctx.closePath(); ctx.stroke();
+    }
+  }
+  requestAnimationFrame(drawOverlay);
+}
+requestAnimationFrame(drawOverlay);
+
+// ---------- payment view ----------
+const STATE_TEXT = { waiting_qr: "QR 기다림", qr_read: "QR 읽음", sent: "안경으로 보냄", capturing: "홍채 촬영 중", mpc: "MPC 비교 중", done: "끝" };
+function node(n, state, text) { const el = $("n" + n); el.className = "node " + (state || ""); el.querySelector("span").textContent = text ?? "-"; }
+function big(id, state, text) { const el = $(id); el.className = "big " + (state || ""); el.querySelector("b").textContent = text; }
+
+function renderCurrent(o) {
+  if (!o) return;
+  curToken = o.token;
+  const t = o.times || {}, d = o.detail || {}, k = o.cause_kind;
+  $("curMeta").textContent = `#${o.id} · ${o.token} · ${o.mode === "pay" ? "결제 " + won(o.amount) : "인식 테스트"}${o.wireless ? " · 무선" : ""} · ${STATE_TEXT[o.state] || o.state}`;
+  const srvSeen = !!(d.server || d.score);
+  if (o.wireless && t.qr === undefined) node(1, srvSeen ? "ok" : (o.final ? "bad" : "run"), srvSeen ? "읽음 (무선)" : (o.final ? "요청 없음" : "무선: 서버 대기"));
+  else node(1, t.qr !== undefined ? "ok" : (o.final ? "bad" : "run"), t.qr !== undefined ? sec(t.qr) : (o.final ? "못 읽음" : "기다림"));
+  const s = d.send;
+  node(2, s ? (s.ok ? "ok" : "bad") : (o.wireless && srvSeen ? "ok" : ""), s ? `${s.ok ? "ACK" : "실패"} ${s.ms} ms · ch${s.channel}` : (o.mode === "test" ? "보내지 않음" : o.wireless ? (srvSeen ? "CAM이 자동 전송" : "USB 없음") : "-"));
+  node(3, t.trigger !== undefined ? "ok" : (o.state === "sent" ? "run" : (k === "dropped" || k === "no_trigger" ? "bad" : "")), t.trigger !== undefined ? sec(t.trigger) : (k === "dropped" ? "거부" : k === "no_trigger" ? "응답 없음" : "-"));
+  const ex = d.extract;
+  node(4, ex ? (ex.ok > 0 ? "ok" : "bad") : (o.state === "capturing" ? "run" : (o.wireless && srvSeen ? "ok" : "")), ex ? `${ex.ok}/${ex.n}장 · ${sec(ex.ms.total_ms)}` : (o.wireless && srvSeen ? "통과 (상세는 USB)" : "-"));
+  if (o.wireless && t.trigger === undefined) node(3, srvSeen ? "ok" : "", srvSeen ? "시작됨" : "USB 없음");
+  const m = d.mpc || (d.score && d.score.server_decision ? { decision: d.score.server_decision, ms: {}, error: "-" } : null);
+  node(5, m ? (m.decision === "ACCEPT" ? "ok" : m.decision === "DENY" ? "bad" : "bad") : (o.state === "mpc" ? "run" : ""), m ? `${m.decision}${m.ms.v10_ms !== undefined ? " · " + sec(m.ms.v10_ms) : ""}` : "-");
+  node(6, o.final ? (o.result === "ok" ? "ok" : o.result === "fail" ? "bad" : "") : "", o.final ? (o.result === "ok" ? (o.mode === "test" ? "인식 성공" : "결제 완료") : o.result === "fail" ? "결제 실패" : "취소") : "-");
+
+  if (m) big("vMpc", m.decision === "ACCEPT" ? "ok" : "bad", m.decision === "ACCEPT" ? "일치 (ACCEPT)" : m.decision === "DENY" ? "불일치 (DENY)" : m.decision);
+  else big("vMpc", o.state === "mpc" ? "run" : "", o.state === "mpc" ? "비교 중" : "-");
+  if (o.final) big("vPay", o.result === "ok" ? "ok" : o.result === "fail" ? "bad" : "", o.result === "ok" ? (o.mode === "test" ? "인식 성공" : "결제 완료") : o.result === "fail" ? "결제 실패" : "취소");
+  else big("vPay", "run", STATE_TEXT[o.state] || o.state);
+  big("vTime", "", t.end !== undefined && t.qr !== undefined ? sec(t.end - t.qr) : "-");
+  const sc = d.score;
+  const thr = 719557 / 1048576;
+  $("cosThr").style.left = (Math.max(0, thr) * 100) + "%";
+  if (sc && sc.cosine !== undefined) {
+    big("vCos", sc.score >= sc.threshold ? "ok" : "bad", sc.cosine.toFixed(4));
+    $("vCosSub").textContent = `기준 ${sc.cos_threshold.toFixed(4)} · 차이 ${sc.margin >= 0 ? "+" : ""}${sc.margin.toFixed(4)}`;
+    $("cosBar").style.width = Math.max(0, Math.min(1, sc.cosine)) * 100 + "%";
+    $("cosBar").style.background = sc.score >= sc.threshold ? "var(--ok)" : "var(--bad)";
+    $("dScore").textContent = sc.score.toLocaleString("ko-KR") + ` (코사인 ${sc.cosine.toFixed(4)})`;
+    $("dMargin").textContent = `${sc.margin >= 0 ? "+" : ""}${sc.margin.toFixed(4)} (${sc.score >= sc.threshold ? "기준 이상" : "기준 미만"})`;
+    $("dParity").textContent = sc.consistent ? `일치 (점수로 본 판정 ${sc.predicted} = 서버 ${sc.server_decision})` : `불일치! 점수 판정 ${sc.predicted}, 서버 ${sc.server_decision}`;
+    $("dParity").style.color = sc.consistent ? "var(--ok)" : "var(--bad)";
+    $("dSession").textContent = `${sc.session}… · 템플릿 v${sc.version}`;
+  } else {
+    big("vCos", m ? "run" : "", sc && sc.error ? "없음" : (m ? "읽는 중" : "-"));
+    $("vCosSub").textContent = sc && sc.error ? sc.error : "기준 0.6862";
+    $("cosBar").style.width = "0";
+    ["dScore", "dMargin", "dParity", "dSession"].forEach((id) => { $(id).textContent = "-"; $(id).style.color = "var(--ink)"; });
+  }
+
+  $("dCause").textContent = o.cause || (o.final && o.result === "ok" ? "없음" : "-");
+  $("dCause").style.color = o.cause ? "var(--bad)" : "var(--ink)";
+  $("dFrames").innerHTML = ex ? ex.status.map((st, i) => `<span class="pill ${st === 0 ? "ok" : "bad"}">${i + 1}장: ${ex.status_text[i]}</span>`).join("") : "-";
+  $("dDevice").textContent = m ? `촬영 ${sec(m.ms.capture_ms)} · 추론 ${sec(m.ms.infer_ms)} · HD3 ${m.hd3_us ?? "-"} µs` :
+                             ex ? `JPEG ${ex.ms.decode_ms} ms · S1 ${ex.ms.s1_ms} · S2 ${ex.ms.s2_ms} · C2 ${ex.ms.c2_ms} ms` : "-";
+  $("dMpcMs").textContent = m ? `${sec(m.ms.v10_ms)} (안경 기준 전체 ${sec(m.ms.total_ms)})` : "-";
+  $("dErr").textContent = m && m.error !== "-" ? m.error : "-";
+  $("dSend").textContent = s ? `카운터 ${s.counter} · 채널 ${s.channel} · 시도 ${s.tries} · ${s.ms} ms` : "-";
+}
+
+const RESULT_TEXT = { ok: "성공", fail: "실패", cancel: "취소" };
+async function loadHistory() {
+  const h = await fetch("/api/history").then((r) => r.json()).catch(() => []);
+  $("histCount").textContent = h.length + "건";
+  $("hist").innerHTML = h.slice().reverse().map((o) => {
+    const t = o.times || {}, m = (o.detail || {}).mpc;
+    const when = new Date(o.t0 * 1000).toLocaleTimeString("ko-KR", { hour12: false });
+    return `<tr><td class="num">${when}</td><td>${o.token.replace("IRISPAY-", "")}</td><td>${o.mode === "pay" ? "결제" : "테스트"}</td>
+      <td class="num">${o.mode === "pay" ? won(o.amount) : "-"}</td>
+      <td><span class="pill ${o.result || ""}">${o.final ? RESULT_TEXT[o.result] || o.result : "진행 중"}</span></td>
+      <td>${m ? m.decision : "-"}</td><td class="num">${(o.detail || {}).score && o.detail.score.cosine !== undefined ? o.detail.score.cosine.toFixed(4) : "-"}</td><td>${o.cause || "-"}</td>
+      <td class="num">${sec(t.qr)}</td><td class="num">${t.end !== undefined && t.qr !== undefined ? sec(t.end - t.qr) : "-"}</td></tr>`;
+  }).join("");
+}
+loadHistory();
+
+const kst = (u) => u ? new Date(u * 1000).toLocaleString("ko-KR", { hour12: false, month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }) : "-";
+async function loadEnrolled(force) {
+  $("enrMeta").textContent = "읽는 중";
+  const r = await fetch("/api/enrolled" + (force ? "?force=1" : "")).then((x) => x.json()).catch(() => null);
+  if (!r || !r.devices) { $("enrMeta").textContent = r && !r.ssh ? "--mpc-ssh 없음" : "서버 A에 연결 못 함"; return; }
+  $("enrMeta").textContent = new Date(r.at * 1000).toLocaleTimeString("ko-KR", { hour12: false }) + " 기준";
+  $("enr").innerHTML = r.devices.map((d) => {
+    const tpl = d.templates.map((t) => `<span class="pill tpl ${t.active ? "ok" : ""}">v${t.version}${t.active ? " 활성" : ""}${t.enrolled_at ? " · " + kst(t.enrolled_at) : ""}</span>`).join("") || "<span class='pill'>없음</span>";
+    const last = d.last_auth ? `${d.last_auth.decision} · ${kst(d.last_auth.at)}` : "-";
+    const st = d.revoked_at ? `<span class="pill bad">폐기 ${kst(d.revoked_at)}</span>` : d.lock ? `<span class="pill bad">${d.lock.replace("device_locked_retry_after_", "잠김 ").replace("s", "초").replace("device_locked_admin_unlock_required", "관리자 해제 필요")}</span>` : `<span class="pill ok">사용 가능</span>`;
+    return `<tr><td>${d.device}<br><span style="color:var(--muted);font-size:12px">허용 v${d.allowed_version} · 등록 ${kst(d.registered_at)}</span></td><td>${tpl}</td>
+      <td class="num">${d.auths}회 (${d.accepts} / ${d.denies})</td><td>${last}</td><td>${st}</td></tr>`;
+  }).join("");
+}
+$("enrBtn").onclick = () => loadEnrolled(true);
+loadEnrolled(false);
+
+let portCam = false, portS3 = false, portNet = false, powerOnly = false;
+function onEvent(e) {
+  switch (e.t) {
+    case "hello": case "port":
+      if ("cam" in e) { portCam = e.cam; $("bCam").className = "badge " + (e.cam ? "on" : "off"); }
+      if ("s3" in e) { portS3 = e.s3; $("bS3").className = "badge " + (e.s3 ? "on" : "off"); }
+      if ("camnet" in e) portNet = e.camnet;
+      if ("power_only" in e) powerOnly = e.power_only;
+      $("bMode").textContent = portCam && portS3 ? "USB 모드" : (powerOnly ? "무선 모드 · USB는 전원만" : "무선 모드") + (portNet ? " · 핫스팟 영상" : "");
+      $("bMode").className = "badge " + (portCam && portS3 ? "" : "arm");
+      if (!portCam && !portNet) $("nocam").style.display = "flex";
+      if (portNet && !portCam) { $("nocam").style.display = "none"; $("camImg").src = "/stream.mjpg?" + Date.now(); }
+      $("nocam").textContent = portCam ? "카메라 영상 기다리는 중" : powerOnly && !portNet ? "무선 모드(USB는 전원만): 보드끼리 ESP-NOW로 동작해서 CAM 영상은 없습니다. 진행과 결과는 서버 A에서 받아옵니다." : "무선 모드: CAM 영상 없음. CAM이 USB에 없고 핫스팟 영상도 아직 안 잡혔습니다(Mac도 같은 핫스팟이어야 함). 결과는 서버에서 받아옵니다.";
+      if (e.cfg && e.cfg.res) applyCfg(e.cfg);
+      if (e.order) renderCurrent(e.order);
+      if (e.why) log("포트: " + e.why, "bad");
+      break;
+    case "cfg": applyCfg(e); break;
+    case "stat":
+      $("kFps").textContent = e.fps; $("kDec").textContent = e.dec_ms; $("kGrid").textContent = e.grids; $("kOk").textContent = e.decoded;
+      $("camMeta").textContent = `${e.res} · 내부 RAM ${(e.heap_int / 1024).toFixed(0)} KB${e.net ? " · 핫스팟 ch" + e.ch + " · 카운터 " + e.counter : ""}`;
+      break;
+    case "det": lastDet = e; lastDetAt = performance.now(); break;
+    case "pay":
+      renderCurrent(e.order);
+      if (e.order.final) { loadHistory(); if ((e.order.detail || {}).score) loadEnrolled(true); log(`#${e.order.id} ${RESULT_TEXT[e.order.result]}${e.order.cause ? ": " + e.order.cause : ""}`, e.order.result === "ok" ? "ok" : "bad"); }
+      else log(`#${e.order.id} ${STATE_TEXT[e.order.state] || e.order.state}`, "info");
+      if (!e.order.final && e.order.state === "waiting_qr") loadHistory();
+      break;
+    case "send": log(`ESP-NOW 전송 ${e.ok ? "ACK" : "실패"} · 카운터 ${e.counter} · ${e.ms} ms`, e.ok ? "ok" : "bad"); break;
+    case "s3log": case "s3_trigger": case "s3_extract": case "s3_decision": case "s3_dropped": case "s3_request": case "s3_ready":
+      if (!/ram |heap/.test(e.line)) log("안경: " + e.line.replace(/^.*?IRIS_PRODUCT /, ""), e.t === "s3_decision" ? (e.g[1] === "ACCEPT" ? "ok" : "bad") : e.t === "s3_dropped" ? "bad" : "");
+      break;
+    case "err": log("카메라 오류: " + (e.what || "") + " " + (e.why || e.code || ""), "bad"); break;
+    case "camlog": log("카메라: " + e.line); break;
+    case "note": log(e.line, e.cls || "info"); break;
+  }
+}
+function applyCfg(c) {
+  if (c.res) $("res").value = c.res;
+  $("bArm").className = "badge " + (c.armed ? "arm" : "");
+  $("bArm").textContent = c.armed ? "QR 읽으면 전송" : "대기";
+}
+const es = new EventSource("/events");
+es.onmessage = (m) => { try { onEvent(JSON.parse(m.data)); } catch (err) { console.error(err); } };
+es.onerror = () => { $("bCam").className = "badge off"; };
+</script>
+</body>
+</html>
